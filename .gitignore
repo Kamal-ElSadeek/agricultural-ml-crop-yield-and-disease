@@ -1,0 +1,43 @@
+# Raw datasets and images
+*.jpg
+*.jpeg
+*.png
+!**/results/*.png
+*.tif
+*.tiff
+*_data/
+PlantVillage*/
+rice_dataset_*/
+*/Dataset/
+
+# Trained models, caches, tuner state
+*.h5
+*.keras
+*.ckpt
+*.weights.h5
+*.joblib
+*.pkl
+*.db
+*.npz
+*.npy
+*.mat
+*_cache/
+checkpoints/
+tuner_results/
+ga_generations/
+
+# Data source files (obtain via data/README.md)
+yield.csv
+yield_df.csv
+rainfall.csv
+pesticides.csv
+temp.csv
+
+# Environments and generated cruft
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.log
+~$*
+*.zip

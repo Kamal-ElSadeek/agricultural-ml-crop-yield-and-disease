@@ -1,0 +1,7 @@
+Test,Gaussian Blur,CLAHE,Augmentation,Fine-tuning,Ensemble,Test Accuracy,Training Time (s)
+1. Baseline (No Techniques),False,False,none,False,False,0.8963363766670227,77.40117335319519
+2. + Gaussian Blur,True,False,none,False,False,0.9063280820846558,66.20817136764526
+3. + CLAHE (Gaussian + CLAHE),True,True,none,False,False,0.8942548036575317,64.84703969955444
+4. + Standard Augmentation,True,True,standard,False,False,0.8351373672485352,1141.4003553390503
+5. + Domain-Aware Augmentation,True,True,domain_aware,False,False,0.8193172216415405,373.4931526184082
+6. + Fine-Tuning (Two-Phase),True,True,domain_aware,True,False,0.8555370569229126,7286.307955980301

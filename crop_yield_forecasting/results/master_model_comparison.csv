@@ -1,0 +1,41 @@
+Crop,Architecture,Model_File,n_test,MAE,RMSE,R2,MAPE%,sMAPE%,Acc@10%,Acc@20%
+Maize,ExtraTrees,extratrees_maize.csv,72,4333.34,5988.22,0.9655,8.69,8.48,0.7361,0.9028
+Maize,StackedEnsemble,stackedensemble_maize.csv,72,5282.29,6979.76,0.9531,12.89,15.23,0.6389,0.8333
+Maize,GradientBoosting,gradientboosting_maize.csv,72,4794.74,7028.32,0.9524,9.13,8.92,0.6944,0.8611
+Maize,XGBoost,xgboost_maize.csv,72,5437.69,7470.69,0.9462,10.45,10.2,0.6667,0.875
+Maize,RandomForest,randomforest_maize.csv,72,5340.39,7794.7,0.9415,9.22,8.97,0.6944,0.8611
+Maize,LSTM,pred_lstm_maize_optuna.csv,69,5855.99,8406.83,0.9328,12.24,10.68,0.6812,0.8551
+Maize,DNN,dnn_maize.csv,72,6869.17,8528.14,0.9299,17.15,14.78,0.5,0.75
+Maize,GRU,pred_gru_maize_random_asha.csv,69,6417.82,8878.9,0.925,14.57,12.48,0.6232,0.8261
+Maize,AdaBoost,adaboost_maize.csv,72,6962.08,9005.21,0.9219,13.46,12.74,0.4722,0.7639
+Maize,Hybrid_TCN_TFT,pred_hybrid_tcn_tft_maize_optuna.csv,72,8010.32,11338.87,0.8761,21.58,23.41,0.5556,0.75
+Maize,TST_Improved,pred_tst_country_maize_optuna.csv,69,9034.45,11897.52,0.8654,19.18,15.99,0.4638,0.8261
+Maize,TST,pred_tst_maize_optuna.csv,72,8216.29,12170.69,0.8573,20.35,19.24,0.5972,0.7778
+Maize,GNN_TST,pred_gnn_tst_maize_ga.csv,69,9058.91,12764.75,0.8451,22.39,17.57,0.4638,0.7536
+Maize,TCN,pred_tcn_maize_optuna.csv,96,10686.51,14779.89,0.7833,18.21,18.97,0.3958,0.6875
+Maize,CNN,cnn_maize.csv,96,26199.73,29708.89,0.1244,73.8,47.91,0.0312,0.2188
+Maize,SVR,svr_maize.csv,72,28483.64,32601.47,-0.024,100.15,50.23,0.0556,0.25
+"Rice, paddy",GRU,pred_gru_rice_paddy_random_asha.csv,51,3098.91,4485.33,0.9396,4.54,4.38,0.9608,0.9804
+"Rice, paddy",LSTM,pred_lstm_rice_paddy_optuna.csv,51,3575.66,4843.94,0.9295,5.77,5.54,0.902,0.9804
+"Rice, paddy",Hybrid_TCN_TFT,pred_hybrid_tcn_tft_rice_paddy_optuna.csv,68,5257.08,6937.57,0.8581,7.76,8.01,0.6471,0.9706
+"Rice, paddy",TST_Improved,pred_tst_country_rice_paddy_optuna.csv,51,6091.84,6881.86,0.8578,10.0,10.38,0.7647,0.9216
+"Rice, paddy",TST,pred_tst_rice_paddy_optuna.csv,68,5910.15,6997.43,0.8556,11.91,16.21,0.7353,0.9265
+"Rice, paddy",GNN_TST,pred_gnn_tst_rice_paddy_ga.csv,51,5791.84,6985.74,0.8535,10.37,9.56,0.7647,0.9216
+"Rice, paddy",XGBoost,pred_ae_xgb_Rice_paddy_grid_bayes.csv,744,8452.61,11280.34,0.6844,19.14,20.35,0.2984,0.6573
+"Rice, paddy",TCN,pred_hybrid_tcn_tft_rice_paddy.csv,68,9327.01,11311.01,0.6227,14.59,16.17,0.5441,0.7941
+Wheat,TST_Improved,pred_tst_country_wheat_optuna.csv,72,2942.83,3547.77,0.956,12.81,12.47,0.5139,0.7639
+Wheat,GRU,pred_gru_wheat_random_asha.csv,72,2937.25,3605.54,0.9546,10.33,10.71,0.6944,0.8889
+Wheat,GradientBoosting,gradientboosting_wheat.csv,75,2665.89,3693.47,0.9504,8.66,8.97,0.7067,0.9067
+Wheat,StackedEnsemble,stackedensemble_wheat.csv,75,2828.41,3712.63,0.9499,10.85,11.65,0.6267,0.8
+Wheat,RandomForest,randomforest_wheat.csv,75,2584.23,3718.97,0.9497,8.81,8.99,0.68,0.8933
+Wheat,GNN_TST,pred_gnn_tst_wheat_ga.csv,72,2976.97,3873.07,0.9476,10.58,10.65,0.6806,0.8472
+Wheat,LSTM,pred_lstm_wheat_optuna.csv,72,3528.26,3949.8,0.9455,12.89,13.13,0.4444,0.8194
+Wheat,XGBoost,xgboost_wheat.csv,75,2876.25,3889.07,0.945,9.12,9.46,0.64,0.8933
+Wheat,ExtraTrees,extratrees_wheat.csv,75,2957.56,3993.39,0.9421,8.96,9.37,0.7067,0.8933
+Wheat,AdaBoost,adaboost_wheat.csv,75,3236.77,4340.46,0.9316,13.74,13.65,0.5467,0.7467
+Wheat,DNN,dnn_wheat.csv,75,3761.92,4847.51,0.9146,14.7,13.47,0.5333,0.8267
+Wheat,Hybrid_TCN_TFT,pred_hybrid_tcn_tft_wheat_optuna.csv,75,4079.84,5440.35,0.8925,15.86,18.75,0.5467,0.76
+Wheat,TST,pred_tst_wheat_optuna.csv,75,5053.89,6686.84,0.8375,18.16,18.74,0.4133,0.6133
+Wheat,TCN,pred_hybrid_tcn_tft_wheat.csv,100,6098.62,7865.23,0.7641,22.29,26.42,0.29,0.55
+Wheat,CNN,cnn_wheat.csv,100,9114.64,11880.21,0.4617,42.4,31.8,0.24,0.47
+Wheat,SVR,svr_wheat.csv,75,14044.58,19263.75,-0.3483,46.32,45.13,0.0667,0.3467
