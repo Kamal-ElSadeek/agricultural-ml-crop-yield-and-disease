@@ -1,0 +1,17 @@
+{
+ "model": "DNN",
+ "crop": "Wheat",
+ "inner_ratio": 0.8753819898632418,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6828716202456881,
+  "lr": 0.009030843985029229,
+  "dropout": 0.39703671855426237,
+  "batch": 16,
+  "layers": 2,
+  "units": 34
+ }
+}

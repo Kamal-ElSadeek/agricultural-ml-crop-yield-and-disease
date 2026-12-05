@@ -1,0 +1,8 @@
+{
+ "model": "LinearTrend",
+ "crop": "Rice, paddy",
+ "inner_ratio": 1.067484672728247,
+ "params": {
+  "window": 0
+ }
+}

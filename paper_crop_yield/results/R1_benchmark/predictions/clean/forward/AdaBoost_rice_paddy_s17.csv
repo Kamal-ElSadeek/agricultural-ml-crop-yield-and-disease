@@ -1,0 +1,25 @@
+arm,model,crop,country,year,y_true,y_pred
+clean,AdaBoost,"Rice, paddy",Algeria,2011,16081,14273.0
+clean,AdaBoost,"Rice, paddy",Algeria,2012,16667,14288.0
+clean,AdaBoost,"Rice, paddy",Algeria,2013,17778,14476.0
+clean,AdaBoost,"Rice, paddy",Egypt,2011,95670,94350.0
+clean,AdaBoost,"Rice, paddy",Egypt,2012,95296,94377.8
+clean,AdaBoost,"Rice, paddy",Egypt,2013,95865,94473.0
+clean,AdaBoost,"Rice, paddy",France,2011,56263,55123.106060606064
+clean,AdaBoost,"Rice, paddy",France,2012,55947,49370.97590361446
+clean,AdaBoost,"Rice, paddy",France,2013,39400,55280.96875
+clean,AdaBoost,"Rice, paddy",Greece,2011,81086,71209.16666666667
+clean,AdaBoost,"Rice, paddy",Greece,2012,74926,79866.25
+clean,AdaBoost,"Rice, paddy",Greece,2013,83964,75936.0
+clean,AdaBoost,"Rice, paddy",Italy,2011,60452,62894.944444444445
+clean,AdaBoost,"Rice, paddy",Italy,2012,68133,62446.80357142857
+clean,AdaBoost,"Rice, paddy",Italy,2013,66342,66487.10416666667
+clean,AdaBoost,"Rice, paddy",Morocco,2011,70236,68256.6
+clean,AdaBoost,"Rice, paddy",Morocco,2012,76015,68702.68
+clean,AdaBoost,"Rice, paddy",Morocco,2013,75433,72889.875
+clean,AdaBoost,"Rice, paddy",Spain,2011,75800,75732.5
+clean,AdaBoost,"Rice, paddy",Spain,2012,79739,75743.4
+clean,AdaBoost,"Rice, paddy",Spain,2013,77902,81933.0
+clean,AdaBoost,"Rice, paddy",Turkey,2011,90559,83978.0
+clean,AdaBoost,"Rice, paddy",Turkey,2012,73539,86650.0
+clean,AdaBoost,"Rice, paddy",Turkey,2013,81380,76252.58333333333

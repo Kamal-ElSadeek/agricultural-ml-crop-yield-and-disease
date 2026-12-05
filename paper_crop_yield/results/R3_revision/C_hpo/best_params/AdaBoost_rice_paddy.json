@@ -1,0 +1,16 @@
+{
+ "model": "AdaBoost",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8680518906377875,
+ "n_trials": 60,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 250,
+  "learning_rate": 0.31105968034870346,
+  "loss": "square",
+  "base_depth": 6
+ }
+}

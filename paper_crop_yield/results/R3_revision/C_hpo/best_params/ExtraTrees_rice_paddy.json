@@ -1,0 +1,16 @@
+{
+ "model": "ExtraTrees",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8494896493147752,
+ "n_trials": 60,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 200,
+  "max_depth": 20,
+  "min_samples_leaf": 9,
+  "max_features": "half"
+ }
+}

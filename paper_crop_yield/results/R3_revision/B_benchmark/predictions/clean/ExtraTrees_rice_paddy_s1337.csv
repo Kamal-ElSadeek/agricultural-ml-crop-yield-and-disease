@@ -1,0 +1,25 @@
+model,crop,country,year,y_true,y_pred
+ExtraTrees,"Rice, paddy",Algeria,2011,16081,14608.658
+ExtraTrees,"Rice, paddy",Algeria,2012,16667,14394.526
+ExtraTrees,"Rice, paddy",Algeria,2013,17778,15057.288
+ExtraTrees,"Rice, paddy",Egypt,2011,95670,94270.52
+ExtraTrees,"Rice, paddy",Egypt,2012,95296,94397.306
+ExtraTrees,"Rice, paddy",Egypt,2013,95865,94368.23
+ExtraTrees,"Rice, paddy",France,2011,56263,52021.53
+ExtraTrees,"Rice, paddy",France,2012,55947,53750.21
+ExtraTrees,"Rice, paddy",France,2013,39400,52599.994
+ExtraTrees,"Rice, paddy",Greece,2011,81086,73696.708
+ExtraTrees,"Rice, paddy",Greece,2012,74926,77207.302
+ExtraTrees,"Rice, paddy",Greece,2013,83964,74054.328
+ExtraTrees,"Rice, paddy",Italy,2011,60452,64784.664
+ExtraTrees,"Rice, paddy",Italy,2012,68133,65378.696
+ExtraTrees,"Rice, paddy",Italy,2013,66342,61777.098
+ExtraTrees,"Rice, paddy",Morocco,2011,70236,65930.076
+ExtraTrees,"Rice, paddy",Morocco,2012,76015,69435.078
+ExtraTrees,"Rice, paddy",Morocco,2013,75433,71235.686
+ExtraTrees,"Rice, paddy",Spain,2011,75800,75823.152
+ExtraTrees,"Rice, paddy",Spain,2012,79739,74387.836
+ExtraTrees,"Rice, paddy",Spain,2013,77902,78479.358
+ExtraTrees,"Rice, paddy",Turkey,2011,90559,83478.576
+ExtraTrees,"Rice, paddy",Turkey,2012,73539,86025.704
+ExtraTrees,"Rice, paddy",Turkey,2013,81380,80484.276

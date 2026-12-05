@@ -1,0 +1,17 @@
+{
+ "model": "DNN",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.9016207433079667,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.6997552011855721,
+  "lr": 0.00013099271863707844,
+  "dropout": 0.19569718603566685,
+  "batch": 16,
+  "layers": 2,
+  "units": 45
+ }
+}

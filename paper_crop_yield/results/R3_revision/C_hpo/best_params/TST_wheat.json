@@ -1,0 +1,21 @@
+{
+ "model": "TST",
+ "crop": "Wheat",
+ "inner_ratio": 0.8981516420498273,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8792130199531936,
+  "lookback": 3,
+  "lr": 0.0003185079793845548,
+  "dropout": 0.12172297240289714,
+  "batch": 64,
+  "d_model": 32,
+  "heads": 3,
+  "ff": 32,
+  "blocks": 2
+ }
+}

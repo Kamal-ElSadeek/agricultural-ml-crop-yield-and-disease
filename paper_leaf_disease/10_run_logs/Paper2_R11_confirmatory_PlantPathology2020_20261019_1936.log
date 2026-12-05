@@ -1,0 +1,135 @@
+[NbConvertApp] Converting notebook C:\Users\AUC\Documents\Kamal\codeAgri\revision\Paper2_R11_confirmatory_PlantPathology2020.ipynb to notebook
+C:\Users\AUC\anaconda3\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+C:\Users\AUC\anaconda3\Lib\site-packages\zmq\_future.py:693: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-10-20 02:17:13.820408: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-20 02:17:14.622651: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-10-20 02:17:39.401579: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-10-20 02:17:42.239239: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x1ac694c7450 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-10-20 02:17:42.240099: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-10-20 02:17:43.430126: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\Scripts\jupyter-nbconvert-script.py", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\jupyter_core\application.py", line 283, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\traitlets\config\application.py", line 1075, in launch_instance
+    app.start()
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbclient\client.py", line 1058, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbclient\client.py", line 914, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+r = pd.read_csv(RES); s17 = r[r.seed == 17].pivot(index="fold", columns="run", values="accuracy")
+ntr, nte = r[r.seed == 17].n_train.mean(), r[r.seed == 17].n_test.mean()
+tests = []
+for a, b, role in (("B_finetuned", "A", "primary"), ("B_finetuned", "B_frozen", "secondary"),
+                   ("B_frozen", "L3", "secondary"), ("L3", "A", "secondary")):
+    t = pc.corrected_ttest(100 * (s17[a] - s17[b]), ntr, nte); tests.append(dict(comparison=f"{a} - {b}", role=role, **t))
+tests = pd.DataFrame(tests); tests.to_csv(OUT / "confirmatory_tests.csv", index=False)
+print((100 * r.groupby("run")[["accuracy", "balanced_accuracy", "macro_f1"]].agg(["mean", "std"])).round(2).to_string())
+print(tests.round(4).to_string(index=False))
+print("\nSend back: every CSV in", OUT, "+ preregistration.json + zip of", OUT / "predictions")
+------------------
+
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mParserError[0m                               Traceback (most recent call last)
+Cell [1;32mIn[7], line 1[0m
+[1;32m----> 1[0m r [38;5;241m=[39m [43mpd[49m[38;5;241;43m.[39;49m[43mread_csv[49m[43m([49m[43mRES[49m[43m)[49m; s17 [38;5;241m=[39m r[r[38;5;241m.[39mseed [38;5;241m==[39m [38;5;241m17[39m][38;5;241m.[39mpivot(index[38;5;241m=[39m[38;5;124m"[39m[38;5;124mfold[39m[38;5;124m"[39m, columns[38;5;241m=[39m[38;5;124m"[39m[38;5;124mrun[39m[38;5;124m"[39m, values[38;5;241m=[39m[38;5;124m"[39m[38;5;124maccuracy[39m[38;5;124m"[39m)
+[0;32m      2[0m ntr, nte [38;5;241m=[39m r[r[38;5;241m.[39mseed [38;5;241m==[39m [38;5;241m17[39m][38;5;241m.[39mn_train[38;5;241m.[39mmean(), r[r[38;5;241m.[39mseed [38;5;241m==[39m [38;5;241m17[39m][38;5;241m.[39mn_test[38;5;241m.[39mmean()
+[0;32m      3[0m tests [38;5;241m=[39m []
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\io\parsers\readers.py:912[0m, in [0;36mread_csv[1;34m(filepath_or_buffer, sep, delimiter, header, names, index_col, usecols, dtype, engine, converters, true_values, false_values, skipinitialspace, skiprows, skipfooter, nrows, na_values, keep_default_na, na_filter, verbose, skip_blank_lines, parse_dates, infer_datetime_format, keep_date_col, date_parser, date_format, dayfirst, cache_dates, iterator, chunksize, compression, thousands, decimal, lineterminator, quotechar, quoting, doublequote, escapechar, comment, encoding, encoding_errors, dialect, on_bad_lines, delim_whitespace, low_memory, memory_map, float_precision, storage_options, dtype_backend)[0m
+[0;32m    899[0m kwds_defaults [38;5;241m=[39m _refine_defaults_read(
+[0;32m    900[0m     dialect,
+[0;32m    901[0m     delimiter,
+[1;32m   (...)[0m
+[0;32m    908[0m     dtype_backend[38;5;241m=[39mdtype_backend,
+[0;32m    909[0m )
+[0;32m    910[0m kwds[38;5;241m.[39mupdate(kwds_defaults)
+[1;32m--> 912[0m [38;5;28;01mreturn[39;00m [43m_read[49m[43m([49m[43mfilepath_or_buffer[49m[43m,[49m[43m [49m[43mkwds[49m[43m)[49m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\io\parsers\readers.py:583[0m, in [0;36m_read[1;34m(filepath_or_buffer, kwds)[0m
+[0;32m    580[0m     [38;5;28;01mreturn[39;00m parser
+[0;32m    582[0m [38;5;28;01mwith[39;00m parser:
+[1;32m--> 583[0m     [38;5;28;01mreturn[39;00m [43mparser[49m[38;5;241;43m.[39;49m[43mread[49m[43m([49m[43mnrows[49m[43m)[49m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\io\parsers\readers.py:1704[0m, in [0;36mTextFileReader.read[1;34m(self, nrows)[0m
+[0;32m   1697[0m nrows [38;5;241m=[39m validate_integer([38;5;124m"[39m[38;5;124mnrows[39m[38;5;124m"[39m, nrows)
+[0;32m   1698[0m [38;5;28;01mtry[39;00m:
+[0;32m   1699[0m     [38;5;66;03m# error: "ParserBase" has no attribute "read"[39;00m
+[0;32m   1700[0m     (
+[0;32m   1701[0m         index,
+[0;32m   1702[0m         columns,
+[0;32m   1703[0m         col_dict,
+[1;32m-> 1704[0m     ) [38;5;241m=[39m [38;5;28;43mself[39;49m[38;5;241;43m.[39;49m[43m_engine[49m[38;5;241;43m.[39;49m[43mread[49m[43m([49m[43m  [49m[38;5;66;43;03m# type: ignore[attr-defined][39;49;00m
+[0;32m   1705[0m [43m        [49m[43mnrows[49m
+[0;32m   1706[0m [43m    [49m[43m)[49m
+[0;32m   1707[0m [38;5;28;01mexcept[39;00m [38;5;167;01mException[39;00m:
+[0;32m   1708[0m     [38;5;28mself[39m[38;5;241m.[39mclose()
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\io\parsers\c_parser_wrapper.py:234[0m, in [0;36mCParserWrapper.read[1;34m(self, nrows)[0m
+[0;32m    232[0m [38;5;28;01mtry[39;00m:
+[0;32m    233[0m     [38;5;28;01mif[39;00m [38;5;28mself[39m[38;5;241m.[39mlow_memory:
+[1;32m--> 234[0m         chunks [38;5;241m=[39m [38;5;28;43mself[39;49m[38;5;241;43m.[39;49m[43m_reader[49m[38;5;241;43m.[39;49m[43mread_low_memory[49m[43m([49m[43mnrows[49m[43m)[49m
+[0;32m    235[0m         [38;5;66;03m# destructive to chunks[39;00m
+[0;32m    236[0m         data [38;5;241m=[39m _concatenate_chunks(chunks)
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\_libs\parsers.pyx:814[0m, in [0;36mpandas._libs.parsers.TextReader.read_low_memory[1;34m()[0m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\_libs\parsers.pyx:875[0m, in [0;36mpandas._libs.parsers.TextReader._read_rows[1;34m()[0m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\_libs\parsers.pyx:850[0m, in [0;36mpandas._libs.parsers.TextReader._tokenize_rows[1;34m()[0m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\_libs\parsers.pyx:861[0m, in [0;36mpandas._libs.parsers.TextReader._check_tokenize_status[1;34m()[0m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\pandas\_libs\parsers.pyx:2029[0m, in [0;36mpandas._libs.parsers.raise_parser_error[1;34m()[0m
+
+[1;31mParserError[0m: Error tokenizing data. C error: Expected 10 fields in line 32, saw 12
+
+

@@ -1,0 +1,14 @@
+[NbConvertApp] Converting notebook C:\Users\AUC\Documents\Kamal\codeAgri\revision\Paper2_R3_frozen_control_lab.ipynb to notebook
+C:\Users\AUC\anaconda3\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+C:\Users\AUC\anaconda3\Lib\site-packages\zmq\_future.py:693: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-10-19 20:29:23.003477: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-19 20:29:23.918456: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-10-19 20:29:47.459683: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-10-19 20:29:50.317545: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x1b3653b89c0 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-10-19 20:29:50.318409: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-10-19 20:29:51.462773: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+[NbConvertApp] Writing 362765 bytes to executed\Paper2_R3_frozen_control_lab_20261019_1936.ipynb

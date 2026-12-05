@@ -1,0 +1,12 @@
+[Sat 11/14/2026 11:56:00.76] mode=all stages=raw,audit,clean,report models=all quick=0 
+[NbConvertApp] Converting notebook Paper1_R1_unified_benchmark.ipynb to notebook
+2026-11-14 11:57:10.058647: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-14 11:57:11.131201: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 3472 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3060 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+2026-11-14 11:57:13.840680: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+2026-11-14 11:57:24.277968: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8906
+Could not load symbol cublasGetSmCountTarget from cublas64_11.dll. Error code 127
+C:\Users\Kamal\AppData\Local\Programs\Python\Python38\lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+[NbConvertApp] Writing 95285 bytes to C:\Users\Kamal\Downloads\Farm research\Paper1_Yield_Project\09_executed_notebooks\Paper1_R1_unified_benchmark_all_20261114_1154.ipynb
+[Sat 11/14/2026 12:12:51.11] OK 

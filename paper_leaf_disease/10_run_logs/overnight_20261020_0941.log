@@ -1,0 +1,12 @@
+[2026-10-20_09:41:55] python: C:\Users\AUC\anaconda3\envs\agri\python.exe
+[2026-10-20_09:41:58] sleep and hibernate on mains power set to Never
+[2026-10-20_09:41:59] R9 already finished - skipped
+[2026-10-20_09:41:59] START Paper2_R10_A_rerun_nested_ladder_leakage
+[2026-10-20_22:33:03] OK     Paper2_R10_A_rerun_nested_ladder_leakage
+[2026-10-20_22:33:03] START Paper2_R3_frozen_control_lab
+[2026-10-20_22:33:38] OK     Paper2_R3_frozen_control_lab
+[2026-10-20_22:33:39] START Paper2_R11_confirmatory_PlantPathology2020
+[2026-10-20_22:34:25] OK     Paper2_R11_confirmatory_PlantPathology2020
+[2026-10-20_22:34:26] START Paper2_R12_statistics_tables_figures
+[2026-10-20_22:35:07] OK     Paper2_R12_statistics_tables_figures
+[2026-10-20_22:35:08] ALL DONE. Problems: 

@@ -1,0 +1,24 @@
+{
+ "model": "TCN_TFT",
+ "crop": "Maize",
+ "inner_ratio": 0.8663579968457957,
+ "n_trials": 30,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 2,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.5464051082558716,
+  "lookback": 2,
+  "lr": 0.0005222782976982897,
+  "dropout": 0.36004686952557147,
+  "batch": 64,
+  "tcn_blocks": 2,
+  "filters": 32,
+  "kernel": 3,
+  "heads": 4,
+  "ff": 64,
+  "tblocks": 1,
+  "dense": 64
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "GRU",
+ "crop": "Maize",
+ "inner_ratio": 0.9551208378346322,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.7316761496223019,
+  "lookback": 2,
+  "lr": 0.0005887818929557066,
+  "dropout": 0.48053374527503995,
+  "batch": 16,
+  "layers": 1,
+  "units": 35
+ }
+}

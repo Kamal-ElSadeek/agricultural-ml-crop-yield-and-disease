@@ -1,0 +1,16 @@
+run,seed,fold,n_test,accuracy
+rice_legacy_augment_then_split,17,0,192,1.0
+rice_legacy_augment_then_split,17,1,192,1.0
+rice_legacy_augment_then_split,17,2,192,1.0
+rice_legacy_augment_then_split,17,3,192,1.0
+rice_legacy_augment_then_split,17,4,192,1.0
+rice_legacy_augment_then_split,42,0,192,1.0
+rice_legacy_augment_then_split,42,1,192,1.0
+rice_legacy_augment_then_split,42,2,192,1.0
+rice_legacy_augment_then_split,42,3,192,1.0
+rice_legacy_augment_then_split,42,4,192,1.0
+rice_legacy_augment_then_split,1337,0,192,1.0
+rice_legacy_augment_then_split,1337,1,192,1.0
+rice_legacy_augment_then_split,1337,2,192,1.0
+rice_legacy_augment_then_split,1337,3,192,1.0
+rice_legacy_augment_then_split,1337,4,192,1.0

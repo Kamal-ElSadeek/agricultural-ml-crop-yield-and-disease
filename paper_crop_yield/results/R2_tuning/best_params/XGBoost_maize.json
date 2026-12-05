@@ -1,0 +1,20 @@
+{
+ "model": "XGBoost",
+ "crop": "Maize",
+ "inner_ratio": 0.8028597513905392,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.4691175075921347,
+  "n_estimators": 250,
+  "learning_rate": 0.08691050559408414,
+  "max_depth": 4,
+  "subsample": 0.6013583269358238,
+  "colsample_bytree": 0.5332641151660632,
+  "min_child_weight": 10,
+  "reg_lambda": 0.001092890151993472,
+  "reg_alpha": 0.028244999156905298
+ }
+}

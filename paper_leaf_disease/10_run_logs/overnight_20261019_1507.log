@@ -1,0 +1,12 @@
+[2026-10-19_15:07:51] python: C:\Users\AUC\anaconda3\envs\agri\python.exe
+[2026-10-19_15:07:54] sleep and hibernate on mains power set to Never
+[2026-10-19_15:07:54] START Paper2_R9_manifest_and_duplicate_audit
+[2026-10-19_15:18:00] OK     Paper2_R9_manifest_and_duplicate_audit
+[2026-10-19_15:18:01] START Paper2_R10_A_rerun_nested_ladder_leakage
+[2026-10-19_16:15:44] FAILED Paper2_R10_A_rerun_nested_ladder_leakage - see logs\Paper2_R10_A_rerun_nested_ladder_leakage_20261019_1507.log
+[2026-10-19_16:15:44] Paper2_R3_frozen_control_lab - notebook not found in C:\Users\AUC\Documents\Kamal\codeAgri\revision\, skipped
+[2026-10-19_16:15:45] START Paper2_R11_confirmatory_PlantPathology2020
+[2026-10-19_16:31:02] FAILED Paper2_R11_confirmatory_PlantPathology2020 - see logs\Paper2_R11_confirmatory_PlantPathology2020_20261019_1507.log
+[2026-10-19_16:31:03] START Paper2_R12_statistics_tables_figures
+[2026-10-19_16:31:27] FAILED Paper2_R12_statistics_tables_figures - see logs\Paper2_R12_statistics_tables_figures_20261019_1507.log
+[2026-10-19_16:31:27] ALL DONE. Problems:  Paper2_R10_A_rerun_nested_ladder_leakage Paper2_R3_frozen_control_lab(missing) Paper2_R11_confirmatory_PlantPathology2020 Paper2_R12_statistics_tables_figures

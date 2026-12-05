@@ -1,0 +1,19 @@
+{
+ "model": "LightGBM",
+ "crop": "Maize",
+ "inner_ratio": 0.7034729592056774,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9801094419520862,
+  "n_estimators": 550,
+  "learning_rate": 0.18965883543531895,
+  "num_leaves": 28,
+  "min_child_samples": 33,
+  "feature_fraction": 0.6434145836813533,
+  "bagging_fraction": 0.7295733856428835,
+  "lambda_l2": 1.510367967539037
+ }
+}

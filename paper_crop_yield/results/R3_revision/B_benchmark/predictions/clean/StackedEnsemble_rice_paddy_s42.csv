@@ -1,0 +1,25 @@
+model,crop,country,year,y_true,y_pred
+StackedEnsemble,"Rice, paddy",Algeria,2011,16081,19528.308060134204
+StackedEnsemble,"Rice, paddy",Algeria,2012,16667,21126.86318967741
+StackedEnsemble,"Rice, paddy",Algeria,2013,17778,22293.790112718245
+StackedEnsemble,"Rice, paddy",Egypt,2011,95670,97280.69179098633
+StackedEnsemble,"Rice, paddy",Egypt,2012,95296,102816.31444688205
+StackedEnsemble,"Rice, paddy",Egypt,2013,95865,103672.98816541066
+StackedEnsemble,"Rice, paddy",France,2011,56263,55440.45544204069
+StackedEnsemble,"Rice, paddy",France,2012,55947,57918.7658894316
+StackedEnsemble,"Rice, paddy",France,2013,39400,66973.92998676344
+StackedEnsemble,"Rice, paddy",Greece,2011,81086,74910.16164777182
+StackedEnsemble,"Rice, paddy",Greece,2012,74926,83349.66941042595
+StackedEnsemble,"Rice, paddy",Greece,2013,83964,78593.52634222654
+StackedEnsemble,"Rice, paddy",Italy,2011,60452,46558.21031569158
+StackedEnsemble,"Rice, paddy",Italy,2012,68133,69310.68733422687
+StackedEnsemble,"Rice, paddy",Italy,2013,66342,88491.22022588934
+StackedEnsemble,"Rice, paddy",Morocco,2011,70236,81773.92257213959
+StackedEnsemble,"Rice, paddy",Morocco,2012,76015,80359.56886712913
+StackedEnsemble,"Rice, paddy",Morocco,2013,75433,73259.47851056012
+StackedEnsemble,"Rice, paddy",Spain,2011,75800,68585.53864940273
+StackedEnsemble,"Rice, paddy",Spain,2012,79739,74728.67397503086
+StackedEnsemble,"Rice, paddy",Spain,2013,77902,84200.93202324827
+StackedEnsemble,"Rice, paddy",Turkey,2011,90559,91405.08566524497
+StackedEnsemble,"Rice, paddy",Turkey,2012,73539,95641.36407407222
+StackedEnsemble,"Rice, paddy",Turkey,2013,81380,79262.65311067877

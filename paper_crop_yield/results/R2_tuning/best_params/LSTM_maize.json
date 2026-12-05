@@ -1,0 +1,17 @@
+{
+ "model": "LSTM",
+ "crop": "Maize",
+ "inner_ratio": 0.9234059078025459,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "lookback": 3,
+  "lr": 0.004451626645737467,
+  "dropout": 0.0388161212196011,
+  "batch": 64,
+  "layers": 2,
+  "units": 78
+ }
+}

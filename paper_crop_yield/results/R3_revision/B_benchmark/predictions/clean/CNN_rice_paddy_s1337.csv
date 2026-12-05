@@ -1,0 +1,25 @@
+model,crop,country,year,y_true,y_pred
+CNN,"Rice, paddy",Algeria,2011,16081,15907.867
+CNN,"Rice, paddy",Algeria,2012,16667,16335.547
+CNN,"Rice, paddy",Algeria,2013,17778,18368.129
+CNN,"Rice, paddy",Egypt,2011,95670,99096.75
+CNN,"Rice, paddy",Egypt,2012,95296,99438.195
+CNN,"Rice, paddy",Egypt,2013,95865,98971.07
+CNN,"Rice, paddy",France,2011,56263,57443.688
+CNN,"Rice, paddy",France,2012,55947,56946.56
+CNN,"Rice, paddy",France,2013,39400,57629.62
+CNN,"Rice, paddy",Greece,2011,81086,72040.6
+CNN,"Rice, paddy",Greece,2012,74926,72651.57
+CNN,"Rice, paddy",Greece,2013,83964,73563.37
+CNN,"Rice, paddy",Italy,2011,60452,61556.45
+CNN,"Rice, paddy",Italy,2012,68133,61061.875
+CNN,"Rice, paddy",Italy,2013,66342,60012.63
+CNN,"Rice, paddy",Morocco,2011,70236,67196.086
+CNN,"Rice, paddy",Morocco,2012,76015,69578.44
+CNN,"Rice, paddy",Morocco,2013,75433,73390.07
+CNN,"Rice, paddy",Spain,2011,75800,71216.02
+CNN,"Rice, paddy",Spain,2012,79739,71484.234
+CNN,"Rice, paddy",Spain,2013,77902,72359.08
+CNN,"Rice, paddy",Turkey,2011,90559,73570.35
+CNN,"Rice, paddy",Turkey,2012,73539,79137.38
+CNN,"Rice, paddy",Turkey,2013,81380,78404.336

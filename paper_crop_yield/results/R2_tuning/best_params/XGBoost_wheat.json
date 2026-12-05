@@ -1,0 +1,20 @@
+{
+ "model": "XGBoost",
+ "crop": "Wheat",
+ "inner_ratio": 0.8965984393903799,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.7596003008081673,
+  "n_estimators": 150,
+  "learning_rate": 0.0398775526845384,
+  "max_depth": 3,
+  "subsample": 0.9350145533165675,
+  "colsample_bytree": 0.9121302651068556,
+  "min_child_weight": 5,
+  "reg_lambda": 0.004141354427458751,
+  "reg_alpha": 0.022201306406344722
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "LightGBM",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8729916669893594,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8541849330590596,
+  "n_estimators": 150,
+  "learning_rate": 0.0433335556307813,
+  "num_leaves": 44,
+  "min_child_samples": 14,
+  "feature_fraction": 0.8503563538343459,
+  "bagging_fraction": 0.5422310654808001,
+  "lambda_l2": 0.002063900704342722
+ }
+}

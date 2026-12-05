@@ -1,0 +1,25 @@
+arm,model,crop,country,year,y_true,y_pred
+clean,TST,"Rice, paddy",Algeria,2011,16081.0,29987.775
+clean,TST,"Rice, paddy",Algeria,2012,16667.0,30012.842
+clean,TST,"Rice, paddy",Algeria,2013,17778.0,29795.111
+clean,TST,"Rice, paddy",Egypt,2011,95670.0,88863.13
+clean,TST,"Rice, paddy",Egypt,2012,95296.0,89084.72
+clean,TST,"Rice, paddy",Egypt,2013,95865.0,89532.414
+clean,TST,"Rice, paddy",France,2011,56263.0,55844.242
+clean,TST,"Rice, paddy",France,2012,55947.0,55739.375
+clean,TST,"Rice, paddy",France,2013,39400.0,55373.69
+clean,TST,"Rice, paddy",Greece,2011,81086.0,67918.4
+clean,TST,"Rice, paddy",Greece,2012,74926.0,72028.445
+clean,TST,"Rice, paddy",Greece,2013,83964.0,70262.65
+clean,TST,"Rice, paddy",Italy,2011,60452.0,57033.22
+clean,TST,"Rice, paddy",Italy,2012,68133.0,56736.492
+clean,TST,"Rice, paddy",Italy,2013,66342.0,56353.344
+clean,TST,"Rice, paddy",Morocco,2011,70236.0,72590.92
+clean,TST,"Rice, paddy",Morocco,2012,76015.0,72924.97
+clean,TST,"Rice, paddy",Morocco,2013,75433.0,77779.96
+clean,TST,"Rice, paddy",Spain,2011,75800.0,82495.64
+clean,TST,"Rice, paddy",Spain,2012,79739.0,86492.36
+clean,TST,"Rice, paddy",Spain,2013,77902.0,88000.05
+clean,TST,"Rice, paddy",Turkey,2011,90559.0,84365.6
+clean,TST,"Rice, paddy",Turkey,2012,73539.0,83102.51
+clean,TST,"Rice, paddy",Turkey,2013,81380.0,85061.48

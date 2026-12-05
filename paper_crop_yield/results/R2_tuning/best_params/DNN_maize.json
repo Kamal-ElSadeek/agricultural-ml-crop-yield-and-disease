@@ -1,0 +1,17 @@
+{
+ "model": "DNN",
+ "crop": "Maize",
+ "inner_ratio": 0.9177994794171356,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.5275885995866356,
+  "lr": 0.0001441116402303058,
+  "dropout": 0.03741863301634913,
+  "batch": 16,
+  "layers": 3,
+  "units": 67
+ }
+}

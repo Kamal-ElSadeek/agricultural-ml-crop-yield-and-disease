@@ -1,0 +1,25 @@
+arm,model,crop,country,year,y_true,y_pred
+clean,LSTM,"Rice, paddy",Algeria,2011,16081.0,13687.664
+clean,LSTM,"Rice, paddy",Algeria,2012,16667.0,13934.977
+clean,LSTM,"Rice, paddy",Algeria,2013,17778.0,14739.754
+clean,LSTM,"Rice, paddy",Egypt,2011,95670.0,97503.2
+clean,LSTM,"Rice, paddy",Egypt,2012,95296.0,97033.81
+clean,LSTM,"Rice, paddy",Egypt,2013,95865.0,96793.92
+clean,LSTM,"Rice, paddy",France,2011,56263.0,58811.047
+clean,LSTM,"Rice, paddy",France,2012,55947.0,58701.285
+clean,LSTM,"Rice, paddy",France,2013,39400.0,58028.11
+clean,LSTM,"Rice, paddy",Greece,2011,81086.0,75132.516
+clean,LSTM,"Rice, paddy",Greece,2012,74926.0,75608.266
+clean,LSTM,"Rice, paddy",Greece,2013,83964.0,75516.28
+clean,LSTM,"Rice, paddy",Italy,2011,60452.0,63926.36
+clean,LSTM,"Rice, paddy",Italy,2012,68133.0,64174.246
+clean,LSTM,"Rice, paddy",Italy,2013,66342.0,63696.605
+clean,LSTM,"Rice, paddy",Morocco,2011,70236.0,70006.55
+clean,LSTM,"Rice, paddy",Morocco,2012,76015.0,70764.62
+clean,LSTM,"Rice, paddy",Morocco,2013,75433.0,73978.44
+clean,LSTM,"Rice, paddy",Spain,2011,75800.0,72496.47
+clean,LSTM,"Rice, paddy",Spain,2012,79739.0,73578.984
+clean,LSTM,"Rice, paddy",Spain,2013,77902.0,73581.51
+clean,LSTM,"Rice, paddy",Turkey,2011,90559.0,75579.83
+clean,LSTM,"Rice, paddy",Turkey,2012,73539.0,77751.84
+clean,LSTM,"Rice, paddy",Turkey,2013,81380.0,77883.52

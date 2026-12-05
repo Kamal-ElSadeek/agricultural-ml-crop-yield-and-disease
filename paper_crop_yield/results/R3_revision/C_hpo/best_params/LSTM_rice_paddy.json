@@ -1,0 +1,19 @@
+{
+ "model": "LSTM",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.9469603991504153,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 1,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9884211239919998,
+  "lookback": 2,
+  "lr": 0.0014381892515902776,
+  "dropout": 0.20669257159253052,
+  "batch": 16,
+  "layers": 2,
+  "units": 23
+ }
+}

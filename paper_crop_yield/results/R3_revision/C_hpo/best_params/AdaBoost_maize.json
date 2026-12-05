@@ -1,0 +1,17 @@
+{
+ "model": "AdaBoost",
+ "crop": "Maize",
+ "inner_ratio": 0.8168651989887917,
+ "n_trials": 60,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.8675038392724566,
+  "n_estimators": 100,
+  "learning_rate": 0.1782044138921105,
+  "loss": "linear",
+  "base_depth": 5
+ }
+}

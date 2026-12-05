@@ -1,0 +1,25 @@
+model,crop,country,year,y_true,y_pred
+RandomForest,"Rice, paddy",Algeria,2011,16081,15464.798
+RandomForest,"Rice, paddy",Algeria,2012,16667,14984.868
+RandomForest,"Rice, paddy",Algeria,2013,17778,15528.072
+RandomForest,"Rice, paddy",Egypt,2011,95670,93665.756
+RandomForest,"Rice, paddy",Egypt,2012,95296,94746.074
+RandomForest,"Rice, paddy",Egypt,2013,95865,94903.024
+RandomForest,"Rice, paddy",France,2011,56263,52151.312
+RandomForest,"Rice, paddy",France,2012,55947,54211.364
+RandomForest,"Rice, paddy",France,2013,39400,54959.89
+RandomForest,"Rice, paddy",Greece,2011,81086,73438.966
+RandomForest,"Rice, paddy",Greece,2012,74926,79205.878
+RandomForest,"Rice, paddy",Greece,2013,83964,73610.78
+RandomForest,"Rice, paddy",Italy,2011,60452,61350.7
+RandomForest,"Rice, paddy",Italy,2012,68133,65890.57
+RandomForest,"Rice, paddy",Italy,2013,66342,67869.448
+RandomForest,"Rice, paddy",Morocco,2011,70236,68851.708
+RandomForest,"Rice, paddy",Morocco,2012,76015,70783.14
+RandomForest,"Rice, paddy",Morocco,2013,75433,71595.094
+RandomForest,"Rice, paddy",Spain,2011,75800,73103.456
+RandomForest,"Rice, paddy",Spain,2012,79739,73271.872
+RandomForest,"Rice, paddy",Spain,2013,77902,79603.588
+RandomForest,"Rice, paddy",Turkey,2011,90559,84991.628
+RandomForest,"Rice, paddy",Turkey,2012,73539,88668.472
+RandomForest,"Rice, paddy",Turkey,2013,81380,77490.83

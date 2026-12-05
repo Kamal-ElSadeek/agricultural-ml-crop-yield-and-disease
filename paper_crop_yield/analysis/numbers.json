@@ -1,0 +1,27 @@
+{
+ "parc_conformal": {
+  "Maize": [
+   85.7,
+   55.1
+  ],
+  "Rice, paddy": [
+   87.5,
+   22.2
+  ],
+  "Wheat": [
+   88.9,
+   57.5
+  ]
+ },
+ "pool_counts": {
+  "global_crop": 17,
+  "global_all": 14,
+  "med_crop": 8
+ },
+ "target_counts": {
+  "growth": 24,
+  "level": 12,
+  "NaN": 3
+ },
+ "n_pairs": 39
+}

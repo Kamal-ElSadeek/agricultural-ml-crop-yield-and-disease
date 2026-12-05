@@ -1,0 +1,20 @@
+{
+ "model": "TCN",
+ "crop": "Wheat",
+ "inner_ratio": 0.8946575552329304,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 1,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8585246688775271,
+  "lookback": 3,
+  "lr": 0.00371678451021652,
+  "dropout": 0.17664062589030977,
+  "batch": 64,
+  "filters": 17,
+  "kernel": 2,
+  "levels": 2
+ }
+}

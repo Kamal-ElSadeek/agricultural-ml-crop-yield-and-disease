@@ -1,0 +1,3 @@
+# keep files byte-identical so the SHA-256 lists stay valid on every platform
+paper_leaf_disease/** -text
+paper_crop_yield/** -text

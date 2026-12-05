@@ -1,0 +1,15 @@
+{
+ "model": "ExtraTrees",
+ "crop": "Wheat",
+ "inner_ratio": 0.8762541874905526,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 300,
+  "max_depth": 12,
+  "min_samples_leaf": 6,
+  "max_features": "half"
+ }
+}

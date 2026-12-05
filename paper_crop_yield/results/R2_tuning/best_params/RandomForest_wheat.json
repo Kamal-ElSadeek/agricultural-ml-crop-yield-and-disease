@@ -1,0 +1,15 @@
+{
+ "model": "RandomForest",
+ "crop": "Wheat",
+ "inner_ratio": 0.8706582747261409,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 1,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 800,
+  "max_depth": 0,
+  "min_samples_leaf": 3,
+  "max_features": "sqrt"
+ }
+}

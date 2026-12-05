@@ -1,0 +1,19 @@
+{
+ "model": "PARC",
+ "crop": "Maize",
+ "inner_ratio": 0.6697643009765509,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "lam": 0.982417167460241,
+  "learner": "lightgbm",
+  "n_estimators": 300,
+  "learning_rate": 0.04855010944936169,
+  "num_leaves": 18,
+  "min_child_samples": 18,
+  "feature_fraction": 0.7202222632228616,
+  "bagging_fraction": 0.5988893831193116,
+  "lambda_l2": 0.008182309398273609
+ }
+}

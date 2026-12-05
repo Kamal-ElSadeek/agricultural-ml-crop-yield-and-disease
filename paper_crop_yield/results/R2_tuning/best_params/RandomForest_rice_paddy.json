@@ -1,0 +1,16 @@
+{
+ "model": "RandomForest",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8708257457749294,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.9729525779398696,
+  "n_estimators": 700,
+  "max_depth": 20,
+  "min_samples_leaf": 7,
+  "max_features": "all"
+ }
+}

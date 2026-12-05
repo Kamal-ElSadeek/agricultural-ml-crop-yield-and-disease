@@ -1,0 +1,25 @@
+arm,model,crop,country,year,y_true,y_pred
+clean,XGBoost,"Rice, paddy",Algeria,2011,16081,15081.312
+clean,XGBoost,"Rice, paddy",Algeria,2012,16667,16168.159
+clean,XGBoost,"Rice, paddy",Algeria,2013,17778,15717.374
+clean,XGBoost,"Rice, paddy",Egypt,2011,95670,96630.195
+clean,XGBoost,"Rice, paddy",Egypt,2012,95296,95487.09
+clean,XGBoost,"Rice, paddy",Egypt,2013,95865,95065.11
+clean,XGBoost,"Rice, paddy",France,2011,56263,50817.133
+clean,XGBoost,"Rice, paddy",France,2012,55947,55125.754
+clean,XGBoost,"Rice, paddy",France,2013,39400,56639.984
+clean,XGBoost,"Rice, paddy",Greece,2011,81086,73887.5
+clean,XGBoost,"Rice, paddy",Greece,2012,74926,78850.14
+clean,XGBoost,"Rice, paddy",Greece,2013,83964,74109.484
+clean,XGBoost,"Rice, paddy",Italy,2011,60452,62977.29
+clean,XGBoost,"Rice, paddy",Italy,2012,68133,66237.93
+clean,XGBoost,"Rice, paddy",Italy,2013,66342,64419.395
+clean,XGBoost,"Rice, paddy",Morocco,2011,70236,69247.734
+clean,XGBoost,"Rice, paddy",Morocco,2012,76015,70107.56
+clean,XGBoost,"Rice, paddy",Morocco,2013,75433,70514.63
+clean,XGBoost,"Rice, paddy",Spain,2011,75800,72581.77
+clean,XGBoost,"Rice, paddy",Spain,2012,79739,72490.34
+clean,XGBoost,"Rice, paddy",Spain,2013,77902,77634.37
+clean,XGBoost,"Rice, paddy",Turkey,2011,90559,85278.77
+clean,XGBoost,"Rice, paddy",Turkey,2012,73539,90195.95
+clean,XGBoost,"Rice, paddy",Turkey,2013,81380,77100.41

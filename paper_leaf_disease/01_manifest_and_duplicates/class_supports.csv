@@ -1,0 +1,50 @@
+cls,support,dataset
+Bacterial leaf blight,40,rice
+Brown spot,40,rice
+Leaf smut,40,rice
+Apple___Apple_scab,630,apple
+Apple___Black_rot,621,apple
+Apple___Cedar_apple_rust,275,apple
+Apple___healthy,1645,apple
+Tomato___Bacterial_spot,2127,tomato
+Tomato___Early_blight,1000,tomato
+Tomato___Late_blight,1909,tomato
+Tomato___Leaf_Mold,952,tomato
+Tomato___Septoria_leaf_spot,1771,tomato
+Tomato___Spider_mites Two-spotted_spider_mite,1676,tomato
+Tomato___Target_Spot,1404,tomato
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,5357,tomato
+Tomato___Tomato_mosaic_virus,373,tomato
+Tomato___healthy,1591,tomato
+CBB,1087,cassava
+CBSD,2189,cassava
+CGM,2386,cassava
+CMD,13158,cassava
+Healthy,2577,cassava
+Apple Scab Leaf,93,plantdoc
+Apple leaf,91,plantdoc
+Apple rust leaf,88,plantdoc
+Bell_pepper leaf,61,plantdoc
+Bell_pepper leaf spot,71,plantdoc
+Blueberry leaf,115,plantdoc
+Cherry leaf,57,plantdoc
+Corn Gray leaf spot,68,plantdoc
+Corn leaf blight,191,plantdoc
+Corn rust leaf,116,plantdoc
+Peach leaf,111,plantdoc
+Potato leaf early blight,116,plantdoc
+Potato leaf late blight,105,plantdoc
+Raspberry leaf,119,plantdoc
+Soyabean leaf,65,plantdoc
+Squash Powdery mildew leaf,130,plantdoc
+Strawberry leaf,96,plantdoc
+Tomato Early blight leaf,88,plantdoc
+Tomato Septoria leaf spot,151,plantdoc
+Tomato leaf,63,plantdoc
+Tomato leaf bacterial spot,110,plantdoc
+Tomato leaf late blight,111,plantdoc
+Tomato leaf mosaic virus,54,plantdoc
+Tomato leaf yellow virus,76,plantdoc
+Tomato mold leaf,91,plantdoc
+grape leaf,69,plantdoc
+grape leaf black rot,64,plantdoc

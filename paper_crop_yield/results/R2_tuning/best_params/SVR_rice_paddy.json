@@ -1,0 +1,15 @@
+{
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8740623150800657,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "C": 1.5602595868534528,
+  "epsilon": 0.011594236394342941,
+  "kernel": "rbf",
+  "gamma": 0.00013297937018045018
+ }
+}

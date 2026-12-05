@@ -1,0 +1,17 @@
+{
+ "model": "GRU",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8969910276926356,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "lookback": 3,
+  "lr": 0.0020929797501092837,
+  "dropout": 0.3388992597859494,
+  "batch": 64,
+  "layers": 2,
+  "units": 66
+ }
+}

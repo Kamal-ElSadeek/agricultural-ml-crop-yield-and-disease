@@ -1,0 +1,23 @@
+{
+ "model": "GNN_TST",
+ "crop": "Maize",
+ "inner_ratio": 0.7926226593369973,
+ "n_trials": 30,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9795504790708123,
+  "lookback": 2,
+  "lr": 0.0003710010479195444,
+  "dropout": 0.06026505841146085,
+  "batch": 64,
+  "d_model": 32,
+  "heads": 4,
+  "ff": 128,
+  "blocks": 2,
+  "dense": 32,
+  "gdim": 16
+ }
+}

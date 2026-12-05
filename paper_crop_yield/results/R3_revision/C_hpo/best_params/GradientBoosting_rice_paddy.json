@@ -1,0 +1,18 @@
+{
+ "model": "GradientBoosting",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8313336550353616,
+ "n_trials": 60,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9909741430307658,
+  "n_estimators": 1000,
+  "learning_rate": 0.009981191860020689,
+  "max_depth": 3,
+  "subsample": 0.5132590496576779,
+  "min_samples_leaf": 8
+ }
+}

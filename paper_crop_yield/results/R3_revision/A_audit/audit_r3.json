@@ -1,0 +1,161 @@
+{
+ "rows": 28242,
+ "unique_keys": 13130,
+ "keys_with_copies": 3837,
+ "extra_copies": 15112,
+ "max_copies": 22,
+ "max_copies_key": [
+  "India",
+  "Cassava",
+  "1990"
+ ],
+ "exact_duplicate_rows_removed_by_drop_duplicates": 2310,
+ "rows_after_drop_duplicates": 25932,
+ "years_present": [
+  1990,
+  1991,
+  1992,
+  1993,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2000,
+  2001,
+  2002,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013
+ ],
+ "years_missing_1990_2013": [
+  2003
+ ],
+ "countries_with_constant_rain": 101,
+ "country_years_where_pesticides_differ_between_crops": 0,
+ "rainfall_csv_years": [
+  1985,
+  1986,
+  1987,
+  1989,
+  1990,
+  1991,
+  1992,
+  1993,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2000,
+  2001,
+  2002,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017
+ ],
+ "temp_csv_years": [
+  1743,
+  2013
+ ],
+ "temp_csv_countries": 137,
+ "temp_csv_country_years_gt1_all": 7994,
+ "temp_csv_max_records_all": 52,
+ "temp_csv_country_years_gt1_1990_2013": 936,
+ "temp_csv_max_records_1990_2013": 52,
+ "temp_csv_example_max_1990_2013": [
+  "United States",
+  "1990"
+ ],
+ "temp_csv_egypt_2005_values": [
+  21.08,
+  22.01
+ ],
+ "series_gaps_total": 581,
+ "series_gaps_2004_after_2002": 572,
+ "series_gaps_other": [
+  [
+   "Algeria",
+   "Sorghum",
+   "1995",
+   "1993.0"
+  ],
+  [
+   "Azerbaijan",
+   "Sorghum",
+   "2000",
+   "1998.0"
+  ],
+  [
+   "Azerbaijan",
+   "Sorghum",
+   "2006",
+   "2000.0"
+  ],
+  [
+   "Azerbaijan",
+   "Sorghum",
+   "2008",
+   "2006.0"
+  ],
+  [
+   "Azerbaijan",
+   "Sorghum",
+   "2012",
+   "2008.0"
+  ],
+  [
+   "Azerbaijan",
+   "Soybeans",
+   "2004",
+   "2001.0"
+  ],
+  [
+   "Germany",
+   "Soybeans",
+   "2006",
+   "2002.0"
+  ],
+  [
+   "Mauritius",
+   "Rice, paddy",
+   "2008",
+   "1992.0"
+  ],
+  [
+   "Tajikistan",
+   "Soybeans",
+   "2006",
+   "2004.0"
+  ]
+ ],
+ "med_wheat_rows_lag1_from_wrong_year_rowshift": 14,
+ "med_wheat_rows_any_lag_differs_rowshift": 42,
+ "med_wheat_training_rows_lost_calendar_lags": 42,
+ "med_maize_rows_lag1_from_wrong_year_rowshift": 13,
+ "med_maize_rows_any_lag_differs_rowshift": 39,
+ "med_maize_training_rows_lost_calendar_lags": 39,
+ "med_rice_paddy_rows_lag1_from_wrong_year_rowshift": 8,
+ "med_rice_paddy_rows_any_lag_differs_rowshift": 24,
+ "med_rice_paddy_training_rows_lost_calendar_lags": 24
+}

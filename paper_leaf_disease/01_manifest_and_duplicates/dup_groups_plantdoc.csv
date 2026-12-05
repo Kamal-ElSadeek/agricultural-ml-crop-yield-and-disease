@@ -1,0 +1,125 @@
+row,path,cls,group,sha256,dhash,group_size,group_n_labels,group_identical_file
+35,Apple Scab Leaf\train__Apple-Scab1.jpg,Apple Scab Leaf,35,543670df5dc360f673b99f155a8672eb5661451bca9ef2137cf11940be8426eb,35ba5eee44d6aac1,2,1,False
+50,Apple Scab Leaf\train__applescab.jpg,Apple Scab Leaf,35,d46084bf18335b75d62302ecd7aa9e42a827c9ce505b2ede5ea5427bf1835b4d,35ba5ece44d6aac1,2,1,False
+198,Apple rust leaf\train__20130802_111648.jpg,Apple rust leaf,198,45d1b1f228033bc803db94dcb711bb7bb94e8687f5cb49e75a2c506b301a9677,d7d73636adc56ab6,2,1,False
+269,Apple rust leaf\train__thumb-20130802_111648.jpg,Apple rust leaf,198,25cd61bc03518ad06ed81432fbb9a676dbf8db431de1593c77b18bee8f0acd6a,d7d52636adc56af6,2,1,False
+372,Bell_pepper leaf spot\train__green-pepper-plant-diseases-bacterial-spot-on-pepper-plant-green-pepper-plant-diseases-photos.jpg,Bell_pepper leaf spot,372,9c3bc93d2381f7b26b7ef9556439686e157304068c6cf1fe62338340a158af22,b2cd5b4954d39138,2,1,False
+398,Bell_pepper leaf spot\train__peppers_bacterial_spot_zoom.jpg,Bell_pepper leaf spot,372,6e6576bfdf851d2879633424d4aedfa5d98925d166c0af466424febb2aee395d,f2cd5a4954d39138,2,1,False
+375,Bell_pepper leaf spot\train__image_1500x1500%253E.jpeg_1467983528.jpg,Bell_pepper leaf spot,375,cc201610a8a8288d6d55d02fc26490deb79ac1e1ae720a12244c0e3e2cacece2,1569ae9ab1d43762,2,1,False
+380,Bell_pepper leaf spot\train__image_original.jpeg_1472603886.jpg,Bell_pepper leaf spot,375,cd43c5a1b508cbd6254912337b3c9dc771a60d0a0b3d4fdb914b82709b825e06,1569ae9ab1d43762,2,1,False
+376,Bell_pepper leaf spot\train__image_1500x1500%253E.jpeg_1472603885.jpg,Bell_pepper leaf spot,376,25b0571b5676d2c1859fca721650569e603e0c1e2335f293377e940b62a37b1f,8f1d2f4f16541600,2,1,False
+379,Bell_pepper leaf spot\train__image_original.jpeg_1472603885.jpg,Bell_pepper leaf spot,376,40899946df44642bf0baf19c78b6ed03d76b44c7384bd5b1b2de4cae29cf5486,8f1d2f4f165c1200,2,1,False
+399,Bell_pepper leaf spot\train__Septoria-leaf-spot.jpg,Bell_pepper leaf spot,399,8359148b53be0c6f35e0315cbfafc0a60621e699d33e0f12b847ce412ea38562,f5b6878bd5d55575,2,2,False
+1901,Tomato Septoria leaf spot\train__tomato-blight-treatment-blight.jpg,Tomato Septoria leaf spot,399,e1f6af6a0bea097bf8c35931904c8def0b9c20305e57df6ea432223a31108095,f5b6878bd5d55165,2,2,False
+404,Blueberry leaf\test__blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,Blueberry leaf,404,07b9b0a3395d6643e0033f5327c188305479c20a67b9e0081efec85139d63306,a38b9a59eba57905,2,1,True
+453,Blueberry leaf\train__blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,Blueberry leaf,404,07b9b0a3395d6643e0033f5327c188305479c20a67b9e0081efec85139d63306,a38b9a59eba57905,2,1,True
+576,Corn Gray leaf spot\test__IMG_42231.jpg,Corn Gray leaf spot,576,ee3838e2249e671b7b4510b0d3831f30882e2bcbf20c9c8c42ee8f4e1b95fcce,358548f27478ce86,2,2,True
+779,Corn leaf blight\train__IMG_42231.jpg,Corn leaf blight,576,ee3838e2249e671b7b4510b0d3831f30882e2bcbf20c9c8c42ee8f4e1b95fcce,358548f27478ce86,2,2,True
+587,Corn Gray leaf spot\train__2015070295153021.jpg,Corn Gray leaf spot,587,6e777d1b6829140e66573f918c0f1681ca4cd2979859c37435c84977153ec223,a9a1a2a8a1e0edd3,2,2,True
+651,Corn leaf blight\test__2015070295153021.jpg,Corn leaf blight,587,6e777d1b6829140e66573f918c0f1681ca4cd2979859c37435c84977153ec223,a9a1a2a8a1e0edd3,2,2,True
+597,Corn Gray leaf spot\train__corn-gray-leaf-spot-f4.jpg,Corn Gray leaf spot,597,9120578a76fd8539da220def6e0609ebb2435decc7a9c34b949e46e86e794c8d,f8b0f2d9ae54f428,2,2,True
+654,Corn leaf blight\test__corn-gray-leaf-spot-f4.jpg,Corn leaf blight,597,9120578a76fd8539da220def6e0609ebb2435decc7a9c34b949e46e86e794c8d,f8b0f2d9ae54f428,2,2,True
+613,Corn Gray leaf spot\train__gls99-anamosa.jpg,Corn Gray leaf spot,613,1c420ab7b30b2dbf7436879f85faabae5550c15b2f04eed6eb20037f0479c9bf,5ccd5ece4cab236b,2,2,False
+761,Corn leaf blight\train__gls99-anamosa-400x334.jpg,Corn leaf blight,613,2bdc6dae1b05e27405e0fbb6e35f2137e2547acaffb9b1b519dcbe1dc038ef57,5ccd5ece4cab236b,2,2,False
+682,Corn leaf blight\train__28430_rel.jpg,Corn leaf blight,682,a0fae715f72f9137a708266a9118620f2d39fc6becfc072297f7a548559e0856,b1d1b5f242929a54,2,1,False
+683,Corn leaf blight\train__28430_web.jpg,Corn leaf blight,682,a446f8111ca8bdb2a6e3b17970d71302a2f253ffc5a5dbf1613228e782242e67,b1d1b5b24292aa55,2,1,False
+690,Corn leaf blight\train__bacterial-corn-1.jpg,Corn leaf blight,690,c83713992d548ac734c7405311dfd71afc6f9f9ac2e9781ba09ccd28178c28e5,e5d2a2cb23c9c1e2,2,1,False
+691,Corn leaf blight\train__bacterial-corn-300x300.jpg,Corn leaf blight,690,87a09564fbd01084ac532766d625dd4e4a7dc0af91f803e831d7271aedd2ad8e,e5d2a2cb23c9c1e2,2,1,False
+757,Corn leaf blight\train__Figure-2-.jpg,Corn leaf blight,757,678d2081bfc2715f98ef12faa3cf24f296011093a86c9b269daf1961df77f2e3,b2d2830286762575,2,1,False
+803,Corn leaf blight\train__Northern-corn-leaf-blight-NM-F2.jpg,Corn leaf blight,757,18900f842c15d79ac5f961e5d12bcfd191a5ca3b0215b92789562a1f898a7a35,b2d2830286762555,2,1,False
+991,Peach leaf\train__fresh-peach-fruits-green-leaves-15654533.jpg,Peach leaf,991,58fce5b8e68f92712301d9be19ae0d48ea1421ec405becd8b8d3b11e61d3055f,0032171b1b0f1fc0,2,1,False
+1036,Peach leaf\train__stock-photo-fresh-peach-fruits-with-green-leaves-isolated-on-white-background-59305621.jpg,Peach leaf,991,6c694c4591a3acfa57bd3df77d3bed26be1485a37b0018ab9bd53897e7e5876e,00361f1b1b0f1f00,2,1,False
+1014,Peach leaf\train__peach-leaves-isolated-white-background-43668179.jpg,Peach leaf,1014,f259a59f99d3c34b45ab1420be43c1be58e3360f8bf2fccfbbb34cbcea2f6098,000504670a090041,2,1,False
+1045,Peach leaf\train__stock-photo-peach-leaf-isolated-on-white-background-207823156.jpg,Peach leaf,1014,4f79b626ffd092dce9fd2537878b5710abdc1ebc3f6e77ff0f3c6beb0dea765a,000404660a090000,2,1,False
+1063,Potato leaf early blight\test__backus-056-potato-blight.jpg,Potato leaf early blight,1063,64c0f7b5701e815769bad881c0834ffb3b58018233fc3af42c3a1b7968f86973,96314aa8abd259eb,2,2,True
+1204,Potato leaf late blight\train__backus-056-potato-blight.jpg,Potato leaf late blight,1063,64c0f7b5701e815769bad881c0834ffb3b58018233fc3af42c3a1b7968f86973,96314aa8abd259eb,2,2,True
+1066,Potato leaf early blight\test__earlyblightpotato.jpg,Potato leaf early blight,1066,c339100d52667a90c43b2f7f36d969e5894849f621b1bbc4a5ba5cf6817b8cbe,093e647be9256114,2,2,False
+1745,Tomato Early blight leaf\train__earlyblightpotato.jpg,Tomato Early blight leaf,1066,d0c8a4d48ed9a3f9435d1affb82ac10e9a06adb0f2615ff62e83e21bdfa281fc,093e647be9256114,2,2,False
+1076,Potato leaf early blight\train__1421_0.jpeg_itok=FMtmgePj.jpg,Potato leaf early blight,1076,c53ad8d40c38debfbc0b79a87d0f3649c20b933a65f5b78a6931f59d06aad498,001611458b570e00,2,2,True
+1178,Potato leaf late blight\test__1421_0.jpeg_itok=FMtmgePj.jpg,Potato leaf late blight,1076,c53ad8d40c38debfbc0b79a87d0f3649c20b933a65f5b78a6931f59d06aad498,001611458b570e00,2,2,True
+1077,Potato leaf early blight\train__14321627273_58d893c3e2_potato-plant.jpg,Potato leaf early blight,1077,9ed101561e6c03eff8eb46223dd423da83a9ccd74050e1dbf867374924b9d84b,006068e0c0889008,2,2,False
+1186,Potato leaf late blight\train__14321627273_58d893c3e2_b.jpg,Potato leaf late blight,1077,4b16ae48d7489f97753d7488807b6005db82ddc8f4b3d831e297ce7824e7d4c0,007068e0c0889008,2,2,False
+1080,Potato leaf early blight\train__18028_1.jpg,Potato leaf early blight,1080,e5f14a70fc7a687a5846749d5499872c7c3320e81aea1358e481f7100b7ba242,6bce7dbed3cdef6d,2,2,True
+1188,Potato leaf late blight\train__24064_1.jpg,Potato leaf late blight,1080,e5f14a70fc7a687a5846749d5499872c7c3320e81aea1358e481f7100b7ba242,6bce7dbed3cdef6d,2,2,True
+1087,Potato leaf early blight\train__2OBH_29_Gardening_early_blight.jpg,Potato leaf early blight,1087,f748f35d0801ab88be6644598876bfc173fe281b0f01e2d12439eb53f9bde818,f5e6cbc9d483b965,2,2,False
+1741,Tomato Early blight leaf\train__Early_Blight_of_Tomato1687.jpg,Tomato Early blight leaf,1087,12ce0c3a8c2a2004e28e6927eddfa5199c1e7b5e1bc3f2cf6f1d9eb43824f620,f5e6cbc9d483bb65,2,2,False
+1088,Potato leaf early blight\train__36-early-blight-concentric-rings.jpg,Potato leaf early blight,1088,3491d3cbff6a350106d4d1bc21766378d5d64825246cb1b416d69795d001042d,286953828ac8a8b1,3,2,False
+1750,Tomato Early blight leaf\train__EBTomato.jpg,Tomato Early blight leaf,1088,9145ae957dc02636c9cae1d25e9b43fdc0ee330eb7131b12e244457d684ba326,696953828ac8a8b1,3,2,False
+1778,Tomato Early blight leaf\train__tomatoblight.jpg,Tomato Early blight leaf,1088,0d2d54e20fec032f1a9da367df05eb364e42cf1f18f83c0be6e86ed09f9b9abf,296953828ac8a8b1,3,2,False
+1090,Potato leaf early blight\train__45035_1.jpg,Potato leaf early blight,1090,adaee93874d17252870b7d4a49e8941af36309a0d1889afabd67aaf80fc0a261,a5b295f2fb53d82e,2,2,False
+1223,Potato leaf late blight\train__Late+blight+on+potato.jpg,Potato leaf late blight,1090,1d37b80d5b7061808cc5dae83ebb3665e69aa4f2baa3d6ecba4b49595762079d,a5b295f2fb53d82e,2,2,False
+1093,Potato leaf early blight\train__5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato leaf early blight,1093,a981ee59e5e1dcafd0d225f74369a05969200352c17743318c31987083ab6f4c,29756a70737172a5,3,3,True
+1181,Potato leaf late blight\test__5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato leaf late blight,1093,a981ee59e5e1dcafd0d225f74369a05969200352c17743318c31987083ab6f4c,29756a70737172a5,3,3,True
+2195,Tomato leaf late blight\train__tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,Tomato leaf late blight,1093,845e3cfb95badfa9fa06675c134833b9849915083bafff579e3b14d251938f0e,29756a60737172a5,3,3,False
+1102,Potato leaf early blight\train__backus-045-potato-blight.jpg,Potato leaf early blight,1102,d472ecfbcce11cbb8448f6598427e6a8ba7cca3b2526636a37752d19cbffb2a5,154e74f552adee55,2,2,False
+2122,Tomato leaf late blight\train__a7710b5901ba1f8e9759ef7576cd9f09.jpg,Tomato leaf late blight,1102,5dcae1eb24088f5742e9ede12c476f59571827915f0424907c58b348ce26479f,154e74f552adee55,2,2,False
+1103,Potato leaf early blight\train__Blght.jpg,Potato leaf early blight,1103,8300fc21b4e6d93c481a75ffc201988fa280af06f8f2fbc8d13e45b479b71325,a46cb6ce8adaf666,2,2,False
+2180,Tomato leaf late blight\train__LBleaf2INIA_0.jpg,Tomato leaf late blight,1103,73c62c716108bb65142931eca09dbe47fee66d1b0366bae04ea455f6090df9b5,a46cb6ce88daf666,2,2,False
+1114,Potato leaf early blight\train__early-blight-closeup-NCSU.jpg,Potato leaf early blight,1114,e81e3a070908de5a356b6a7b503744c3f6db9abdb95f32694631ac95ba96f583,4af23466546c504d,2,2,False
+1730,Tomato Early blight leaf\train__early-blight-closeup-sm.jpg,Tomato Early blight leaf,1114,ab6642a5059e272e37d829d1e651b92d3b0af1322d4de601eb5a242267232d70,4af23466546c504d,2,2,False
+1117,Potato leaf early blight\train__Early-Blight-Leaves-56a348bf3df78cf7727cb35e.jpg,Potato leaf early blight,1117,32c2acfef0fe441ba45e0d70f1d286e85ffebc4ecff3cad263939b036ce73e14,1436723833bd9d64,2,2,False
+2182,Tomato leaf late blight\train__Pest2369.jpg,Tomato leaf late blight,1117,b031c7e4550ac090c4f7f1cb2aa150bd5c45dd1225f44d2a3f6144b22a71f45c,143e623833bc9d64,2,2,False
+1118,Potato leaf early blight\train__early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-by9j8r.jpg,Potato leaf early blight,1118,c875391c0eb5d614a7b7aac573b46a0a98ae97830bfc0b77a93f765f95e95918,d5f1f6789c95a8ac,2,2,False
+1735,Tomato Early blight leaf\train__early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BY9J8R.jpg,Tomato Early blight leaf,1118,283b4d969c7c2d557e61b7e865eaae86083e9e1dee0282585b4472b7b8829c1c,d5f0f678cc95a828,2,2,False
+1138,Potato leaf early blight\train__IMG_9055.JPG.jpg,Potato leaf early blight,1138,f24fc176c4c0a18e65185c1ade695c8debd2fb70d4c8e1c809b662c43c9ddf08,497bf3735252358a,2,2,False
+1834,Tomato Septoria leaf spot\train__caf212ccf4696675469a0beaa9e57213.jpg,Tomato Septoria leaf spot,1138,909e493ee0f14f4757b15c40f19bac1e81ae6b639087c7a3945f657d88bc2397,497bf3735252358a,2,2,False
+1139,Potato leaf early blight\train__irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato leaf early blight,1139,9dd93b4217495fbb725cfdded86d3dc5f98955c9616fff5323be1a00df17be8b,040a461416184961,2,2,True
+1183,Potato leaf late blight\test__irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato leaf late blight,1139,9dd93b4217495fbb725cfdded86d3dc5f98955c9616fff5323be1a00df17be8b,040a461416184961,2,2,True
+1203,Potato leaf late blight\train__b3a52d4eda0deedc34260c4dee847a5b.jpg,Potato leaf late blight,1203,50466281cbb13f25936fa70a12ce378ff62ceb5e8b8596feb0ef2143367a4610,22299a9ccad1a6a0,2,1,False
+1211,Potato leaf late blight\train__early_blight.jpg,Potato leaf late blight,1203,93f8d16d26178976bbb84dfb94b077a47bb15035ce5bd9999f30e05e2c3b97f0,22299a9cc9d1a2a0,2,1,False
+1220,Potato leaf late blight\train__IMG_5813-1024x768.jpg,Potato leaf late blight,1220,d6571d4ea8e5e5739b0b44dd996efe9f3319e7bdbe4537a12d66810b03996c40,53535591d2404192,2,2,False
+2136,Tomato leaf late blight\train__IMG_5813.jpg,Tomato leaf late blight,1220,1c2610d64ded9d26b2c5636d55d3acbf065e5ce346585bdacc81661e4e5484c9,53535591d2404192,2,2,False
+1221,Potato leaf late blight\train__Jessore-potato-late-blight-8-2h2fdkl.jpg,Potato leaf late blight,1221,0b6f4d2de2f71df550ed08edf5c50aeb307666f9a661013a6cfd99ff5d951836,4469a4d8b3b995e8,2,2,False
+2187,Tomato leaf late blight\train__symptoms_of_late_blight_0.jpg,Tomato leaf late blight,1221,6c87b6a1b27d85267538a304e1359b82f00db3421d58ae79e77e98806dec3ccb,446924d8bbbd91e8,2,2,False
+1280,Potato leaf late blight\train__Symptom_potato_late_blight.jpg,Potato leaf late blight,1280,d4c652c5cbdc24ef0e5553f8b1628ba9f6ef81ab742048df42e79abb5918c38e,335570e6e4cb6327,2,2,False
+1704,Tomato Early blight leaf\train__126689-004-D622CD2F.jpg,Tomato Early blight leaf,1280,451d83c709fcbab2f641e27b6cd6315d9bb869cf94210cfcd4e085f5ec399c88,335570e6e4cb6327,2,2,False
+1305,Raspberry leaf\train__579a1aa0c6b3fd0354d1a6b57a40ac42--red-raspberry-medicinal-plants.jpg,Raspberry leaf,1305,53a852fc5fda104f96438d08e705d3c24e7d46005e37aceb5e11bc49e0e417f2,72626056a9a8a9b9,2,1,False
+1379,Raspberry leaf\train__Raspberry-Suckers1.jpg,Raspberry leaf,1305,d209defae14e342248b4615368cd17d0ef1b104f3253a85ae2a616f29a0e5e57,72626056a9a8a9b9,2,1,False
+1496,Squash Powdery mildew leaf\train__6c460a55e7e8607e922d98e1416448d4.jpg,Squash Powdery mildew leaf,1496,bc1b257bc19a59b9286e55199b52d5b23d554300fe35a734bab1604f0e126db9,7131cd439029d652,2,1,False
+1505,Squash Powdery mildew leaf\train__Aug+16+2010+051.jpg,Squash Powdery mildew leaf,1496,30e787044374adce93e32b133a45657191b222ef2e52e2f7dbd44a1bbb086b02,7131cd439029d752,2,1,False
+1584,Squash Powdery mildew leaf\train__squash-plant-identification-squash-powdery-mildew-garden-squash-varieties-pictures.jpg,Squash Powdery mildew leaf,1584,144685ff7b2fba83f3b4c715d93c2af6174a0ff76687a4ec03f44efe08145ba1,2ad255c82140a202,2,1,False
+1588,Squash Powdery mildew leaf\train__squash-powdery-mildew.jpg,Squash Powdery mildew leaf,1584,d96e5e9edc637c206ee30c6026a25ded15d036fd60fcab6c65caff5a954d05da,2ad255482140a282,2,1,False
+1711,Tomato Early blight leaf\train__3606630.jpg,Tomato Early blight leaf,1711,01cd050387f24fcbedb590c2b2ec5b2e959a9677b0b90036adc87e95d7b9fbd1,6c94a410e9711a29,2,1,False
+1736,Tomato Early blight leaf\train__early-blight-pp-labeled_orig.jpg,Tomato Early blight leaf,1711,fd239bf6835b671660a8f6c01f19e977348f741ec605be9ed2ad5d08340729fe,2894ac10e9711a29,2,1,False
+1716,Tomato Early blight leaf\train__b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg,Tomato Early blight leaf,1716,6fa67a7e5771f317ad1e389f885e2b6ffc751f93f3d4b9605966905eb0e570a9,dcfcb8e069b1a50c,2,2,False
+1826,Tomato Septoria leaf spot\train__b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg,Tomato Septoria leaf spot,1716,d4ac24bc0922e6a642cfa1395b82d656190694bcda7e6d542ed44abac2c4f2e5,dcf838e069b1a10c,2,2,False
+1727,Tomato Early blight leaf\train__Early-bligh_t.jpg,Tomato Early blight leaf,1727,3445460118b42927cd77ca03b2c35f78173f48117d5aaccfa63b00324d8a2f19,2454d14a12a02343,2,1,False
+1737,Tomato Early blight leaf\train__Early-blight.jpg,Tomato Early blight leaf,1727,55c2e84169c7e645d9c23583e6ad8eaf19e930ee99b33b38a8c4c60e639e0099,2454d14a12a02343,2,1,False
+1756,Tomato Early blight leaf\train__MPC105550.jpg.rendition.largest.ss.jpg,Tomato Early blight leaf,1756,c280edc30e7bd848018d847e8d4111913799cf3042ce7e33de99c78cff5879f2,972ecb6baadc538a,2,2,False
+1850,Tomato Septoria leaf spot\train__MPC105550.jpg.rendition.largest.550.jpg,Tomato Septoria leaf spot,1756,9d29d49bd39a44a7c9f3dc663df9a18848d22de832995550ae37c7f8c01ff085,972ecb6babdc538a,2,2,False
+1759,Tomato Early blight leaf\train__p1020084s.jpg,Tomato Early blight leaf,1759,7a4acf69b4c2e40021ae5c225a9e82b7a4d0a19977401033cff9c57771d3b439,ceb1ae4552e5b522,2,2,False
+2211,Tomato leaf late blight\train__tomato_late-blight_04_zoom.jpg,Tomato leaf late blight,1759,114e5d0090cd63ad9e176375c2fde3a48f01d88af3bd1dd44909b2ecefa70a49,ceb1ae4552e5b522,2,2,False
+1789,Tomato Septoria leaf spot\test__early-blight-septoria-ls-fig-3.jpg,Tomato Septoria leaf spot,1789,93c989d8551209bf34d4002ee9fae48ddbf6ab66fc3c27466c0473bcc7c0a2b7,8091512b12ca93b7,2,1,True
+1839,Tomato Septoria leaf spot\train__early-blight-septoria-ls-fig-3.jpg,Tomato Septoria leaf spot,1789,93c989d8551209bf34d4002ee9fae48ddbf6ab66fc3c27466c0473bcc7c0a2b7,8091512b12ca93b7,2,1,True
+1818,Tomato Septoria leaf spot\train__5c77186a4ea326e5495c9d03cd89ce16.jpg,Tomato Septoria leaf spot,1818,4e8b0be6e1ebb25c470537f1601dd510bf7aefe99e3236b70a3ec90e247d69f7,296aa3d12d985908,2,1,False
+1840,Tomato Septoria leaf spot\train__eb56b488e349c2de423ab6afbcc4bd5b.jpg,Tomato Septoria leaf spot,1818,ed7bb3ffc6866a36df769b79f7e54b47c7c45fdd955f25170664236e9abf9f6a,296aa3d12d985988,2,1,False
+1842,Tomato Septoria leaf spot\train__gray-leaf-spot.jpg,Tomato Septoria leaf spot,1842,30489d7ecc6cea95f58ffc7e286aba175a38b1c11ca4cc521bb17e667f9356b3,9dd05cc8b0962824,2,1,False
+1931,Tomato Septoria leaf spot\train__xgray-leaf-spot.jpg.pagespeed.ic.ltF8KfKtQ1.jpg,Tomato Septoria leaf spot,1842,4f57d8bbe3c8749886cf792b5cfd0852d2fecd51ecfa85f21ee97ae5b339cfdd,9dd05cc8b0962824,2,1,False
+1853,Tomato Septoria leaf spot\train__Sept9-300x225.jpg,Tomato Septoria leaf spot,1853,31fa261bb38e5f84a5beef2c39b7cc40ca55169641c4028fcb0bcb33bbbf10de,5b5a3b745c6942a4,2,2,False
+2068,Tomato leaf bacterial spot\train__FS547-4-big.jpg,Tomato leaf bacterial spot,1853,14b74849a64e5d7ce2af4d2bdb8a8850030cd225dcd6ed4ceeba1e0353e87a6a,5b5a3b755c6942a4,2,2,False
+1896,Tomato Septoria leaf spot\train__Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,Tomato Septoria leaf spot,1896,9a83f0507e08947cb4c6563ba4b080d32bfec11253d66292c0241cbed810f458,9ad6a597fa3528d4,2,2,False
+2091,Tomato leaf bacterial spot\train__RyBx7MH.jpg,Tomato leaf bacterial spot,1896,fb84453832854781de2b24f9c4ee552d95e6dfd9cb6fa5f52d4b307b7d6a4b81,9ad6a596fa3528d4,2,2,False
+1924,Tomato Septoria leaf spot\train__tomato_V8.jpg,Tomato Septoria leaf spot,1924,e23a29c94b58aac28e92f57f95eb6f53e99c874323cb2b90ebd327085721574e,091576b965509a6a,2,2,True
+2003,Tomato leaf bacterial spot\test__tomato_V8.jpg,Tomato leaf bacterial spot,1924,e23a29c94b58aac28e92f57f95eb6f53e99c874323cb2b90ebd327085721574e,091576b965509a6a,2,2,True
+1996,Tomato leaf bacterial spot\test__07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,Tomato leaf bacterial spot,1996,d9e9aa3d8e0e58d5875c4b9bb17b19327a5b004e91e20942d7a528a8c52f4eeb,b572cc6e25acb42d,2,1,False
+2033,Tomato leaf bacterial spot\train__bacterial-canker3x2400-2ia1kgd.jpg,Tomato leaf bacterial spot,1996,9840822e5069579f3b7a7608b69a77fdd8b477a9be85eb70524eff1ca7b191aa,b572cc2e25acb42d,2,1,False
+2058,Tomato leaf bacterial spot\train__BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg,Tomato leaf bacterial spot,2058,89dfb16890bdf8ea7730d3d1e928782389d4fb0da4a1c4da0d04126b73971aaf,1f565a7b3ed7d9a2,2,1,False
+2059,Tomato leaf bacterial spot\train__BCH%20small%20thumbnail%20for%20upload%20%2814%29.jpg,Tomato leaf bacterial spot,2058,612630455bbc59fd566931f32feea6b0fc4dd6e7ae86f52155d3e46c55fc840b,1f565a7b3ed7d9a2,2,1,False
+2106,Tomato leaf late blight\test__18c.jpg,Tomato leaf late blight,2106,1a33cccc63bbb630a1c07cc04a1caa2ee0bbfb8f855529328076b3e725950afc,9c303068f4d4b165,2,1,False
+2150,Tomato leaf late blight\train__late_blight1.jpg,Tomato leaf late blight,2106,3230695e2d8b18154ab2514dacdc3dca3249c8ef0559c255b958d3b62873e382,9c30b478f4d0b165,2,1,False
+2116,Tomato leaf late blight\train__20150619d.jpg,Tomato leaf late blight,2116,04ff0d731573d592c97f73cd2219800dcc9b4e7337c8ed90de2ec2374013a9fa,e0356b6561a121a0,2,1,False
+2134,Tomato leaf late blight\train__IMG_5360.jpg,Tomato leaf late blight,2116,5118060f0790a20d309f5e181248777912a72453c63d18c2d5db05da9a723995,e0356b6561a121a0,2,1,False
+2121,Tomato leaf late blight\train__924977LateBlightLeaf.jpg,Tomato leaf late blight,2121,5f45463b3311e0d105d5870a67144dfd7018d00584a07f15db811649d2b811f9,968e6a84c9cad864,2,1,False
+2169,Tomato leaf late blight\train__LateBlightLeaf.jpg,Tomato leaf late blight,2121,e2a5a8fa44b401240bc20e971371df722267115731d247373489258e78c54f3c,968e6a84c9cad864,2,1,False
+2186,Tomato leaf late blight\train__symptoms_of_late_blight.jpg2__0.jpg,Tomato leaf late blight,2186,dcd4897d6b910e92ef0cb35e3af59be9492fe1e2491717d2a634b2fba5792a40,51138eb45a7646aa,2,1,False
+2214,Tomato leaf late blight\train__TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg,Tomato leaf late blight,2186,e86b5c15a56efc7e64f50af6bb7317cc2271c0067ed69371bb02aca7b43f0695,51938ef4587646ae,2,1,False
+2231,Tomato leaf mosaic virus\train__ab40cce958c60d8b6e0ec2e4fdb8f526.jpg,Tomato leaf mosaic virus,2231,1a1cf0be9bdeae64a59ba65d0a08890633030342a9dff6603166a8de9445ae88,a6ac2c6659296ab3,2,2,False
+2329,Tomato leaf yellow virus\train__Tomato2.jpg,Tomato leaf yellow virus,2231,b84c3a3d7e85450f1a10d9c3c0b0124a1dff13649d472d3717b99616ef249152,a6ac2ea45b296ab3,2,2,False
+2275,Tomato leaf yellow virus\test__tylcv-seminar-1-638.jpg,Tomato leaf yellow virus,2275,3c52144e19e95cc3d4170407eaf729d0981b934615eaa183f7f5aa29d8ef265a,000100a3e3a328a0,2,1,True
+2333,Tomato leaf yellow virus\train__tylcv-seminar-1-638.jpg,Tomato leaf yellow virus,2275,3c52144e19e95cc3d4170407eaf729d0981b934615eaa183f7f5aa29d8ef265a,000100a3e3a328a0,2,1,True
+2316,Tomato leaf yellow virus\train__tomato-plant-virus-tomato-yellow-leaf-curl-virus-tomato-plant-disease-mosaic-virus.jpg,Tomato leaf yellow virus,2316,a9a2a8fb11e81b38fdf434db1711e1261d5e15033e3845ed58941affeacc84ba,92e74bc35596d8a4,2,1,False
+2342,Tomato leaf yellow virus\train__TYLCVDFerrinlr.jpg,Tomato leaf yellow virus,2316,810149d0e1363f92d855bdd95054d9eb62be06f79bfa6aa07c65710139dcb55d,92e74bc35596d824,2,1,False
+2322,Tomato leaf yellow virus\train__tomato-yellow-leaf-curl-disease.jpg,Tomato leaf yellow virus,2322,f70e3c148a2472243d50b1f63006e2e28c0fa60d19171ed3e0a05133593c61a0,57939452b32eacd1,2,2,False
+2436,Tomato mold leaf\train__tylc.jpg,Tomato mold leaf,2322,2ddeade403628874b112f319b8f0114863b3e34a89b7582cb648d9b08477fcc8,57939452b32eacd1,2,2,False
+2562,grape leaf black rot\train__image66.jpg,grape leaf black rot,2562,9ee7ec94d8a2df21a9ef08bc5bb2ba7e39b0c6f76a1f311244844e74b391cb24,284ceccccccccc45,2,1,False
+2567,grape leaf black rot\train__muscals2.jpg,grape leaf black rot,2562,a865802e2102e9ac5b9214c1675d20b4f9ea26314b06a778b3b2f714f09aec4c,605ceccccccccdc5,2,1,False

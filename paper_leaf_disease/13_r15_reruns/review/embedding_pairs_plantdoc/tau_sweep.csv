@@ -1,0 +1,8 @@
+dataset,tau,new_pairs,label_conflicts,crossing_folds_s17,crossing_folds_s42,crossing_folds_s1337
+plantdoc,0.9,497,150,412,416,414
+plantdoc,0.92,183,40,162,152,148
+plantdoc,0.94,74,11,66,63,65
+plantdoc,0.95,44,7,40,36,39
+plantdoc,0.96,24,5,21,23,21
+plantdoc,0.97,11,1,9,10,10
+plantdoc,0.98,4,0,3,3,4

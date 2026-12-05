@@ -1,0 +1,16 @@
+{
+ "model": "SVR",
+ "crop": "Maize",
+ "inner_ratio": 0.8705831553507574,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.9961303283297818,
+  "C": 228.68121140076644,
+  "epsilon": 0.002324116310947209,
+  "kernel": "rbf",
+  "gamma": 0.6790691192903483
+ }
+}

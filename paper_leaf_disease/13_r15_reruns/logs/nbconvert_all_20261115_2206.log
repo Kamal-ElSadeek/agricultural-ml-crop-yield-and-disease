@@ -1,0 +1,14 @@
+[Sun 11/15/2026 22:06:32.00] worker start mode=all only= skip= 
+[NbConvertApp] Converting notebook Paper1_R15_reruns.ipynb to notebook
+C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-11-15 22:21:12.518903: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-15 22:21:13.519425: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-11-15 22:21:22.208282: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-11-15 22:21:39.925018: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x131d80a6e90 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-11-15 22:21:39.925097: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-11-15 22:21:40.738311: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+2026-11-15 22:23:26.511745: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x131305440c0 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2026-11-15 22:23:26.511790: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Host, Default Version

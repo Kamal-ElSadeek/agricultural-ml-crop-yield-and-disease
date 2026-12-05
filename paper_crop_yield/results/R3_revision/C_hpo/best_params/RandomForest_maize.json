@@ -1,0 +1,17 @@
+{
+ "model": "RandomForest",
+ "crop": "Maize",
+ "inner_ratio": 0.8062473002557224,
+ "n_trials": 60,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9895552675312889,
+  "n_estimators": 400,
+  "max_depth": 20,
+  "min_samples_leaf": 6,
+  "max_features": "all"
+ }
+}

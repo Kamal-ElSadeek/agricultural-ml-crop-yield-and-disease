@@ -41,3 +41,12 @@ venv/
 *.log
 ~$*
 *.zip
+
+# Paper folders: run outputs are part of the record
+!paper_leaf_disease/**/*.npz
+!paper_leaf_disease/**/*.png
+!paper_leaf_disease/**/*.log
+!paper_crop_yield/**/*.png
+!paper_crop_yield/**/*.log
+!paper_crop_yield/**/*.db
+paper_*/**/_layout/

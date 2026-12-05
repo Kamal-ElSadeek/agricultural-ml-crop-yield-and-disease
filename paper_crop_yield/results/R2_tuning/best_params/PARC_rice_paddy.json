@@ -1,0 +1,19 @@
+{
+ "model": "PARC",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.8845907829930311,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "lam": 0.9954309763578908,
+  "learner": "lightgbm",
+  "n_estimators": 500,
+  "learning_rate": 0.09579616266533436,
+  "num_leaves": 5,
+  "min_child_samples": 22,
+  "feature_fraction": 0.6886176458927734,
+  "bagging_fraction": 0.9629960225176765,
+  "lambda_l2": 2.415443740907218
+ }
+}

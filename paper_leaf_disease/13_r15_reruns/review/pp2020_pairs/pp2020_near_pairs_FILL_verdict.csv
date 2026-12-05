@@ -1,0 +1,11 @@
+pair,a,b,label_a,label_b,dhash_distance,same_group,verdict_by_eye
+1,scab/Train_379.jpg,multiple_diseases/Train_1173.jpg,scab,multiple_diseases,0,True,
+2,healthy/Train_616.jpg,healthy/Train_966.jpg,healthy,healthy,2,True,
+3,healthy/Train_815.jpg,healthy/Train_1661.jpg,healthy,healthy,3,True,
+4,healthy/Train_1115.jpg,healthy/Train_1683.jpg,healthy,healthy,3,True,
+5,healthy/Train_1587.jpg,healthy/Train_1593.jpg,healthy,healthy,5,True,
+6,rust/Train_115.jpg,rust/Train_1709.jpg,rust,rust,7,False,
+7,healthy/Train_592.jpg,healthy/Train_782.jpg,healthy,healthy,7,False,
+8,rust/Train_1581.jpg,rust/Train_1613.jpg,rust,rust,7,False,
+9,healthy/Train_162.jpg,healthy/Train_356.jpg,healthy,healthy,8,False,
+10,rust/Train_341.jpg,rust/Train_763.jpg,rust,rust,8,False,

@@ -1,0 +1,285 @@
+entry,dataset,band,pair,label_a,label_b,verdict,note,same_pair_as,counted
+apple-0-0-1,apple,0-0,1,healthy,healthy,same image,identical photo,,yes
+apple-0-0-2,apple,0-0,2,healthy,healthy,same image,identical photo,,yes
+apple-0-0-3,apple,0-0,3,healthy,healthy,same image,identical photo,,yes
+apple-0-0-4,apple,0-0,4,healthy,healthy,same image,identical photo,,yes
+apple-0-0-5,apple,0-0,5,healthy,healthy,same image,identical photo,,yes
+apple-0-0-6,apple,0-0,6,healthy,healthy,same image,identical photo,,yes
+apple-0-0-7,apple,0-0,7,healthy,healthy,same image,identical photo,,yes
+apple-6-8-1,apple,6-8,1,scab,scab,same leaf,"same leaf, shifted framing",,yes
+apple-9-12-1,apple,9-12,1,healthy,healthy,different,different leaves,,yes
+apple-9-12-2,apple,9-12,2,scab,scab,different,different leaves,,yes
+apple-9-12-3,apple,9-12,3,rust,healthy,different,different leaves,,yes
+apple-9-12-4,apple,9-12,4,healthy,healthy,different,different leaves,,yes
+apple-9-12-5,apple,9-12,5,healthy,healthy,different,different leaves,,yes
+apple-9-12-6,apple,9-12,6,healthy,healthy,different,different leaves,,yes
+apple-9-12-7,apple,9-12,7,healthy,healthy,different,different leaves,,yes
+apple-9-12-8,apple,9-12,8,healthy,healthy,different,different leaves,,yes
+apple-9-12-9,apple,9-12,9,scab,healthy,different,different leaves,,yes
+apple-9-12-10,apple,9-12,10,scab,healthy,different,different leaves,,yes
+apple-9-12-11,apple,9-12,11,scab,healthy,different,different leaves,,yes
+apple-9-12-12,apple,9-12,12,healthy,healthy,different,different leaves,,yes
+apple-9-12-13,apple,9-12,13,healthy,healthy,different,different leaves,,yes
+apple-9-12-14,apple,9-12,14,healthy,healthy,different,different leaves,,yes
+apple-9-12-15,apple,9-12,15,healthy,healthy,different,different leaves,,yes
+apple-9-12-16,apple,9-12,16,scab,rust,different,different leaves,,yes
+apple-9-12-17,apple,9-12,17,healthy,healthy,different,different leaves,,yes
+apple-9-12-18,apple,9-12,18,black_rot,healthy,different,different leaves,,yes
+apple-9-12-19,apple,9-12,19,scab,healthy,different,different leaves,,yes
+apple-9-12-20,apple,9-12,20,healthy,healthy,different,different leaves,,yes
+apple-9-12-21,apple,9-12,21,rust,healthy,different,different leaves,,yes
+apple-9-12-22,apple,9-12,22,scab,healthy,different,different leaves,,yes
+apple-9-12-23,apple,9-12,23,healthy,healthy,different,different leaves,,yes
+apple-9-12-24,apple,9-12,24,black_rot,healthy,different,different leaves,,yes
+cassava-6-8-1,cassava,6-8,1,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-1,cassava,9-12,1,CGM,CGM,different,different plants and scenes,,yes
+cassava-9-12-2,cassava,9-12,2,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-3,cassava,9-12,3,CBSD,CMD,different,different plants and scenes,,yes
+cassava-9-12-4,cassava,9-12,4,CMD,Healthy,different,different plants and scenes,,yes
+cassava-9-12-5,cassava,9-12,5,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-6,cassava,9-12,6,CBSD,CMD,different,different plants and scenes,,yes
+cassava-9-12-7,cassava,9-12,7,CGM,CMD,different,different plants and scenes,,yes
+cassava-9-12-8,cassava,9-12,8,CGM,CMD,different,different plants and scenes,,yes
+cassava-9-12-9,cassava,9-12,9,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-10,cassava,9-12,10,CBSD,CMD,different,different plants and scenes,,yes
+cassava-9-12-11,cassava,9-12,11,CMD,Healthy,different,different plants and scenes,,yes
+cassava-9-12-12,cassava,9-12,12,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-13,cassava,9-12,13,CBB,CMD,different,different plants and scenes,,yes
+cassava-9-12-14,cassava,9-12,14,CBSD,CMD,different,different plants and scenes,,yes
+cassava-9-12-15,cassava,9-12,15,CMD,Healthy,different,different plants and scenes,,yes
+cassava-9-12-16,cassava,9-12,16,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-17,cassava,9-12,17,CMD,Healthy,different,different plants and scenes,,yes
+cassava-9-12-18,cassava,9-12,18,CGM,CMD,different,different plants and scenes,,yes
+cassava-9-12-19,cassava,9-12,19,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-20,cassava,9-12,20,CBSD,CMD,different,different plants and scenes,,yes
+cassava-9-12-21,cassava,9-12,21,CBB,Healthy,different,different plants and scenes,,yes
+cassava-9-12-22,cassava,9-12,22,CMD,CMD,different,different plants and scenes,,yes
+cassava-9-12-23,cassava,9-12,23,CMD,Healthy,different,different plants and scenes,,yes
+cassava-9-12-24,cassava,9-12,24,CMD,CMD,different,different plants and scenes,,yes
+plantdoc-0-0-1,plantdoc,0-0,1,Corn gray leaf spot (test),Corn leaf blight (train),same image; label conflict; crosses official split,,,yes
+plantdoc-0-0-2,plantdoc,0-0,2,Tomato yellow virus (test),Tomato yellow virus (train),same image; crosses official split,"slide, not a leaf photo",,yes
+plantdoc-0-0-3,plantdoc,0-0,3,Potato early blight (train),Tomato late blight (train),same image; label conflict,,,yes
+plantdoc-0-0-4,plantdoc,0-0,4,Potato early blight (train),Potato late blight (train),same image; label conflict,,,yes
+plantdoc-0-0-5,plantdoc,0-0,5,Tomato late blight (train),Tomato late blight (train),same image,,,yes
+plantdoc-0-0-6,plantdoc,0-0,6,Tomato Septoria (train),Tomato bacterial spot (test),same image; label conflict; crosses official split,,,yes
+plantdoc-0-0-7,plantdoc,0-0,7,Tomato late blight (train),Tomato late blight (train),same image,,,yes
+plantdoc-0-0-8,plantdoc,0-0,8,Potato early blight (train),Potato late blight (train),same image; label conflict,,,yes
+plantdoc-0-0-9,plantdoc,0-0,9,Potato late blight (train),Tomato late blight (train),same image; label conflict,,,yes
+plantdoc-0-0-10,plantdoc,0-0,10,Tomato Septoria (test),Tomato Septoria (train),same image; crosses official split,,,yes
+plantdoc-0-0-11,plantdoc,0-0,11,Corn gray leaf spot (train),Corn leaf blight (train),same image; label conflict,,,yes
+plantdoc-0-0-12,plantdoc,0-0,12,Potato early blight (train),Potato late blight (test),same image; label conflict; crosses official split,stock watermark,,yes
+plantdoc-0-0-13,plantdoc,0-0,13,Potato early blight (test),Tomato early blight (train),same image; label conflict; crosses official split,,,yes
+plantdoc-0-0-14,plantdoc,0-0,14,Potato early blight (train),Tomato early blight (train),same image; label conflict,,,yes
+plantdoc-0-0-15,plantdoc,0-0,15,Tomato Septoria (train),Tomato Septoria (train),same image,,,yes
+plantdoc-0-0-16,plantdoc,0-0,16,Tomato early blight (train),Tomato early blight (train),same image,,,yes
+plantdoc-0-0-17,plantdoc,0-0,17,Blueberry (test),Blueberry (train),same image; crosses official split,stock watermark,,yes
+plantdoc-0-0-18,plantdoc,0-0,18,Tomato yellow virus (train),Tomato mold (train),same image; label conflict,,,yes
+plantdoc-0-0-19,plantdoc,0-0,19,Corn leaf blight (train),Corn leaf blight (train),same image,,,yes
+plantdoc-0-0-20,plantdoc,0-0,20,Corn gray leaf spot (train),Corn leaf blight (test),same image; label conflict; crosses official split,,,yes
+plantdoc-0-0-21,plantdoc,0-0,21,Potato late blight (train),Tomato early blight (train),same image; label conflict,,,yes
+plantdoc-0-0-22,plantdoc,0-0,22,Raspberry (train),Raspberry (train),same image,,,yes
+plantdoc-0-0-23,plantdoc,0-0,23,Potato early blight (train),Potato late blight (test),same image; label conflict; crosses official split,,,yes
+plantdoc-0-0-24,plantdoc,0-0,24,Potato early blight (test),Potato late blight (train),same image; label conflict; crosses official split,,,yes
+plantdoc-1-3-1,plantdoc,1-3,1,Pepper leaf spot (train),Pepper leaf spot (train),same image,,,yes
+plantdoc-1-3-2,plantdoc,1-3,2,Tomato early blight (train),Tomato Septoria (train),same image; label conflict,,,yes
+plantdoc-1-3-3,plantdoc,1-3,3,Potato late blight (train),Potato late blight (train),same image,file b named early_blight,,yes
+plantdoc-1-3-4,plantdoc,1-3,4,Tomato early blight (train),Tomato early blight (train),same image,text overlay moved,,yes
+plantdoc-1-3-5,plantdoc,1-3,5,Corn leaf blight (train),Corn leaf blight (train),same image,,,yes
+plantdoc-1-3-6,plantdoc,1-3,6,Potato early blight (train),Tomato late blight (train),same image; label conflict,,,yes
+plantdoc-1-3-7,plantdoc,1-3,7,Tomato Septoria (train),Tomato bacterial spot (train),same image; label conflict,,,yes
+plantdoc-1-3-8,plantdoc,1-3,8,Potato late blight (test),Tomato late blight (train),same image; label conflict; crosses official split,,,yes
+plantdoc-1-3-9,plantdoc,1-3,9,Tomato early blight (train),Tomato Septoria (train),same image; label conflict,,,yes
+plantdoc-1-3-10,plantdoc,1-3,10,Tomato early blight (train),Tomato early blight (train),same image,,,yes
+plantdoc-1-3-11,plantdoc,1-3,11,Squash powdery mildew (train),Squash powdery mildew (train),same image,,,yes
+plantdoc-1-3-12,plantdoc,1-3,12,Apple rust (train),Apple rust (train),same image,thumbnail,,yes
+plantdoc-1-3-13,plantdoc,1-3,13,Potato early blight (train),Tomato late blight (train),same image; label conflict,same photo as 1-3-8,,yes
+plantdoc-1-3-14,plantdoc,1-3,14,Tomato yellow virus (train),Tomato yellow virus (train),same image,,,yes
+plantdoc-1-3-15,plantdoc,1-3,15,Tomato bacterial spot (test),Tomato bacterial spot (train),same image; crosses official split,,,yes
+plantdoc-1-3-16,plantdoc,1-3,16,Potato early blight (train),Tomato early blight (train),same image; label conflict,,,yes
+plantdoc-1-3-17,plantdoc,1-3,17,Potato early blight (train),Potato late blight (train),same image; label conflict,,,yes
+plantdoc-1-3-18,plantdoc,1-3,18,Pepper leaf spot (train),Tomato Septoria (train),same image; label conflict,,,yes
+plantdoc-1-3-19,plantdoc,1-3,19,Potato early blight (train),Tomato early blight (train),same image; label conflict,,,yes
+plantdoc-1-3-20,plantdoc,1-3,20,Potato early blight (train),Tomato early blight (train),same image; label conflict,,,yes
+plantdoc-1-3-21,plantdoc,1-3,21,Tomato Septoria (train),Tomato bacterial spot (train),same image; label conflict,,,yes
+plantdoc-1-3-22,plantdoc,1-3,22,Pepper leaf spot (train),Pepper leaf spot (train),same image,,,yes
+plantdoc-1-3-23,plantdoc,1-3,23,Apple scab (train),Apple scab (train),same image,,,yes
+plantdoc-1-3-24,plantdoc,1-3,24,Tomato Septoria (train),Tomato Septoria (train),same image,watermark added,,yes
+plantdoc-4-5-1,plantdoc,4-5,1,Tomato mosaic virus (train),Tomato yellow virus (train),same image; label conflict,,,yes
+plantdoc-4-5-2,plantdoc,4-5,2,Peach leaf (train),Peach leaf (train),same image,different stock banners,,yes
+plantdoc-4-5-3,plantdoc,4-5,3,Peach leaf (train),Peach leaf (train),same image,"shows fruit, not a leaf",,yes
+plantdoc-4-5-4,plantdoc,4-5,4,Potato late blight (train),Tomato late blight (train),same image; label conflict,,,yes
+plantdoc-4-5-5,plantdoc,4-5,5,Grape black rot (train),Grape black rot (train),same image,,,yes
+plantdoc-4-5-6,plantdoc,4-5,6,Tomato late blight (train),Tomato late blight (train),same image,,,yes
+plantdoc-4-5-7,plantdoc,4-5,7,Potato early blight (train),Tomato early blight (train),same image; label conflict,different watermark,,yes
+plantdoc-4-5-8,plantdoc,4-5,8,Corn leaf blight (train),Corn leaf blight (train),same image,,,yes
+plantdoc-4-5-9,plantdoc,4-5,9,Tomato late blight (test),Tomato late blight (train),same image; crosses official split,,,yes
+plantdoc-cross_label_le5-1,plantdoc,cross_label_le5,1,Pepper leaf spot (train),Tomato Septoria (train),same image; label conflict,,plantdoc-1-3-18,no
+plantdoc-cross_label_le5-2,plantdoc,cross_label_le5,2,Corn gray leaf spot (test),Corn leaf blight (train),same image; label conflict; crosses official split,,plantdoc-0-0-1,no
+plantdoc-cross_label_le5-3,plantdoc,cross_label_le5,3,Corn gray leaf spot (train),Corn leaf blight (test),same image; label conflict; crosses official split,,,yes
+plantdoc-cross_label_le5-4,plantdoc,cross_label_le5,4,Corn gray leaf spot (train),Corn leaf blight (test),same image; label conflict; crosses official split,,plantdoc-0-0-20,no
+plantdoc-cross_label_le5-5,plantdoc,cross_label_le5,5,Corn gray leaf spot (train),Corn leaf blight (train),same image; label conflict,,plantdoc-0-0-11,no
+plantdoc-cross_label_le5-6,plantdoc,cross_label_le5,6,Potato early blight (test),Potato late blight (train),same image; label conflict; crosses official split,,plantdoc-0-0-24,no
+plantdoc-cross_label_le5-7,plantdoc,cross_label_le5,7,Potato early blight (test),Tomato early blight (train),same image; label conflict; crosses official split,,plantdoc-0-0-13,no
+plantdoc-cross_label_le5-8,plantdoc,cross_label_le5,8,Potato early blight (train),Potato late blight (test),same image; label conflict; crosses official split,,plantdoc-0-0-23,no
+plantdoc-cross_label_le5-9,plantdoc,cross_label_le5,9,Potato early blight (train),Potato late blight (train),same image; label conflict,,plantdoc-1-3-17,no
+plantdoc-cross_label_le5-10,plantdoc,cross_label_le5,10,Potato early blight (train),Potato late blight (train),same image; label conflict,,plantdoc-0-0-4,no
+plantdoc-cross_label_le5-11,plantdoc,cross_label_le5,11,Potato early blight (train),Tomato early blight (train),same image; label conflict,,plantdoc-1-3-20,no
+plantdoc-cross_label_le5-12,plantdoc,cross_label_le5,12,Potato early blight (train),Tomato early blight (train),same image; label conflict,,plantdoc-1-3-16,no
+plantdoc-cross_label_le5-13,plantdoc,cross_label_le5,13,Potato early blight (train),Tomato early blight (train),same image; label conflict,,plantdoc-1-3-19,no
+plantdoc-cross_label_le5-14,plantdoc,cross_label_le5,14,Potato early blight (train),Potato late blight (train),same image; label conflict,,plantdoc-0-0-8,no
+plantdoc-cross_label_le5-15,plantdoc,cross_label_le5,15,Potato early blight (train),Potato late blight (test),same image; label conflict; crosses official split,,,yes
+plantdoc-cross_label_le5-16,plantdoc,cross_label_le5,16,Potato early blight (train),Tomato late blight (train),same image; label conflict,,plantdoc-1-3-13,no
+plantdoc-cross_label_le5-17,plantdoc,cross_label_le5,17,Potato early blight (train),Tomato late blight (train),same image; label conflict,,plantdoc-0-0-3,no
+plantdoc-cross_label_le5-18,plantdoc,cross_label_le5,18,Potato early blight (train),Tomato late blight (train),same image; label conflict,,plantdoc-1-3-6,no
+plantdoc-6-8-1,plantdoc,6-8,1,Blueberry (test),Blueberry (train),same image; crosses official split,stock watermark removed,,yes
+plantdoc-6-8-2,plantdoc,6-8,2,Cherry,Peach,different,different white-background stock photos,,yes
+plantdoc-6-8-3,plantdoc,6-8,3,Peach,Peach,different,different white-background stock photos,,yes
+plantdoc-6-8-4,plantdoc,6-8,4,Cherry,Soybean,different,different white-background stock photos,,yes
+plantdoc-6-8-5,plantdoc,6-8,5,Apple,Peach,different,different white-background stock photos,,yes
+plantdoc-6-8-6,plantdoc,6-8,6,Peach (train),Peach (train),same image,different stock watermark,,yes
+plantdoc-6-8-7,plantdoc,6-8,7,Raspberry,Tomato,different,different white-background stock photos,,yes
+plantdoc-6-8-8,plantdoc,6-8,8,Cherry,Raspberry,different,different white-background stock photos,,yes
+plantdoc-6-8-9,plantdoc,6-8,9,Apple,Grape,different,different white-background stock photos,,yes
+plantdoc-6-8-10,plantdoc,6-8,10,Tomato Septoria (train),Tomato Septoria (train),same image,,,yes
+plantdoc-6-8-11,plantdoc,6-8,11,Raspberry,Soybean,different,different white-background stock photos,,yes
+plantdoc-6-8-12,plantdoc,6-8,12,Peach,Raspberry,different,different white-background stock photos,,yes
+plantdoc-6-8-13,plantdoc,6-8,13,Cherry,Peach,different,different white-background stock photos,,yes
+plantdoc-6-8-14,plantdoc,6-8,14,Apple,Raspberry,different,different white-background stock photos,,yes
+plantdoc-6-8-15,plantdoc,6-8,15,Blueberry,Soybean,different,different white-background stock photos,,yes
+plantdoc-6-8-16,plantdoc,6-8,16,Raspberry,Raspberry,different,different white-background stock photos,,yes
+plantdoc-6-8-17,plantdoc,6-8,17,Apple,Cherry,different,different white-background stock photos,,yes
+plantdoc-6-8-18,plantdoc,6-8,18,Blueberry,Tomato,different,different white-background stock photos,,yes
+plantdoc-6-8-19,plantdoc,6-8,19,Raspberry,Raspberry,different,different white-background stock photos,,yes
+plantdoc-6-8-20,plantdoc,6-8,20,Corn rust (train),Corn rust (train),same image,resized copy,,yes
+plantdoc-6-8-21,plantdoc,6-8,21,Apple,Blueberry,different,different white-background stock photos,,yes
+plantdoc-6-8-22,plantdoc,6-8,22,Blueberry,Cherry,different,different white-background stock photos,,yes
+plantdoc-6-8-23,plantdoc,6-8,23,Apple,Cherry,different,different white-background stock photos,,yes
+plantdoc-6-8-24,plantdoc,6-8,24,Peach,Tomato,different,different white-background stock photos,,yes
+plantdoc-9-12-1,plantdoc,9-12,1,,,different,different white-background stock photos,,yes
+plantdoc-9-12-2,plantdoc,9-12,2,,,different,different white-background stock photos,,yes
+plantdoc-9-12-3,plantdoc,9-12,3,,,different,different white-background stock photos,,yes
+plantdoc-9-12-4,plantdoc,9-12,4,,,different,different white-background stock photos,,yes
+plantdoc-9-12-5,plantdoc,9-12,5,,,different,different white-background stock photos,,yes
+plantdoc-9-12-6,plantdoc,9-12,6,,,different,different white-background stock photos,,yes
+plantdoc-9-12-7,plantdoc,9-12,7,,,different,different white-background stock photos,,yes
+plantdoc-9-12-8,plantdoc,9-12,8,,,different,different white-background stock photos,,yes
+plantdoc-9-12-9,plantdoc,9-12,9,,,different,different white-background stock photos,,yes
+plantdoc-9-12-10,plantdoc,9-12,10,,,different,different white-background stock photos,,yes
+plantdoc-9-12-11,plantdoc,9-12,11,,,different,different white-background stock photos,,yes
+plantdoc-9-12-12,plantdoc,9-12,12,,,different,different white-background stock photos,,yes
+plantdoc-9-12-13,plantdoc,9-12,13,,,different,different white-background stock photos,,yes
+plantdoc-9-12-14,plantdoc,9-12,14,,,different,different white-background stock photos,,yes
+plantdoc-9-12-15,plantdoc,9-12,15,,,different,different white-background stock photos,,yes
+plantdoc-9-12-16,plantdoc,9-12,16,,,different,different white-background stock photos,,yes
+plantdoc-9-12-17,plantdoc,9-12,17,,,different,different white-background stock photos,,yes
+plantdoc-9-12-18,plantdoc,9-12,18,,,different,different white-background stock photos,,yes
+plantdoc-9-12-19,plantdoc,9-12,19,,,different,different white-background stock photos,,yes
+plantdoc-9-12-20,plantdoc,9-12,20,,,different,different white-background stock photos,,yes
+plantdoc-9-12-21,plantdoc,9-12,21,,,different,different white-background stock photos,,yes
+plantdoc-9-12-22,plantdoc,9-12,22,,,different,different white-background stock photos,,yes
+plantdoc-9-12-23,plantdoc,9-12,23,,,different,different white-background stock photos,,yes
+plantdoc-9-12-24,plantdoc,9-12,24,,,different,different white-background stock photos,,yes
+plantdoc-cross_label_le5-19,plantdoc,cross_label_le5,19,Potato early blight (train),Tomato early blight (train),same image; label conflict,,plantdoc-0-0-14,no
+plantdoc-cross_label_le5-20,plantdoc,cross_label_le5,20,Potato early blight (train),Tomato late blight (train),same image; label conflict,,,yes
+plantdoc-cross_label_le5-21,plantdoc,cross_label_le5,21,Potato early blight (train),Tomato early blight (train),same image; label conflict,,plantdoc-4-5-7,no
+plantdoc-cross_label_le5-22,plantdoc,cross_label_le5,22,Potato early blight (train),Tomato Septoria (train),same image; label conflict,,,yes
+plantdoc-cross_label_le5-23,plantdoc,cross_label_le5,23,Potato early blight (train),Potato late blight (test),same image; label conflict; crosses official split,,plantdoc-0-0-12,no
+plantdoc-cross_label_le5-24,plantdoc,cross_label_le5,24,Potato late blight (test),Tomato late blight (train),same image; label conflict; crosses official split,,plantdoc-1-3-8,no
+plantdoc-cross_label_le5-25,plantdoc,cross_label_le5,25,Potato late blight (train),Tomato late blight (train),same image; label conflict,,plantdoc-0-0-9,no
+plantdoc-cross_label_le5-26,plantdoc,cross_label_le5,26,Potato late blight (train),Tomato late blight (train),same image; label conflict,,plantdoc-4-5-4,no
+plantdoc-cross_label_le5-27,plantdoc,cross_label_le5,27,Potato late blight (train),Tomato early blight (train),same image; label conflict,,plantdoc-0-0-21,no
+plantdoc-cross_label_le5-28,plantdoc,cross_label_le5,28,Tomato early blight (train),Tomato Septoria (train),same image; label conflict,,plantdoc-1-3-9,no
+plantdoc-cross_label_le5-29,plantdoc,cross_label_le5,29,Tomato early blight (train),Tomato Septoria (train),same image; label conflict,,plantdoc-1-3-2,no
+plantdoc-cross_label_le5-30,plantdoc,cross_label_le5,30,Tomato early blight (train),Tomato late blight (train),same image; label conflict,,,yes
+plantdoc-cross_label_le5-31,plantdoc,cross_label_le5,31,Tomato Septoria (train),Tomato bacterial spot (train),same image; label conflict,,plantdoc-1-3-7,no
+plantdoc-cross_label_le5-32,plantdoc,cross_label_le5,32,Tomato Septoria (train),Tomato bacterial spot (train),same image; label conflict,,plantdoc-1-3-21,no
+plantdoc-cross_label_le5-33,plantdoc,cross_label_le5,33,Tomato Septoria (train),Tomato bacterial spot (test),same image; label conflict; crosses official split,,plantdoc-0-0-6,no
+plantdoc-cross_label_le5-34,plantdoc,cross_label_le5,34,Tomato mosaic virus (train),Tomato yellow virus (train),same image; label conflict,,plantdoc-4-5-1,no
+plantdoc-cross_label_le5-35,plantdoc,cross_label_le5,35,Tomato yellow virus (train),Tomato mold (train),same image; label conflict,,plantdoc-0-0-18,no
+tomato-0-0-1,tomato,0-0,1,healthy,healthy,same image,copy under a different file name,,yes
+tomato-0-0-2,tomato,0-0,2,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-3,tomato,0-0,3,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-4,tomato,0-0,4,healthy,healthy,same image,copy under a different file name,,yes
+tomato-0-0-5,tomato,0-0,5,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-6,tomato,0-0,6,healthy,healthy,same image,copy under a different file name,,yes
+tomato-0-0-7,tomato,0-0,7,healthy,healthy,same image,copy under a different file name,,yes
+tomato-0-0-8,tomato,0-0,8,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-9,tomato,0-0,9,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-10,tomato,0-0,10,healthy,healthy,same image,copy under a different file name,,yes
+tomato-0-0-11,tomato,0-0,11,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-12,tomato,0-0,12,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-13,tomato,0-0,13,late_blight,late_blight,same image,copy under a different file name,,yes
+tomato-0-0-14,tomato,0-0,14,healthy,healthy,same image,copy under a different file name,,yes
+tomato-1-3-1,tomato,1-3,1,late_blight,late_blight,same leaf,rescaled or augmented copy,,yes
+rice-1-3-1,rice,1-3,1,Leaf smut,Leaf smut,same image,DSC_0504 vs DSC_0512,,yes
+rice-6-8-1,rice,6-8,1,Bacterial leaf blight,Leaf smut,different,thin leaf strips on white,,yes
+rice-6-8-2,rice,6-8,2,Bacterial leaf blight,Bacterial leaf blight,different,"DSC_0700 vs DSC_0701, different lesions",,yes
+rice-9-12-1,rice,9-12,1,BLB,Brown spot,different,thin leaf strips on white,,yes
+rice-9-12-2,rice,9-12,2,Brown spot,Leaf smut,different,thin leaf strips on white,,yes
+rice-9-12-3,rice,9-12,3,BLB,Brown spot,different,thin leaf strips on white,,yes
+rice-9-12-4,rice,9-12,4,Leaf smut,Leaf smut,different,thin leaf strips on white,,yes
+rice-9-12-5,rice,9-12,5,BLB,Brown spot,different,thin leaf strips on white,,yes
+rice-9-12-6,rice,9-12,6,Brown spot,Leaf smut,different,thin leaf strips on white,,yes
+rice-9-12-7,rice,9-12,7,Brown spot,Leaf smut,different,thin leaf strips on white,,yes
+rice-9-12-8,rice,9-12,8,BLB,Leaf smut,different,thin leaf strips on white,,yes
+rice-9-12-9,rice,9-12,9,BLB,BLB,different,thin leaf strips on white,,yes
+rice-9-12-10,rice,9-12,10,BLB,Leaf smut,different,thin leaf strips on white,,yes
+tomato-4-5-1,tomato,4-5,1,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-2,tomato,4-5,2,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-3,tomato,4-5,3,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-4,tomato,4-5,4,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-5,tomato,4-5,5,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-6,tomato,4-5,6,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-7,tomato,4-5,7,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-8,tomato,4-5,8,late_blight,late_blight,same leaf,augmented copy (shift/zoom),,yes
+tomato-4-5-9,tomato,4-5,9,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-10,tomato,4-5,10,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-4-5-11,tomato,4-5,11,late_blight,late_blight,different,different leaves on black background,,yes
+tomato-6-8-1,tomato,6-8,1,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-2,tomato,6-8,2,late_blight,late_blight,same leaf,augmented copy of the 4-5-8 leaf,,yes
+tomato-6-8-3,tomato,6-8,3,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-4,tomato,6-8,4,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-5,tomato,6-8,5,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-6,tomato,6-8,6,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-7,tomato,6-8,7,Septoria_leaf_spot,healthy,different,different leaves,,yes
+tomato-6-8-8,tomato,6-8,8,Yellow_Leaf_Curl,Yellow_Leaf_Curl,same leaf,augmented copy (zoom),,yes
+tomato-6-8-9,tomato,6-8,9,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-10,tomato,6-8,10,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-11,tomato,6-8,11,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-12,tomato,6-8,12,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-13,tomato,6-8,13,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-14,tomato,6-8,14,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-15,tomato,6-8,15,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-16,tomato,6-8,16,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-17,tomato,6-8,17,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-18,tomato,6-8,18,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-19,tomato,6-8,19,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-20,tomato,6-8,20,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-21,tomato,6-8,21,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-22,tomato,6-8,22,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-23,tomato,6-8,23,late_blight,late_blight,different,different leaves,,yes
+tomato-6-8-24,tomato,6-8,24,Yellow_Leaf_Curl,Yellow_Leaf_Curl,same leaf,augmented copy,,yes
+tomato-9-12-1,tomato,9-12,1,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-2,tomato,9-12,2,Yellow_Leaf_Curl,Yellow_Leaf_Curl,same leaf,augmented copy (rotation/brightness),,yes
+tomato-9-12-3,tomato,9-12,3,Bacterial_spot,Bacterial_spot,different,different leaves,,yes
+tomato-9-12-4,tomato,9-12,4,Septoria,Septoria,different,different leaves,,yes
+tomato-9-12-5,tomato,9-12,5,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-6,tomato,9-12,6,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-7,tomato,9-12,7,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-8,tomato,9-12,8,Target_Spot,Yellow_Leaf_Curl,different,different leaves,,yes
+tomato-9-12-9,tomato,9-12,9,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-10,tomato,9-12,10,Septoria,healthy,different,different leaves,,yes
+tomato-9-12-11,tomato,9-12,11,Early_blight,Target_Spot,different,different leaves,,yes
+tomato-9-12-12,tomato,9-12,12,Yellow_Leaf_Curl,Yellow_Leaf_Curl,different,different leaves,,yes
+tomato-9-12-13,tomato,9-12,13,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-14,tomato,9-12,14,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-15,tomato,9-12,15,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-16,tomato,9-12,16,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-17,tomato,9-12,17,late_blight,healthy,different,different leaves,,yes
+tomato-9-12-18,tomato,9-12,18,Target_Spot,Target_Spot,different,different leaves,,yes
+tomato-9-12-19,tomato,9-12,19,late_blight,late_blight,different,different leaves,,yes
+tomato-9-12-20,tomato,9-12,20,Bacterial_spot,Yellow_Leaf_Curl,different,different leaves,,yes
+tomato-9-12-21,tomato,9-12,21,Bacterial_spot,Bacterial_spot,different,different leaves,,yes
+tomato-9-12-22,tomato,9-12,22,Spider_mites,Yellow_Leaf_Curl,different,different leaves,,yes
+tomato-9-12-23,tomato,9-12,23,Yellow_Leaf_Curl,Yellow_Leaf_Curl,different,different leaves,,yes
+tomato-9-12-24,tomato,9-12,24,Bacterial_spot,Bacterial_spot,different,different leaves,,yes

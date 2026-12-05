@@ -1,0 +1,19 @@
+[2026-10-19_15:00:41] python: C:\Users\AUC\anaconda3\envs\agri\python.exe
+[2026-10-19_15:00:42] installing nbconvert / nbclient into agri ...
+  WARNING: The script mistune.exe is installed in 'C:\Users\AUC\anaconda3\envs\agri\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script jsonschema.exe is installed in 'C:\Users\AUC\anaconda3\envs\agri\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script jupyter-trust.exe is installed in 'C:\Users\AUC\anaconda3\envs\agri\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script jupyter-execute.exe is installed in 'C:\Users\AUC\anaconda3\envs\agri\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The scripts jupyter-dejavu.exe and jupyter-nbconvert.exe are installed in 'C:\Users\AUC\anaconda3\envs\agri\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+[2026-10-19_15:02:29] sleep and hibernate on mains power set to Never
+[2026-10-19_15:02:30] Paper2_R9_manifest_and_duplicate_audit - notebook not found in C:\Users\AUC\Documents\Kamal\codeAgri, skipped
+[2026-10-19_15:02:30] Paper2_R10_A_rerun_nested_ladder_leakage - notebook not found in C:\Users\AUC\Documents\Kamal\codeAgri, skipped
+[2026-10-19_15:02:31] Paper2_R3_frozen_control_lab - notebook not found in C:\Users\AUC\Documents\Kamal\codeAgri, skipped
+[2026-10-19_15:02:32] R11 SKIPPED - preregistration.json missing. Run sections 0-1 of R11 by hand first.
+[2026-10-19_15:02:32] Paper2_R12_statistics_tables_figures - notebook not found in C:\Users\AUC\Documents\Kamal\codeAgri, skipped
+[2026-10-19_15:02:33] ALL DONE. Problems:  Paper2_R9_manifest_and_duplicate_audit(missing) Paper2_R10_A_rerun_nested_ladder_leakage(missing) Paper2_R3_frozen_control_lab(missing) R11(no-prereg) Paper2_R12_statistics_tables_figures(missing)

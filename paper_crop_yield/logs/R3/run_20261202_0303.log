@@ -1,0 +1,331 @@
+[03:03:31] ===== notebook start, attempt 1 (finished work is reused) =====
+[03:03:31] {"python": "3.8.0", "numpy": "1.23.5", "pandas": "2.0.3", "sklearn": "1.3.2", "xgboost": "2.1.4", "lightgbm": "4.6.0", "statsmodels": "0.14.1", "optuna": "4.5.0", "tensorflow": "2.10.0", "platform": "Windows-10-10.0.26100-SP0", "stages": ["A", "B", "C", "D", "E"], "quick": false, "seeds": [17, 42, 1337], "trials": 60, "trials_nn": 30, "root": "C:\\Users\\Kamal\\Downloads\\Farm research\\Paper1_Yield_Project", "started": "2026-12-02 03:03"}
+[03:03:32] Wheat: test keys identical to R1: True
+[03:03:32] Wheat       : test 45 country-years 2011-2013, train 194 rows (years 1993-2010)
+[03:03:32] Maize: test keys identical to R1: True
+[03:03:32] Maize       : test 42 country-years 2011-2013, train 180 rows (years 1993-2010)
+[03:03:32] Rice, paddy: test keys identical to R1: True
+[03:03:32] Rice, paddy : test 24 country-years 2011-2013, train 113 rows (years 1993-2010)
+[03:03:32] global clean pool: 9611 rows, 100 countries, 10 crops
+[03:03:34] ===== stage A =====
+[03:03:34]   rows: 28242
+[03:03:34]   unique_keys: 13130
+[03:03:34]   keys_with_copies: 3837
+[03:03:34]   extra_copies: 15112
+[03:03:34]   max_copies: 22
+[03:03:34]   max_copies_key: ['India', 'Cassava', '1990']
+[03:03:34]   exact_duplicate_rows_removed_by_drop_duplicates: 2310
+[03:03:34]   rows_after_drop_duplicates: 25932
+[03:03:34]   years_present: [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013]
+[03:03:34]   years_missing_1990_2013: [2003]
+[03:03:34]   countries_with_constant_rain: 101
+[03:03:34]   country_years_where_pesticides_differ_between_crops: 0
+[03:03:34]   rainfall_csv_years: [1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017]
+[03:03:34]   temp_csv_years: [1743, 2013]
+[03:03:34]   temp_csv_countries: 137
+[03:03:34]   temp_csv_country_years_gt1_all: 7994
+[03:03:34]   temp_csv_max_records_all: 52
+[03:03:34]   temp_csv_country_years_gt1_1990_2013: 936
+[03:03:34]   temp_csv_max_records_1990_2013: 52
+[03:03:34]   temp_csv_example_max_1990_2013: ['United States', '1990']
+[03:03:34]   temp_csv_egypt_2005_values: [21.08, 22.01]
+[03:03:34]   series_gaps_total: 581
+[03:03:34]   series_gaps_2004_after_2002: 572
+[03:03:34]   series_gaps_other: [['Algeria', 'Sorghum', '1995', '1993.0'], ['Azerbaijan', 'Sorghum', '2000', '1998.0'], ['Azerbaijan', 'Sorghum', '2006', '2000.0'], ['Azerbaijan', 'Sorghum', '2008', '2006.0'], ['Azerbaijan', 'Sorghum', '2012', '2008.0'], ['Azerbaijan', 'Soybeans', '2004', '2001.0'], ['Germany', 'Soybeans', '2006', '2002.0'], ['Mauritius', 'Rice, paddy', '2008', '1992.0'], ['Tajikistan', 'Soybeans', '2006', '2004.0']]
+[03:03:34]   med_wheat_rows_lag1_from_wrong_year_rowshift: 14
+[03:03:34]   med_wheat_rows_any_lag_differs_rowshift: 42
+[03:03:34]   med_wheat_training_rows_lost_calendar_lags: 42
+[03:03:34]   med_maize_rows_lag1_from_wrong_year_rowshift: 13
+[03:03:34]   med_maize_rows_any_lag_differs_rowshift: 39
+[03:03:34]   med_maize_training_rows_lost_calendar_lags: 39
+[03:03:34]   med_rice_paddy_rows_lag1_from_wrong_year_rowshift: 8
+[03:03:34]   med_rice_paddy_rows_any_lag_differs_rowshift: 24
+[03:03:34]   med_rice_paddy_training_rows_lost_calendar_lags: 24
+[03:03:34]        crop              period   n  mean_abs_pct_change  median_abs_pct_change  mean_abs_log_change_x100
+      Wheat           1991-2010 252                17.04                   8.98                     16.07
+      Wheat    2011-2013 (test)  45                11.36                   6.47                     10.93
+      Wheat 2007-2013 (rolling) 105                13.21                   7.72                     12.84
+      Maize           1991-2010 234                20.78                   6.71                     17.02
+      Maize    2011-2013 (test)  42                11.96                   8.83                     11.81
+      Maize 2007-2013 (rolling)  98                12.48                   7.00                     12.64
+Rice, paddy           1991-2010 147                 6.86                   4.26                      6.70
+Rice, paddy    2011-2013 (test)  24                 6.92                   4.64                      7.05
+Rice, paddy 2007-2013 (rolling)  56                 6.54                   4.82                      6.56
+[03:03:34] ===== stage A finished in 0.0 min =====
+[03:04:21] # Paper 2 R3 - answers to the review items
+
+generated 2026-12-02 03:04
+
+**#7 / audit** 28242 rows, 13130 keys, 15112 extra copies (max 22 for ['India', 'Cassava', '1990']); drop_duplicates removes 2310 rows. Missing years 1990-2013: [2003]. temp.csv: years [1743, 2013], 936 country-years with >1 record in 1990-2013 (max 52), 7994 over the full span. Series gaps: 572 series jump 2002->2004; other gaps: 9.
+
+**limitation / volatility** Wheat 1991-2010: 17.0%; Wheat 2011-2013 (test): 11.4%; Wheat 2007-2013 (rolling): 13.2%; Maize 1991-2010: 20.8%; Maize 2011-2013 (test): 12.0%; Maize 2007-2013 (rolling): 12.5%; Rice, paddy 1991-2010: 6.9%; Rice, paddy 2011-2013 (test): 6.9%; Rice, paddy 2007-2013 (rolling): 6.5%
+
+**#8 lags** Clean arm rerun with calendar-year lags. Largest change in R2 vs the row-shift R1 run: 0.020. Models whose country-level 95% interval for the R2 gain excludes 0 (better than persistence): SVR (Rice, paddy).
+
+**#9 cluster bootstrap** Key-level vs country-level intervals in E_report/B_clean_calendar_lags.csv (gain_lo/hi_key vs _country).
+
+**#10 point gains** Wheat RandomForest: point +0.028 (bootstrap mean +0.029), R2 0.954 / mean of seeds 0.954; Rice, paddy TCN: point +0.026 (bootstrap mean +0.032), R2 0.945 / mean of seeds 0.938; Rice, paddy SVR: point +0.025 (bootstrap mean +0.031), R2 0.943 / mean of seeds 0.943; Wheat LSTM: point +0.022 (bootstrap mean +0.023), R2 0.948 / mean of seeds 0.946; Maize ExtraTrees: point +0.010 (bootstrap mean +0.010), R2 0.934 / mean of seeds 0.934; Maize TCN: point +0.004 (bootstrap mean +0.004), R2 0.928 / mean of seeds 0.923
+
+**#10 stacked** Maize: gain -0.006 (seed-averaged predictions); R2 mean of seeds 0.918 vs persistence 0.924; Rice, paddy: gain -0.128 (seed-averaged predictions); R2 mean of seeds 0.785 vs persistence 0.918; Wheat: gain -0.049 (seed-averaged predictions); R2 mean of seeds 0.873 vs persistence 0.926
+
+**#14 july table models** AdaBoost, CNN, DNN, ExtraTrees, GNN_TST, GRU, GradientBoosting, Hybrid_TCN_TFT, LSTM, RandomForest, SVR, StackedEnsemble, TCN, TST, TST_Improved, XGBoost
+
+**#14 re-implemented (raw arm, key level)** GNN_TST Maize: R2 0.930; GNN_TST_July Maize: R2 0.925; TCN_TFT Maize: R2 0.918; GNN_TST Rice, paddy: R2 0.945; GNN_TST_July Rice, paddy: R2 0.938; TCN_TFT Rice, paddy: R2 0.929; TCN_TFT Wheat: R2 0.920; GNN_TST_July Wheat: R2 0.913; GNN_TST Wheat: R2 0.900
+
+**tuning** Better than persistence (country-level ratio interval below 1): SVR (Rice, paddy, ratio 0.87 [0.76, 0.97]), DNN (Rice, paddy, ratio 0.90 [0.85, 0.95]), SVR (Wheat, ratio 0.76 [0.61, 0.94]), DampedETS (Wheat, ratio 0.80 [0.66, 1.00]), Theta (Wheat, ratio 0.80 [0.68, 0.98]), PARC (Wheat, ratio 0.82 [0.70, 0.98]), GradientBoosting (Wheat, ratio 0.82 [0.73, 0.94]), ExtraTrees (Wheat, ratio 0.82 [0.75, 0.91]), XGBoost (Wheat, ratio 0.83 [0.74, 0.93]), DNN (Wheat, ratio 0.84 [0.75, 0.94]), RandomForest (Wheat, ratio 0.85 [0.76, 0.99]), LSTM (Wheat, ratio 0.98 [0.97, 0.99])
+
+[03:04:21] ===== stage B =====
+[03:04:21] [B] clean Wheat        Persistence      s17: cached
+[03:04:21] [B] clean Wheat        Drift            s17: cached
+[03:04:21] [B] clean Wheat        RandomForest     s17: cached
+[03:04:21] [B] clean Wheat        RandomForest     s42: cached
+[03:04:21] [B] clean Wheat        RandomForest     s1337: cached
+[03:04:21] [B] clean Wheat        ExtraTrees       s17: cached
+[03:04:21] [B] clean Wheat        ExtraTrees       s42: cached
+[03:04:21] [B] clean Wheat        ExtraTrees       s1337: cached
+[03:04:21] [B] clean Wheat        GradientBoosting s17: cached
+[03:04:21] [B] clean Wheat        GradientBoosting s42: cached
+[03:04:21] [B] clean Wheat        GradientBoosting s1337: cached
+[03:04:21] [B] clean Wheat        AdaBoost         s17: cached
+[03:04:21] [B] clean Wheat        AdaBoost         s42: cached
+[03:04:21] [B] clean Wheat        AdaBoost         s1337: cached
+[03:04:21] [B] clean Wheat        SVR              s17: cached
+[03:04:21] [B] clean Wheat        SVR              s42: cached
+[03:04:21] [B] clean Wheat        SVR              s1337: cached
+[03:04:21] [B] clean Wheat        StackedEnsemble  s17: cached
+[03:04:21] [B] clean Wheat        StackedEnsemble  s42: cached
+[03:04:21] [B] clean Wheat        StackedEnsemble  s1337: cached
+[03:04:21] [B] clean Wheat        XGBoost          s17: cached
+[03:04:21] [B] clean Wheat        XGBoost          s42: cached
+[03:04:21] [B] clean Wheat        XGBoost          s1337: cached
+[03:04:21] [B] clean Wheat        DNN              s17: cached
+[03:04:21] [B] clean Wheat        DNN              s42: cached
+[03:04:21] [B] clean Wheat        DNN              s1337: cached
+[03:04:21] [B] clean Wheat        CNN              s17: cached
+[03:04:21] [B] clean Wheat        CNN              s42: cached
+[03:04:21] [B] clean Wheat        CNN              s1337: cached
+[03:04:21] [B] clean Wheat        LSTM             s17: cached
+[03:04:21] [B] clean Wheat        LSTM             s42: cached
+[03:04:21] [B] clean Wheat        LSTM             s1337: cached
+[03:04:21] [B] clean Wheat        GRU              s17: cached
+[03:04:21] [B] clean Wheat        GRU              s42: cached
+[03:04:21] [B] clean Wheat        GRU              s1337: cached
+[03:04:21] [B] clean Wheat        TCN              s17: cached
+[03:04:21] [B] clean Wheat        TCN              s42: cached
+[03:04:21] [B] clean Wheat        TCN              s1337: cached
+[03:04:21] [B] clean Wheat        TST              s17: cached
+[03:04:21] [B] clean Wheat        TST              s42: cached
+[03:04:21] [B] clean Wheat        TST              s1337: cached
+[03:04:21] [B] clean Wheat        TCN_TFT          s17: cached
+[03:04:21] [B] clean Wheat        TCN_TFT          s42: cached
+[03:04:21] [B] clean Wheat        TCN_TFT          s1337: cached
+[03:04:21] [B] clean Wheat        TST_Country      s17: cached
+[03:04:21] [B] clean Wheat        TST_Country      s42: cached
+[03:04:21] [B] clean Wheat        TST_Country      s1337: cached
+[03:04:21] [B] clean Wheat        GNN_TST          s17: cached
+[03:04:21] [B] clean Wheat        GNN_TST          s42: cached
+[03:04:21] [B] clean Wheat        GNN_TST          s1337: cached
+[03:04:21] [B] clean Wheat        GNN_TST_July     s17: cached
+[03:04:21] [B] clean Wheat        GNN_TST_July     s42: cached
+[03:04:21] [B] clean Wheat        GNN_TST_July     s1337: cached
+[03:04:21] [B] clean Maize        Persistence      s17: cached
+[03:04:21] [B] clean Maize        Drift            s17: cached
+[03:04:21] [B] clean Maize        RandomForest     s17: cached
+[03:04:21] [B] clean Maize        RandomForest     s42: cached
+[03:04:21] [B] clean Maize        RandomForest     s1337: cached
+[03:04:21] [B] clean Maize        ExtraTrees       s17: cached
+[03:04:21] [B] clean Maize        ExtraTrees       s42: cached
+[03:04:22] [B] clean Maize        ExtraTrees       s1337: cached
+[03:04:22] [B] clean Maize        GradientBoosting s17: cached
+[03:04:22] [B] clean Maize        GradientBoosting s42: cached
+[03:04:22] [B] clean Maize        GradientBoosting s1337: cached
+[03:04:22] [B] clean Maize        AdaBoost         s17: cached
+[03:04:22] [B] clean Maize        AdaBoost         s42: cached
+[03:04:22] [B] clean Maize        AdaBoost         s1337: cached
+[03:04:22] [B] clean Maize        SVR              s17: cached
+[03:04:22] [B] clean Maize        SVR              s42: cached
+[03:04:22] [B] clean Maize        SVR              s1337: cached
+[03:04:22] [B] clean Maize        StackedEnsemble  s17: cached
+[03:04:22] [B] clean Maize        StackedEnsemble  s42: cached
+[03:04:22] [B] clean Maize        StackedEnsemble  s1337: cached
+[03:04:22] [B] clean Maize        XGBoost          s17: cached
+[03:04:22] [B] clean Maize        XGBoost          s42: cached
+[03:04:22] [B] clean Maize        XGBoost          s1337: cached
+[03:04:22] [B] clean Maize        DNN              s17: cached
+[03:04:22] [B] clean Maize        DNN              s42: cached
+[03:04:22] [B] clean Maize        DNN              s1337: cached
+[03:04:22] [B] clean Maize        CNN              s17: cached
+[03:04:22] [B] clean Maize        CNN              s42: cached
+[03:04:22] [B] clean Maize        CNN              s1337: cached
+[03:04:22] [B] clean Maize        LSTM             s17: cached
+[03:04:22] [B] clean Maize        LSTM             s42: cached
+[03:04:22] [B] clean Maize        LSTM             s1337: cached
+[03:04:22] [B] clean Maize        GRU              s17: cached
+[03:04:22] [B] clean Maize        GRU              s42: cached
+[03:04:22] [B] clean Maize        GRU              s1337: cached
+[03:04:22] [B] clean Maize        TCN              s17: cached
+[03:04:22] [B] clean Maize        TCN              s42: cached
+[03:04:22] [B] clean Maize        TCN              s1337: cached
+[03:04:22] [B] clean Maize        TST              s17: cached
+[03:04:22] [B] clean Maize        TST              s42: cached
+[03:04:22] [B] clean Maize        TST              s1337: cached
+[03:04:22] [B] clean Maize        TCN_TFT          s17: cached
+[03:04:22] [B] clean Maize        TCN_TFT          s42: cached
+[03:04:22] [B] clean Maize        TCN_TFT          s1337: cached
+[03:04:22] [B] clean Maize        TST_Country      s17: cached
+[03:04:22] [B] clean Maize        TST_Country      s42: cached
+[03:04:22] [B] clean Maize        TST_Country      s1337: cached
+[03:04:22] [B] clean Maize        GNN_TST          s17: cached
+[03:04:22] [B] clean Maize        GNN_TST          s42: cached
+[03:04:22] [B] clean Maize        GNN_TST          s1337: cached
+[03:04:22] [B] clean Maize        GNN_TST_July     s17: cached
+[03:04:22] [B] clean Maize        GNN_TST_July     s42: cached
+[03:04:22] [B] clean Maize        GNN_TST_July     s1337: cached
+[03:04:22] [B] clean Rice, paddy  Persistence      s17: cached
+[03:04:22] [B] clean Rice, paddy  Drift            s17: cached
+[03:04:22] [B] clean Rice, paddy  RandomForest     s17: cached
+[03:04:22] [B] clean Rice, paddy  RandomForest     s42: cached
+[03:04:22] [B] clean Rice, paddy  RandomForest     s1337: cached
+[03:04:22] [B] clean Rice, paddy  ExtraTrees       s17: cached
+[03:04:22] [B] clean Rice, paddy  ExtraTrees       s42: cached
+[03:04:22] [B] clean Rice, paddy  ExtraTrees       s1337: cached
+[03:04:22] [B] clean Rice, paddy  GradientBoosting s17: cached
+[03:04:22] [B] clean Rice, paddy  GradientBoosting s42: cached
+[03:04:22] [B] clean Rice, paddy  GradientBoosting s1337: cached
+[03:04:22] [B] clean Rice, paddy  AdaBoost         s17: cached
+[03:04:22] [B] clean Rice, paddy  AdaBoost         s42: cached
+[03:04:22] [B] clean Rice, paddy  AdaBoost         s1337: cached
+[03:04:22] [B] clean Rice, paddy  SVR              s17: cached
+[03:04:22] [B] clean Rice, paddy  SVR              s42: cached
+[03:04:22] [B] clean Rice, paddy  SVR              s1337: cached
+[03:04:22] [B] clean Rice, paddy  StackedEnsemble  s17: cached
+[03:04:22] [B] clean Rice, paddy  StackedEnsemble  s42: cached
+[03:04:22] [B] clean Rice, paddy  StackedEnsemble  s1337: cached
+[03:04:22] [B] clean Rice, paddy  XGBoost          s17: cached
+[03:04:22] [B] clean Rice, paddy  XGBoost          s42: cached
+[03:04:22] [B] clean Rice, paddy  XGBoost          s1337: cached
+[03:04:22] [B] clean Rice, paddy  DNN              s17: cached
+[03:04:22] [B] clean Rice, paddy  DNN              s42: cached
+[03:04:22] [B] clean Rice, paddy  DNN              s1337: cached
+[03:04:22] [B] clean Rice, paddy  CNN              s17: cached
+[03:04:22] [B] clean Rice, paddy  CNN              s42: cached
+[03:04:22] [B] clean Rice, paddy  CNN              s1337: cached
+[03:04:22] [B] clean Rice, paddy  LSTM             s17: cached
+[03:04:22] [B] clean Rice, paddy  LSTM             s42: cached
+[03:04:22] [B] clean Rice, paddy  LSTM             s1337: cached
+[03:04:22] [B] clean Rice, paddy  GRU              s17: cached
+[03:04:22] [B] clean Rice, paddy  GRU              s42: cached
+[03:04:22] [B] clean Rice, paddy  GRU              s1337: cached
+[03:04:22] [B] clean Rice, paddy  TCN              s17: cached
+[03:04:22] [B] clean Rice, paddy  TCN              s42: cached
+[03:04:22] [B] clean Rice, paddy  TCN              s1337: cached
+[03:04:22] [B] clean Rice, paddy  TST              s17: cached
+[03:04:22] [B] clean Rice, paddy  TST              s42: cached
+[03:04:22] [B] clean Rice, paddy  TST              s1337: cached
+[03:04:22] [B] clean Rice, paddy  TCN_TFT          s17: cached
+[03:04:22] [B] clean Rice, paddy  TCN_TFT          s42: cached
+[03:04:22] [B] clean Rice, paddy  TCN_TFT          s1337: cached
+[03:04:22] [B] clean Rice, paddy  TST_Country      s17: cached
+[03:04:22] [B] clean Rice, paddy  TST_Country      s42: cached
+[03:04:22] [B] clean Rice, paddy  TST_Country      s1337: cached
+[03:04:22] [B] clean Rice, paddy  GNN_TST          s17: cached
+[03:04:22] [B] clean Rice, paddy  GNN_TST          s42: cached
+[03:04:22] [B] clean Rice, paddy  GNN_TST          s1337: cached
+[03:04:22] [B] clean Rice, paddy  GNN_TST_July     s17: cached
+[03:04:22] [B] clean Rice, paddy  GNN_TST_July     s42: cached
+[03:04:22] [B] clean Rice, paddy  GNN_TST_July     s1337: cached
+[03:04:22] [B] raw   Wheat        GNN_TST_July     s17: cached
+[03:04:22] [B] raw   Wheat        GNN_TST_July     s42: cached
+[03:04:22] [B] raw   Wheat        GNN_TST_July     s1337: cached
+[03:04:22] [B] raw   Wheat        GNN_TST          s17: cached
+[03:04:22] [B] raw   Wheat        GNN_TST          s42: cached
+[03:04:22] [B] raw   Wheat        GNN_TST          s1337: cached
+[03:04:22] [B] raw   Wheat        TCN_TFT          s17: cached
+[03:04:22] [B] raw   Wheat        TCN_TFT          s42: cached
+[03:04:22] [B] raw   Wheat        TCN_TFT          s1337: cached
+[03:04:22] [B] raw   Maize        GNN_TST_July     s17: cached
+[03:04:22] [B] raw   Maize        GNN_TST_July     s42: cached
+[03:04:22] [B] raw   Maize        GNN_TST_July     s1337: cached
+[03:04:22] [B] raw   Maize        GNN_TST          s17: cached
+[03:04:22] [B] raw   Maize        GNN_TST          s42: cached
+[03:04:22] [B] raw   Maize        GNN_TST          s1337: cached
+[03:04:22] [B] raw   Maize        TCN_TFT          s17: cached
+[03:04:22] [B] raw   Maize        TCN_TFT          s42: cached
+[03:04:22] [B] raw   Maize        TCN_TFT          s1337: cached
+[03:04:22] [B] raw   Rice, paddy  GNN_TST_July     s17: cached
+[03:04:22] [B] raw   Rice, paddy  GNN_TST_July     s42: cached
+[03:04:22] [B] raw   Rice, paddy  GNN_TST_July     s1337: cached
+[03:04:22] [B] raw   Rice, paddy  GNN_TST          s17: cached
+[03:04:22] [B] raw   Rice, paddy  GNN_TST          s42: cached
+[03:04:22] [B] raw   Rice, paddy  GNN_TST          s1337: cached
+[03:04:22] [B] raw   Rice, paddy  TCN_TFT          s17: cached
+[03:04:22] [B] raw   Rice, paddy  TCN_TFT          s42: cached
+[03:04:22] [B] raw   Rice, paddy  TCN_TFT          s1337: cached
+[03:04:22] ===== stage B finished in 0.0 min =====
+[03:05:09] # Paper 2 R3 - answers to the review items
+
+generated 2026-12-02 03:05
+
+**#7 / audit** 28242 rows, 13130 keys, 15112 extra copies (max 22 for ['India', 'Cassava', '1990']); drop_duplicates removes 2310 rows. Missing years 1990-2013: [2003]. temp.csv: years [1743, 2013], 936 country-years with >1 record in 1990-2013 (max 52), 7994 over the full span. Series gaps: 572 series jump 2002->2004; other gaps: 9.
+
+**limitation / volatility** Wheat 1991-2010: 17.0%; Wheat 2011-2013 (test): 11.4%; Wheat 2007-2013 (rolling): 13.2%; Maize 1991-2010: 20.8%; Maize 2011-2013 (test): 12.0%; Maize 2007-2013 (rolling): 12.5%; Rice, paddy 1991-2010: 6.9%; Rice, paddy 2011-2013 (test): 6.9%; Rice, paddy 2007-2013 (rolling): 6.5%
+
+**#8 lags** Clean arm rerun with calendar-year lags. Largest change in R2 vs the row-shift R1 run: 0.020. Models whose country-level 95% interval for the R2 gain excludes 0 (better than persistence): SVR (Rice, paddy).
+
+**#9 cluster bootstrap** Key-level vs country-level intervals in E_report/B_clean_calendar_lags.csv (gain_lo/hi_key vs _country).
+
+**#10 point gains** Wheat RandomForest: point +0.028 (bootstrap mean +0.029), R2 0.954 / mean of seeds 0.954; Rice, paddy TCN: point +0.026 (bootstrap mean +0.032), R2 0.945 / mean of seeds 0.938; Rice, paddy SVR: point +0.025 (bootstrap mean +0.031), R2 0.943 / mean of seeds 0.943; Wheat LSTM: point +0.022 (bootstrap mean +0.023), R2 0.948 / mean of seeds 0.946; Maize ExtraTrees: point +0.010 (bootstrap mean +0.010), R2 0.934 / mean of seeds 0.934; Maize TCN: point +0.004 (bootstrap mean +0.004), R2 0.928 / mean of seeds 0.923
+
+**#10 stacked** Maize: gain -0.006 (seed-averaged predictions); R2 mean of seeds 0.918 vs persistence 0.924; Rice, paddy: gain -0.128 (seed-averaged predictions); R2 mean of seeds 0.785 vs persistence 0.918; Wheat: gain -0.049 (seed-averaged predictions); R2 mean of seeds 0.873 vs persistence 0.926
+
+**#14 july table models** AdaBoost, CNN, DNN, ExtraTrees, GNN_TST, GRU, GradientBoosting, Hybrid_TCN_TFT, LSTM, RandomForest, SVR, StackedEnsemble, TCN, TST, TST_Improved, XGBoost
+
+**#14 re-implemented (raw arm, key level)** GNN_TST Maize: R2 0.930; GNN_TST_July Maize: R2 0.925; TCN_TFT Maize: R2 0.918; GNN_TST Rice, paddy: R2 0.945; GNN_TST_July Rice, paddy: R2 0.938; TCN_TFT Rice, paddy: R2 0.929; TCN_TFT Wheat: R2 0.920; GNN_TST_July Wheat: R2 0.913; GNN_TST Wheat: R2 0.900
+
+**tuning** Better than persistence (country-level ratio interval below 1): SVR (Rice, paddy, ratio 0.87 [0.76, 0.97]), DNN (Rice, paddy, ratio 0.90 [0.85, 0.95]), SVR (Wheat, ratio 0.76 [0.61, 0.94]), DampedETS (Wheat, ratio 0.80 [0.66, 1.00]), Theta (Wheat, ratio 0.80 [0.68, 0.98]), PARC (Wheat, ratio 0.82 [0.70, 0.98]), GradientBoosting (Wheat, ratio 0.82 [0.73, 0.94]), ExtraTrees (Wheat, ratio 0.82 [0.75, 0.91]), XGBoost (Wheat, ratio 0.83 [0.74, 0.93]), DNN (Wheat, ratio 0.84 [0.75, 0.94]), RandomForest (Wheat, ratio 0.85 [0.76, 0.99]), LSTM (Wheat, ratio 0.98 [0.97, 0.99])
+
+[03:05:09] ===== stage C =====
+[03:05:12] [C] baselines Wheat: LinearTrend window 8
+[03:05:13] [C] baselines Maize: LinearTrend window 8
+[03:05:13] [C] baselines Rice, paddy: LinearTrend window all
+[03:05:14] [C] RandomForest     Wheat       : inner ratio 0.898, final cached (1s)
+[03:05:15] [C] RandomForest     Maize       : inner ratio 0.806, final cached (0s)
+[03:05:15] [C] RandomForest     Rice, paddy : inner ratio 0.873, final cached (0s)
+[03:05:15] [C] ExtraTrees       Wheat       : inner ratio 0.890, final cached (0s)
+[03:05:15] [C] ExtraTrees       Maize       : inner ratio 0.803, final cached (0s)
+[03:05:15] [C] ExtraTrees       Rice, paddy : inner ratio 0.849, final cached (0s)
+[03:05:15] [C] GradientBoosting Wheat       : inner ratio 0.860, final cached (0s)
+[03:05:16] [C] GradientBoosting Maize       : inner ratio 0.688, final cached (0s)
+[03:05:16] [C] GradientBoosting Rice, paddy : inner ratio 0.831, final cached (0s)
+[03:05:16] [C] AdaBoost         Wheat       : inner ratio 0.798, final cached (0s)
+[03:05:16] [C] AdaBoost         Maize       : inner ratio 0.817, final cached (0s)
+[03:05:16] [C] AdaBoost         Rice, paddy : inner ratio 0.868, final cached (0s)
+[03:05:16] [C] SVR              Wheat       : inner ratio 0.882, final cached (0s)
+[03:05:17] [C] SVR              Maize       : inner ratio 0.889, final cached (0s)
+[03:05:17] [C] SVR              Rice, paddy : inner ratio 0.874, final cached (0s)
+[03:05:17] [C] XGBoost          Wheat       : inner ratio 0.877, final cached (0s)
+[03:05:17] [C] XGBoost          Maize       : inner ratio 0.879, final cached (0s)
+[03:05:17] [C] XGBoost          Rice, paddy : inner ratio 0.806, final cached (0s)
+[03:05:18] [C] LightGBM         Wheat       : inner ratio 0.829, final cached (0s)
+[03:05:18] [C] LightGBM         Maize       : inner ratio 0.858, final cached (0s)
+[03:05:18] [C] LightGBM         Rice, paddy : inner ratio 0.907, final cached (0s)
+[03:05:18] [C] PARC             Wheat       : inner ratio 0.868, final cached (0s)
+[03:05:18] [C] PARC             Maize       : inner ratio 0.844, final cached (0s)
+[03:05:18] [C] PARC             Rice, paddy : inner ratio 0.847, final cached (0s)
+[03:05:18] [C] DNN              Wheat       : inner ratio 0.867, final cached (0s)
+[03:05:19] [C] DNN              Maize       : inner ratio 0.941, final cached (0s)
+[03:05:19] [C] DNN              Rice, paddy : inner ratio 0.898, final cached (0s)
+[03:05:19] [C] LSTM             Wheat       : inner ratio 0.937, final cached (0s)
+[03:12:59] [C] LSTM             Maize       : inner ratio 0.932, final done (460s)
+[04:04:16] [C] LSTM             Rice, paddy : inner ratio 0.947, final done (3078s)
+[04:30:35] [C] GRU              Wheat       : inner ratio 0.917, final done (1579s)
+[05:14:08] [C] GRU              Maize       : inner ratio 0.955, final done (2613s)
+[05:42:22] [C] GRU              Rice, paddy : inner ratio 0.894, final done (1694s)
+[06:06:01] [C] TCN              Wheat       : inner ratio 0.895, final done (1419s)
+[06:28:29] [C] TCN              Maize       : inner ratio 0.838, final done (1348s)
+[07:15:28] [C] TCN              Rice, paddy : inner ratio 0.904, final done (2819s)
+[08:51:32] [C] TST              Wheat       : inner ratio 0.898, final done (5763s)
+[11:26:25] [C] TST              Maize       : inner ratio 0.929, final done (9293s)
+[12:13:36] [C] TST              Rice, paddy : inner ratio 0.954, final done (2831s)
+[00:52:32] [C] TCN_TFT          Wheat       : inner ratio 0.924, final done (45536s)
+[03:24:50] [C] TCN_TFT          Maize       : inner ratio 0.866, final done (9138s)

@@ -1,0 +1,21 @@
+{
+ "model": "TST",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.9541336269837795,
+ "n_trials": 30,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.7130864089874244,
+  "lookback": 3,
+  "lr": 0.004438538323453583,
+  "dropout": 0.37248960560840316,
+  "batch": 64,
+  "d_model": 16,
+  "heads": 3,
+  "ff": 64,
+  "blocks": 2
+ }
+}

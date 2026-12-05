@@ -1,0 +1,13 @@
+path_a,cls_a,official_a,path_b,cls_b,official_b,crosses_official_split,different_label
+Blueberry leaf\test__blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,Blueberry leaf,test,Blueberry leaf\train__blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,Blueberry leaf,train,True,False
+Corn Gray leaf spot\test__IMG_42231.jpg,Corn Gray leaf spot,test,Corn leaf blight\train__IMG_42231.jpg,Corn leaf blight,train,True,True
+Corn Gray leaf spot\train__2015070295153021.jpg,Corn Gray leaf spot,train,Corn leaf blight\test__2015070295153021.jpg,Corn leaf blight,test,True,True
+Corn Gray leaf spot\train__corn-gray-leaf-spot-f4.jpg,Corn Gray leaf spot,train,Corn leaf blight\test__corn-gray-leaf-spot-f4.jpg,Corn leaf blight,test,True,True
+Potato leaf early blight\test__backus-056-potato-blight.jpg,Potato leaf early blight,test,Potato leaf late blight\train__backus-056-potato-blight.jpg,Potato leaf late blight,train,True,True
+Potato leaf early blight\train__1421_0.jpeg_itok=FMtmgePj.jpg,Potato leaf early blight,train,Potato leaf late blight\test__1421_0.jpeg_itok=FMtmgePj.jpg,Potato leaf late blight,test,True,True
+Potato leaf early blight\train__18028_1.jpg,Potato leaf early blight,train,Potato leaf late blight\train__24064_1.jpg,Potato leaf late blight,train,False,True
+Potato leaf early blight\train__5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato leaf early blight,train,Potato leaf late blight\test__5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato leaf late blight,test,True,True
+Potato leaf early blight\train__irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato leaf early blight,train,Potato leaf late blight\test__irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato leaf late blight,test,True,True
+Tomato Septoria leaf spot\test__early-blight-septoria-ls-fig-3.jpg,Tomato Septoria leaf spot,test,Tomato Septoria leaf spot\train__early-blight-septoria-ls-fig-3.jpg,Tomato Septoria leaf spot,train,True,False
+Tomato Septoria leaf spot\train__tomato_V8.jpg,Tomato Septoria leaf spot,train,Tomato leaf bacterial spot\test__tomato_V8.jpg,Tomato leaf bacterial spot,test,True,True
+Tomato leaf yellow virus\test__tylcv-seminar-1-638.jpg,Tomato leaf yellow virus,test,Tomato leaf yellow virus\train__tylcv-seminar-1-638.jpg,Tomato leaf yellow virus,train,True,False

@@ -1,0 +1,116 @@
+[NbConvertApp] Converting notebook C:\Users\AUC\Documents\Kamal\codeAgri\revision\Paper2_R11_confirmatory_PlantPathology2020.ipynb to notebook
+C:\Users\AUC\anaconda3\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+C:\Users\AUC\anaconda3\Lib\site-packages\zmq\_future.py:693: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-10-19 16:26:33.793303: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-19 16:26:34.585532: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-10-19 16:26:49.091380: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-10-19 16:29:09.272888: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x1a057672c10 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-10-19 16:29:09.273749: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-10-19 16:29:13.813138: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\Scripts\jupyter-nbconvert-script.py", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\jupyter_core\application.py", line 283, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\traitlets\config\application.py", line 1075, in launch_instance
+    app.start()
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbclient\client.py", line 1058, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbclient\client.py", line 914, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+pc.b_setup()
+done = set(map(tuple, pd.read_csv(RES)[["run", "seed", "fold"]].values))
+for run, frozen in (("B_frozen", True), ("B_finetuned", False)):
+    for k in range(5):
+        if (run, 17, k) in done: continue
+        tr, te = pc.split(fd, 17, k)
+        prob, info = pc.b_train_eval(fd, tr, te, 17, frozen)
+        print(f"   {run} f{k}: trainable per phase {info['trainable']}  train {info['train_s'] / 60:.1f} min")
+        pc.save_pred(OUT / "predictions" / run / f"{NAME}_s17_f{k}.npz", te, Y[te], prob, cls)
+        pc.append_csv(RES, dict(run=run, seed=17, fold=k, n_train=info["n_fit"] + info["n_val"], n_test=len(te),
+                                **pc.metrics(Y[te], prob.argmax(1)), train_s=info["train_s"],
+                                infer_ms_per_image=info["infer_ms_per_image"], epochs=str(info["epochs"]),
+                                trainable=str(info["trainable"])))
+------------------
+
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mRuntimeError[0m                              Traceback (most recent call last)
+Cell [1;32mIn[6], line 1[0m
+[1;32m----> 1[0m [43mpc[49m[38;5;241;43m.[39;49m[43mb_setup[49m[43m([49m[43m)[49m
+[0;32m      2[0m done [38;5;241m=[39m [38;5;28mset[39m([38;5;28mmap[39m([38;5;28mtuple[39m, pd[38;5;241m.[39mread_csv(RES)[[[38;5;124m"[39m[38;5;124mrun[39m[38;5;124m"[39m, [38;5;124m"[39m[38;5;124mseed[39m[38;5;124m"[39m, [38;5;124m"[39m[38;5;124mfold[39m[38;5;124m"[39m]][38;5;241m.[39mvalues))
+[0;32m      3[0m [38;5;28;01mfor[39;00m run, frozen [38;5;129;01min[39;00m (([38;5;124m"[39m[38;5;124mB_frozen[39m[38;5;124m"[39m, [38;5;28;01mTrue[39;00m), ([38;5;124m"[39m[38;5;124mB_finetuned[39m[38;5;124m"[39m, [38;5;28;01mFalse[39;00m)):
+
+File [1;32m~\Documents\Kamal\codeAgri\revision\paper2_common.py:307[0m, in [0;36mb_setup[1;34m()[0m
+[0;32m    305[0m [38;5;28;01mimport[39;00m[38;5;250m [39m[38;5;21;01mtensorflow[39;00m[38;5;250m [39m[38;5;28;01mas[39;00m[38;5;250m [39m[38;5;21;01mtf[39;00m
+[0;32m    306[0m [38;5;28;01mfor[39;00m g [38;5;129;01min[39;00m tf[38;5;241m.[39mconfig[38;5;241m.[39mlist_physical_devices([38;5;124m"[39m[38;5;124mGPU[39m[38;5;124m"[39m):
+[1;32m--> 307[0m     [43mtf[49m[38;5;241;43m.[39;49m[43mconfig[49m[38;5;241;43m.[39;49m[43mexperimental[49m[38;5;241;43m.[39;49m[43mset_memory_growth[49m[43m([49m[43mg[49m[43m,[49m[43m [49m[38;5;28;43;01mTrue[39;49;00m[43m)[49m
+[0;32m    308[0m [38;5;28;01mif[39;00m B_CFG[[38;5;124m"[39m[38;5;124mmixed_precision[39m[38;5;124m"[39m]:
+[0;32m    309[0m     tf[38;5;241m.[39mkeras[38;5;241m.[39mmixed_precision[38;5;241m.[39mset_global_policy([38;5;124m"[39m[38;5;124mmixed_float16[39m[38;5;124m"[39m)
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\tensorflow\python\framework\config.py:716[0m, in [0;36mset_memory_growth[1;34m(device, enable)[0m
+[0;32m    691[0m [38;5;129m@tf_export[39m([38;5;124m'[39m[38;5;124mconfig.experimental.set_memory_growth[39m[38;5;124m'[39m)
+[0;32m    692[0m [38;5;28;01mdef[39;00m[38;5;250m [39m[38;5;21mset_memory_growth[39m(device, enable):
+[0;32m    693[0m [38;5;250m  [39m[38;5;124;03m"""Set if memory growth should be enabled for a `PhysicalDevice`.[39;00m
+[0;32m    694[0m 
+[0;32m    695[0m [38;5;124;03m  If memory growth is enabled for a `PhysicalDevice`, the runtime initialization[39;00m
+[1;32m   (...)[0m
+[0;32m    714[0m [38;5;124;03m    RuntimeError: Runtime is already initialized.[39;00m
+[0;32m    715[0m [38;5;124;03m  """[39;00m
+[1;32m--> 716[0m   [43mcontext[49m[38;5;241;43m.[39;49m[43mcontext[49m[43m([49m[43m)[49m[38;5;241;43m.[39;49m[43mset_memory_growth[49m[43m([49m[43mdevice[49m[43m,[49m[43m [49m[43menable[49m[43m)[49m
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\tensorflow\python\eager\context.py:1666[0m, in [0;36mContext.set_memory_growth[1;34m(self, dev, enable)[0m
+[0;32m   1663[0m   [38;5;28;01mreturn[39;00m
+[0;32m   1665[0m [38;5;28;01mif[39;00m [38;5;28mself[39m[38;5;241m.[39m_context_handle [38;5;129;01mis[39;00m [38;5;129;01mnot[39;00m [38;5;28;01mNone[39;00m:
+[1;32m-> 1666[0m   [38;5;28;01mraise[39;00m [38;5;167;01mRuntimeError[39;00m(
+[0;32m   1667[0m       [38;5;124m"[39m[38;5;124mPhysical devices cannot be modified after being initialized[39m[38;5;124m"[39m)
+[0;32m   1669[0m [38;5;28mself[39m[38;5;241m.[39m_memory_growth_map[dev] [38;5;241m=[39m enable
+
+[1;31mRuntimeError[0m: Physical devices cannot be modified after being initialized
+

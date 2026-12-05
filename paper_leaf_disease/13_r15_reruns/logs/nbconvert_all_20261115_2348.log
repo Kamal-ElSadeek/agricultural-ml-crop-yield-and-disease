@@ -1,0 +1,662 @@
+[Sun 11/15/2026 23:48:13.92] worker start mode=all only= skip= 
+[NbConvertApp] Converting notebook Paper1_R15_reruns.ipynb to notebook
+C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-11-15 23:56:46.144592: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-15 23:56:47.689064: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-11-15 23:56:51.039809: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-11-16 00:59:21.079104: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x24a63801800 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-11-16 00:59:21.079299: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-11-16 00:59:22.342078: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1086, in _send_output
+    self.send(msg)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1024, in send
+    self.connect()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\http\client.py", line 1503, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 513, in wrap_socket
+    return self.sslsocket_class._create(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\ssl.py", line 1375, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 161, in _parse_repo_info
+    with urlopen(f"https://github.com/{repo_owner}/{repo_name}/tree/main/"):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1017)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\_status\dinov2_extract.py", line 10, in <module>
+    model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14").eval().to(dev)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 638, in load
+    repo_or_dir = _get_cache_or_reload(
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 229, in _get_cache_or_reload
+    repo_owner, repo_name, ref = _parse_repo_info(github)
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\torch\hub.py", line 177, in _parse_repo_info
+    raise RuntimeError(
+RuntimeError: It looks like there is no internet connection and the repo could not be found in the cache (C:\Users\AUC/.cache\torch\hub)
+[NbConvertApp] Writing 1698763 bytes to C:\Users\AUC\Documents\Kamal\codeAgri\outputs_r15\executed\Paper1_R15_reruns_all_20261115_2348.ipynb
+[Thu 11/19/2026  4:37:28.45] worker end rc=0 

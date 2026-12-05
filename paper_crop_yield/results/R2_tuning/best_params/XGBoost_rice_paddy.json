@@ -1,0 +1,20 @@
+{
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.9040522038656993,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.5106314932279771,
+  "n_estimators": 850,
+  "learning_rate": 0.017216820298159314,
+  "max_depth": 2,
+  "subsample": 0.5060477097846003,
+  "colsample_bytree": 0.7554272781754182,
+  "min_child_weight": 9,
+  "reg_lambda": 0.0012916380119026975,
+  "reg_alpha": 0.00928617870087503
+ }
+}

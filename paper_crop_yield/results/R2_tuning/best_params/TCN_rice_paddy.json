@@ -1,0 +1,18 @@
+{
+ "model": "TCN",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.9114767156578155,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 1,
+  "covs": false,
+  "target": "level",
+  "lookback": 2,
+  "lr": 0.0012620063388302848,
+  "dropout": 0.3186592775971085,
+  "batch": 32,
+  "filters": 34,
+  "kernel": 3,
+  "levels": 2
+ }
+}

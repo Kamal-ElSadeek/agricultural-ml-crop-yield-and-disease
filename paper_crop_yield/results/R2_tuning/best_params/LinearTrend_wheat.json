@@ -1,0 +1,8 @@
+{
+ "model": "LinearTrend",
+ "crop": "Wheat",
+ "inner_ratio": 0.8591077213334973,
+ "params": {
+  "window": 8
+ }
+}

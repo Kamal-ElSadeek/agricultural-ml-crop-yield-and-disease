@@ -1,0 +1,21 @@
+{
+ "model": "TST",
+ "crop": "Maize",
+ "inner_ratio": 0.9292474958942057,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.34256431785637054,
+  "lookback": 3,
+  "lr": 0.0017290920352452353,
+  "dropout": 0.10533610924727858,
+  "batch": 64,
+  "d_model": 32,
+  "heads": 2,
+  "ff": 32,
+  "blocks": 2
+ }
+}

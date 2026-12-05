@@ -1,0 +1,19 @@
+{
+ "model": "GRU",
+ "crop": "Wheat",
+ "inner_ratio": 0.9168095947447379,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.7906884081171185,
+  "lookback": 3,
+  "lr": 0.00031835072328050354,
+  "dropout": 0.45668309526585776,
+  "batch": 16,
+  "layers": 2,
+  "units": 26
+ }
+}

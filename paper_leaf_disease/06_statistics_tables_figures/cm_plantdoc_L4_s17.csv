@@ -1,0 +1,28 @@
+,Apple Scab Leaf,Apple leaf,Apple rust leaf,Bell_pepper leaf,Bell_pepper leaf spot,Blueberry leaf,Cherry leaf,Corn Gray leaf spot,Corn leaf blight,Corn rust leaf,Peach leaf,Potato leaf early blight,Potato leaf late blight,Raspberry leaf,Soyabean leaf,Squash Powdery mildew leaf,Strawberry leaf,Tomato Early blight leaf,Tomato Septoria leaf spot,Tomato leaf,Tomato leaf bacterial spot,Tomato leaf late blight,Tomato leaf mosaic virus,Tomato leaf yellow virus,Tomato mold leaf,grape leaf,grape leaf black rot
+Apple Scab Leaf,64,5,17,0,1,1,3,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Apple leaf,4,81,1,0,0,0,4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Apple rust leaf,22,1,62,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bell_pepper leaf,0,1,0,52,6,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Bell_pepper leaf spot,0,0,0,18,47,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,2,0,0,0,0,0
+Blueberry leaf,0,2,0,1,0,104,1,0,0,0,1,0,0,0,3,0,0,0,0,0,1,1,0,0,1,0,0
+Cherry leaf,1,2,0,0,0,3,50,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Corn Gray leaf spot,0,0,0,0,0,0,0,43,14,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Corn leaf blight,0,0,0,0,0,0,0,24,154,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Corn rust leaf,0,0,0,0,0,0,0,7,13,96,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Peach leaf,0,4,0,0,0,3,6,0,0,0,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Potato leaf early blight,0,0,0,0,1,0,1,0,0,0,0,49,35,0,2,0,0,15,4,1,1,7,0,0,0,0,0
+Potato leaf late blight,0,0,0,0,0,0,0,0,0,0,0,22,58,0,1,0,0,3,0,1,0,17,0,0,3,0,0
+Raspberry leaf,0,0,1,0,0,0,2,0,0,0,0,0,0,112,1,0,3,0,0,0,0,0,0,0,0,0,0
+Soyabean leaf,0,0,1,1,0,2,0,0,0,0,0,0,0,1,58,0,0,0,1,1,0,0,0,0,0,0,0
+Squash Powdery mildew leaf,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,125,0,0,0,0,0,0,0,0,1,1,2
+Strawberry leaf,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,92,0,0,0,1,0,0,0,0,0,0
+Tomato Early blight leaf,0,0,0,0,0,0,0,0,0,0,0,12,1,0,0,0,0,33,10,1,12,13,1,0,5,0,0
+Tomato Septoria leaf spot,1,0,1,0,3,1,0,0,0,0,0,7,0,0,2,0,0,21,86,2,18,1,1,2,4,0,1
+Tomato leaf,0,0,0,7,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,42,1,2,1,6,1,0,0
+Tomato leaf bacterial spot,0,0,0,1,11,1,0,0,0,0,0,3,2,1,0,1,0,11,30,1,19,10,3,2,10,0,4
+Tomato leaf late blight,0,0,0,0,1,0,0,0,0,0,0,2,13,0,0,0,0,6,0,3,2,79,0,0,5,0,0
+Tomato leaf mosaic virus,1,0,0,1,2,1,0,0,0,0,0,0,1,0,0,1,0,0,0,8,0,1,22,13,3,0,0
+Tomato leaf yellow virus,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,3,0,1,8,62,1,0,0
+Tomato mold leaf,0,0,0,0,2,0,0,0,0,0,0,1,2,0,0,2,0,7,4,10,5,12,4,3,38,0,1
+grape leaf,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,67,1
+grape leaf black rot,1,0,2,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,55

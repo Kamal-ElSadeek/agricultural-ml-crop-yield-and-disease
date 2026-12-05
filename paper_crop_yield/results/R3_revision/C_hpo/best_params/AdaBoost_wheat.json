@@ -1,0 +1,17 @@
+{
+ "model": "AdaBoost",
+ "crop": "Wheat",
+ "inner_ratio": 0.798347951835523,
+ "n_trials": 60,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9978248690727782,
+  "n_estimators": 500,
+  "learning_rate": 0.03787302659757514,
+  "loss": "square",
+  "base_depth": 4
+ }
+}

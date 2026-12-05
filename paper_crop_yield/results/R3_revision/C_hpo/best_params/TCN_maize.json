@@ -1,0 +1,19 @@
+{
+ "model": "TCN",
+ "crop": "Maize",
+ "inner_ratio": 0.8377087338808342,
+ "n_trials": 30,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "lookback": 3,
+  "lr": 0.0013878985631323752,
+  "dropout": 0.26682249372323436,
+  "batch": 16,
+  "filters": 16,
+  "kernel": 3,
+  "levels": 2
+ }
+}

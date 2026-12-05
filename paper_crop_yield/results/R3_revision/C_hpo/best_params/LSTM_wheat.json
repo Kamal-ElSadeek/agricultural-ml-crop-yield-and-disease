@@ -1,0 +1,19 @@
+{
+ "model": "LSTM",
+ "crop": "Wheat",
+ "inner_ratio": 0.9371013375523203,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 1,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.5802730641202283,
+  "lookback": 3,
+  "lr": 0.0009776153128862367,
+  "dropout": 0.062125950227434,
+  "batch": 64,
+  "layers": 1,
+  "units": 46
+ }
+}

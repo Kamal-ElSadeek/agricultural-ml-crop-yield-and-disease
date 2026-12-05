@@ -1,0 +1,23 @@
+{
+ "model": "GNN_TST",
+ "crop": "Wheat",
+ "inner_ratio": 0.975548883039242,
+ "n_trials": 30,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.23386147498595422,
+  "lookback": 3,
+  "lr": 0.009869745336987588,
+  "dropout": 0.41453544267865583,
+  "batch": 32,
+  "d_model": 32,
+  "heads": 2,
+  "ff": 64,
+  "blocks": 1,
+  "dense": 32,
+  "gdim": 8
+ }
+}

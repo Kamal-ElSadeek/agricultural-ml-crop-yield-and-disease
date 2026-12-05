@@ -1,0 +1,5 @@
+{
+ "written": "2026-11-16T01:14:31",
+ "amendment": "Add seeds 42 and 1337 for B_frozen (L4) and B_finetuned (L5) on Plant Pathology 2020, same configuration; A and L3 already had three seeds in the original plan.",
+ "reason": "Review tracker #3 (v12)"
+}

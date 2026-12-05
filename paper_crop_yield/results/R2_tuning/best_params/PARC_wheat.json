@@ -1,0 +1,13 @@
+{
+ "model": "PARC",
+ "crop": "Wheat",
+ "inner_ratio": 0.9062622341128818,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "lam": 0.9814487826808227,
+  "learner": "ridge",
+  "alpha": 0.005375656450346781
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "model": "LinearTrend",
+ "crop": "Maize",
+ "inner_ratio": 1.0880121708738981,
+ "params": {
+  "window": 8
+ }
+}

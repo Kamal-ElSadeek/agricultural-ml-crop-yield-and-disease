@@ -1,0 +1,23 @@
+{
+ "full_rows": 28242,
+ "full_unique_keys": 13130,
+ "full_rows_on_duplicated_key": 18949,
+ "keys_with_duplicates": 3837,
+ "dup_keys_where_yield_differs": 0,
+ "dup_keys_where_rain_differs": 0,
+ "dup_keys_where_pest_differs": 0,
+ "dup_keys_where_temp_differs": 3690,
+ "countries_with_constant_rain": 101,
+ "countries": 101,
+ "temp_csv_country_years_with_more_than_one_record": 7994,
+ "temp_csv_max_records_per_country_year": 52,
+ "leak_rows_Wheat": 230,
+ "rows_Wheat": 556,
+ "raw_test_rows_Wheat": 75,
+ "leak_rows_Maize": 230,
+ "rows_Maize": 533,
+ "raw_test_rows_Maize": 72,
+ "leak_rows_Rice, paddy": 207,
+ "rows_Rice, paddy": 395,
+ "raw_test_rows_Rice, paddy": 51
+}

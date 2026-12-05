@@ -1,0 +1,25 @@
+model,crop,country,year,y_true,y_pred
+GradientBoosting,"Rice, paddy",Algeria,2011,16081,13180.048022720228
+GradientBoosting,"Rice, paddy",Algeria,2012,16667,11841.548662023737
+GradientBoosting,"Rice, paddy",Algeria,2013,17778,12334.019380844553
+GradientBoosting,"Rice, paddy",Egypt,2011,95670,92969.89870559514
+GradientBoosting,"Rice, paddy",Egypt,2012,95296,93888.33945761228
+GradientBoosting,"Rice, paddy",Egypt,2013,95865,93888.33945761228
+GradientBoosting,"Rice, paddy",France,2011,56263,50841.11566084136
+GradientBoosting,"Rice, paddy",France,2012,55947,53221.205523523626
+GradientBoosting,"Rice, paddy",France,2013,39400,52306.695360291225
+GradientBoosting,"Rice, paddy",Greece,2011,81086,73475.89372250576
+GradientBoosting,"Rice, paddy",Greece,2012,74926,78955.05933638653
+GradientBoosting,"Rice, paddy",Greece,2013,83964,73916.77360077074
+GradientBoosting,"Rice, paddy",Italy,2011,60452,64144.30703388137
+GradientBoosting,"Rice, paddy",Italy,2012,68133,65062.86990249259
+GradientBoosting,"Rice, paddy",Italy,2013,66342,65081.68337016543
+GradientBoosting,"Rice, paddy",Morocco,2011,70236,68232.07784055114
+GradientBoosting,"Rice, paddy",Morocco,2012,76015,69026.5295478256
+GradientBoosting,"Rice, paddy",Morocco,2013,75433,71887.8656788694
+GradientBoosting,"Rice, paddy",Spain,2011,75800,75669.00673610128
+GradientBoosting,"Rice, paddy",Spain,2012,79739,74418.58716711942
+GradientBoosting,"Rice, paddy",Spain,2013,77902,80884.12877137632
+GradientBoosting,"Rice, paddy",Turkey,2011,90559,86920.44030106104
+GradientBoosting,"Rice, paddy",Turkey,2012,73539,88393.07744948762
+GradientBoosting,"Rice, paddy",Turkey,2013,81380,77332.28985799786

@@ -1,0 +1,25 @@
+model,crop,country,year,y_true,y_pred
+GNN_TST,"Rice, paddy",Algeria,2011,16081,16748.465
+GNN_TST,"Rice, paddy",Algeria,2012,16667,16553.664
+GNN_TST,"Rice, paddy",Algeria,2013,17778,14341.395
+GNN_TST,"Rice, paddy",Egypt,2011,95670,96973.14
+GNN_TST,"Rice, paddy",Egypt,2012,95296,97655.88
+GNN_TST,"Rice, paddy",Egypt,2013,95865,98708.18
+GNN_TST,"Rice, paddy",France,2011,56263,57849.074
+GNN_TST,"Rice, paddy",France,2012,55947,57308.95
+GNN_TST,"Rice, paddy",France,2013,39400,57089.855
+GNN_TST,"Rice, paddy",Greece,2011,81086,69879.29
+GNN_TST,"Rice, paddy",Greece,2012,74926,71181.45
+GNN_TST,"Rice, paddy",Greece,2013,83964,71445.125
+GNN_TST,"Rice, paddy",Italy,2011,60452,62594.918
+GNN_TST,"Rice, paddy",Italy,2012,68133,62326.242
+GNN_TST,"Rice, paddy",Italy,2013,66342,62335.035
+GNN_TST,"Rice, paddy",Morocco,2011,70236,70060.79
+GNN_TST,"Rice, paddy",Morocco,2012,76015,70581.336
+GNN_TST,"Rice, paddy",Morocco,2013,75433,75368.13
+GNN_TST,"Rice, paddy",Spain,2011,75800,79767.67
+GNN_TST,"Rice, paddy",Spain,2012,79739,83877.6
+GNN_TST,"Rice, paddy",Spain,2013,77902,85460.875
+GNN_TST,"Rice, paddy",Turkey,2011,90559,86558.52
+GNN_TST,"Rice, paddy",Turkey,2012,73539,87902.46
+GNN_TST,"Rice, paddy",Turkey,2013,81380,87609.74

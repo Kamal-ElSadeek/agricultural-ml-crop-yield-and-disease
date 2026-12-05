@@ -1,0 +1,23 @@
+{
+ "model": "TCN_TFT",
+ "crop": "Wheat",
+ "inner_ratio": 0.9235648385467795,
+ "n_trials": 30,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "lookback": 3,
+  "lr": 0.00010047944319311583,
+  "dropout": 0.3765076180542427,
+  "batch": 16,
+  "tcn_blocks": 2,
+  "filters": 32,
+  "kernel": 3,
+  "heads": 4,
+  "ff": 32,
+  "tblocks": 2,
+  "dense": 64
+ }
+}

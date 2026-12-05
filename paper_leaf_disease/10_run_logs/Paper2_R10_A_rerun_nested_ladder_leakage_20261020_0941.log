@@ -1,0 +1,310 @@
+[NbConvertApp] Converting notebook C:\Users\AUC\Documents\Kamal\codeAgri\revision\Paper2_R10_A_rerun_nested_ladder_leakage.ipynb to notebook
+C:\Users\AUC\anaconda3\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+C:\Users\AUC\anaconda3\Lib\site-packages\zmq\_future.py:693: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-10-20 09:43:25.303672: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-20 09:43:26.149669: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-10-20 09:43:33.144400: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-10-20 09:43:35.368977: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x14bda7fcce0 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-10-20 09:43:35.371495: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-10-20 09:43:36.308416: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_1e92ac35d4f64eb09efb1194843a1f67_236b6409f0ad47ef9c6993b569420c68'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_f4e9447a19be4c769c00775f37f919e4_7950caa2c1ab493eaa17550651b095ba'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_ae71734ee7524eba93430d197eb6b521_81f23d4453e746c7a282ce2e8b3963ee'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_e1129bbf3cb04c2a8c6c4c4f4991929d_d9d288977c5f4f4e91405c86f6077bad'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_866188b175bc4be6b21e97424233d4e3_d7957626a91c4c89bc0be1d14812b415'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_b2457f8c6c744b1cb211c5fe1d3d8239_6b3d2120c35e48b4a19ab758eb254664'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_7630756f015f4a41886bd0ef4d1a7044_a0066b7526274582aec6090ea4119848'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_e02a46e870f74d71a0c22f88b46d879b_9d6ca6684211476f8b35b9df4eb0f437'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_f61defb739b14331b23e0b4fe93042e1_d87f5ef4e85d478b8f4ca993b1031153'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_fc93691586da44f5a0abc8e6ff85b75b_f56cf16cc253448db7aafefbeacb9a79'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_a5814bd90e094d25871df305841397ca_ea7a4e1ac8174ecfa0f1dae130738dfc'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_626d869d77ea4350811dd6d0923aae0f_a884f66fe24a42039d595c9b7b59fc14'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_7d8959afe61140c69f46de1f0f5ac8bb_9036ae11e6594cd7ace6d5b76731f7bb'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_ffe11d929dc048fb99d3d477ec881306_99c17e259f6645f3ba3119b9784768ee'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_19f7c1bdc23d449ab712128cf7cdd241_97fb24efc18240278619c07ee25d93d3'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_f1cec5b116164065acabd9db0835ee06_bf5e429bd1f94f4ebf8802678a228f2e'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_f941e7b7f7fe46f88788bf17f9162e63_763e1007ce6a4296b77e4a67f6cd75b8'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_516f3006b3c34bc6a0a5c6d768a96ba9_d5c5d85acce54465a667aff006f24a39'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_11cdfc262eef4f46b58a673ae34241fc_d84e2ccf1171414a8e71de705e9626cd'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_2bc8a44983654a4a971b934b4f815694_5de09c42b5f642a49ac7c857eff9ba11'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_10bfc231153c4fc78f898079ade16fa8_a3c1fc9bef37407291086df558197260'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_83f39e99358449929aac4d7aae084392_eb903de5d8cb47978037070753dddab2'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_2c2ef0acd62d4a0e9c7610cfce86bf86_a92dc2012f194e62a555ae83af1401c7'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_5b25329f2bf746d885512f2acacf8dd6_12479e1f68c0473990b452bab559ac12'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_e499e48d6c0149e5bd64b234a3e4c424_27b2e95c73a045d3a31134894c0b997e'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_4e3eb4a2f0f54e9a9f7abe5bd5f143e1_5a2a21134c4a4617b0285aed07536dce'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_110d8ee89bfa41f2895f5569d0604be6_03822ecc15794e5ab0393cde70792775'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_0c0ad3b128264fc4b424fd1adccf15a9_359252b6bb1d49c6803cb1f58a776653'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_9574829b679742539d35f4a80b8bcae8_5d4f82d519b44925a33c8325c5d17b09'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_8866508ba6e14f908e5a1f63a2392eb3_49f41eae458d41a19dfeb085350c10d4'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_dd4652ab437445d69c9d67372ad00f07_45a547d5b82841fd95dd5d67b2ad1804'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_f95bff86989e4b22a86c689b8edd12a3_ed32fe9b3b1d43c29931a63b23bd0b65'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_114dc38c1cb040f19a2060b754a7358f_1eedaddfd93045cebfd4337b4153b68e'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_5bc5b9be4a784be48c51197ca2489304_5fd66aaa71d14aa1bf0fbace6398e4e8'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_bfa632ce39ce4981838381fec0c581b0_dfac16f8066545e9bf3aaa73438e75e1'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_b1242d2ef3d743aa87db6cc85bb01190_6eb72e7952814df8916bd2bafcda44d1'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_5ace8dcc5a924adb9b99dd96fbbac668_6cf6e0c5235d446897a92040af2c6d69'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_065651e988c94135b8ce9a0ac6657545_e396b7eae23e45ce934dc8c4bb9a5f2c'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_8b0985c8c76d42d8b2546638f7abd61e_049a7eae6b4142eb8d6c780149876f7a'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_2779ad78600b452fb2ba5954e811a881_4c5d5e8d67f74bb28cbaacfbe0687bad'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_48a9e37ec3eb4d33bc262622b0baf8dc_dcd3ed5b3202449582db2dc58c064553'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_fe09b702fc134f4097b70d8e29fefd19_626dfd96fbbd438685759eafedb8d70d'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_97f6c7aa1089404eb4d183af57bf662e_5be35e861ebc4bf78c6fd0c5ddb31d87'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_ed594bf2fd2440f38158bb3e13c25097_66f516ebca6c4cb0b8322b8631de3036'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_7acd68fc83884f8f89df34565a840da8_86b2ed7a389940718b23be952b30200c'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_4068bec18d4141c08627dcec9c2301c9_4d75ce72b8c748928d0f0c1c1a3695c0'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_c2720236475048cebb0b7cecf19f3ece_006cf76d549b48dabb28f48c11ecbebb'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_2320d6a1d73e4f5ba76ef8c7f784d7f8_4cb703b0bfea472da9d55e8045cdd436'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_8a7000b158f2410685a7d38fc0370d50_bddf15940849489aa9b07aa8643fe18f'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_9f37f52302af483ea70bd08d911eb6a4_ec38760a7882449b8a69b48acfd706f7'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_68a40e54242e4ec79ff18c2a2a176958_528a54a090e342f1900b8ac3e995b897'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_daa99111e9474fc9b603d7981e55c9eb_e2e13b3aba3d4d0e849f54fb3266f1bc'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_dfe03a1f4ee94a9880a8b246dcc1a02f_46ba5d00f1ea4fb19a9c7e6ee9955df0'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_ba896502cd72428f8daa50cc65f4edd9_c083d1c0901d466db32d3c70f34fcbcb'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_91699983d952419c886eff5b1e2aafbd_05badb0da81042c49bd4d01eb00c293e'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_4e677e7894694637be2082414a0575c0_2ac27eb6c4474d0ea576c898b64c22db'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_8f8a1e66e25e424ea2bd3f888f7a0632_11d25531627d4db98c76fadbfb83816b'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_10e6fbd482c646d1b34b82c82fec290e_475f438db8ce438488d724887d2a7ed9'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_a1ab20d9355f4e168f45c43fc7d6a25f_852d7588991846aea9f577cbb3547bf4'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_f8d5ac5b7eae41c0b2c9345e02a8467d_6359803107db4aa0a9a2cee90ae3f11a'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_b900277437094986af6a3ba501494671_adb04c19f2074ddebf55d11efed69650'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_fed1610c3d354ecea255356653473391_61d3724e856b44bca252c794afc8c256'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_375a8708a0c243f8aec313406e422d31_d862e1ff4a8b43fab0c22d8501ab0ab7'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_179b7bc9e54b4f7e90c7e1a69133266e_b1e99bf9712a43d4a8b7d78e31d338c9'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_15c2105f0db347a7a7af3a06225f6e71_f1f01739b116496e98a049d876d6862c'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_84e0671854d6470fbbcb0862f961197b_2cea3241af344eb9b99b276d71ce2468'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_580956e43ce84012bc8d4f8f7efa5564_f6fa2d83f41b4cb0bebaca0e3d702408'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_6d55cc1fe1d349bbb545c0417362dbba_160eef955f0042688ed20f07609ff4db'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_ef3fc3b8465e44239d50c7b728306641_607aa42f8ad1449791ee8dcae2200e16'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_6b2e37dc64a44db8a3fec6818a1ebad4_9743770fc0e14f55898c47cea6b7c04e'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_8caad2db57cd43eb80b405f5230c498a_3e84a278ba154b4a911af5121a78654b'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_c55b799a9ae54a788f4bb1f9e710c1ce_0806845ccc224d1086cd6b3004856059'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_e8b29619ba514c40b78fb34c37683ff0_ed9c41c5ce58477caceb9ea32a9a094b'
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\envs\agri\lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+KeyError: 'C:\\Users\\AUC\\AppData\\Local\\Temp\\joblib_memmapping_folder_17308_b5689c519a6e48128cc024026ed6b1ec_f0fb7355d5a54a8e8e44c4c6d0159dc4'
+[NbConvertApp] Writing 96675 bytes to executed\Paper2_R10_A_rerun_nested_ladder_leakage_20261020_0941.ipynb

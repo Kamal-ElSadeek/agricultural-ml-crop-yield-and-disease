@@ -1,0 +1,23 @@
+{
+ "model": "TCN_TFT",
+ "crop": "Rice, paddy",
+ "inner_ratio": 0.9419655226615126,
+ "n_trials": 32,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "lookback": 3,
+  "lr": 0.0009812046474207815,
+  "dropout": 0.12866713228788967,
+  "batch": 64,
+  "tcn_blocks": 1,
+  "filters": 32,
+  "kernel": 2,
+  "heads": 4,
+  "ff": 64,
+  "tblocks": 2,
+  "dense": 32
+ }
+}

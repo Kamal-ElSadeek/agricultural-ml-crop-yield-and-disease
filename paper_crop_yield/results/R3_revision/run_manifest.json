@@ -1,0 +1,30 @@
+{
+ "python": "3.8.0",
+ "numpy": "1.23.5",
+ "pandas": "2.0.3",
+ "sklearn": "1.3.2",
+ "xgboost": "2.1.4",
+ "lightgbm": "4.6.0",
+ "statsmodels": "0.14.1",
+ "optuna": "4.5.0",
+ "tensorflow": "2.10.0",
+ "platform": "Windows-10-10.0.26100-SP0",
+ "stages": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "quick": false,
+ "seeds": [
+  17,
+  42,
+  1337
+ ],
+ "trials": 60,
+ "trials_nn": 30,
+ "root": "C:\\Users\\Kamal\\Downloads\\Farm research\\Paper1_Yield_Project",
+ "started": "2026-12-03 09:49",
+ "finished": "2026-12-03 11:14"
+}

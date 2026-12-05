@@ -1,0 +1,953 @@
+[NbConvertApp] Converting notebook C:\Users\AUC\Documents\Kamal\codeAgri\revision\Paper2_R10_A_rerun_nested_ladder_leakage.ipynb to notebook
+C:\Users\AUC\anaconda3\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+C:\Users\AUC\anaconda3\Lib\site-packages\zmq\_future.py:693: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+2026-10-19 19:38:05.090368: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-10-19 19:38:05.944411: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 22179 MB memory:  -> device: 0, name: Quadro RTX 6000, pci bus id: 0000:9e:00.0, compute capability: 7.5
+2026-10-19 19:38:20.482421: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-10-19 19:38:24.224932: I tensorflow/compiler/xla/service/service.cc:173] XLA service 0x13ea442b940 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-10-19 19:38:24.227929: I tensorflow/compiler/xla/service/service.cc:181]   StreamExecutor device (0): Quadro RTX 6000, Compute Capability 7.5
+2026-10-19 19:38:25.172453: I tensorflow/compiler/jit/xla_compilation_cache.cc:476] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+2026-10-19 20:28:46.694842: W tensorflow/core/common_runtime/bfc_allocator.cc:479] Allocator (GPU_0_bfc) ran out of memory trying to allocate 1.10GiB (rounded to 1176698880)requested by op _EagerConst
+If the cause is memory fragmentation maybe the environment variable 'TF_GPU_ALLOCATOR=cuda_malloc_async' will improve the situation. 
+Current allocation summary follows.
+Current allocation summary follows.
+2026-10-19 20:28:46.700305: I tensorflow/core/common_runtime/bfc_allocator.cc:1033] BFCAllocator dump for GPU_0_bfc
+2026-10-19 20:28:46.701814: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (256): 	Total Chunks: 39, Chunks in use: 39. 9.8KiB allocated for chunks. 9.8KiB in use in bin. 192B client-requested in use in bin.
+2026-10-19 20:28:46.704643: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (512): 	Total Chunks: 20, Chunks in use: 20. 10.0KiB allocated for chunks. 10.0KiB in use in bin. 10.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.707529: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (1024): 	Total Chunks: 19, Chunks in use: 19. 20.2KiB allocated for chunks. 20.2KiB in use in bin. 19.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.710437: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (2048): 	Total Chunks: 142, Chunks in use: 141. 287.0KiB allocated for chunks. 284.8KiB in use in bin. 282.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.713426: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (4096): 	Total Chunks: 21, Chunks in use: 21. 87.5KiB allocated for chunks. 87.5KiB in use in bin. 84.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.716002: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (8192): 	Total Chunks: 27, Chunks in use: 27. 234.0KiB allocated for chunks. 234.0KiB in use in bin. 216.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.718410: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (16384): 	Total Chunks: 9, Chunks in use: 7. 198.0KiB allocated for chunks. 152.0KiB in use in bin. 145.5KiB client-requested in use in bin.
+2026-10-19 20:28:46.720720: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (32768): 	Total Chunks: 3, Chunks in use: 3. 147.5KiB allocated for chunks. 147.5KiB in use in bin. 147.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.723024: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (65536): 	Total Chunks: 26, Chunks in use: 26. 2.52MiB allocated for chunks. 2.52MiB in use in bin. 2.49MiB client-requested in use in bin.
+2026-10-19 20:28:46.725159: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (131072): 	Total Chunks: 5, Chunks in use: 3. 905.0KiB allocated for chunks. 523.0KiB in use in bin. 490.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.726613: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (262144): 	Total Chunks: 7, Chunks in use: 7. 1.96MiB allocated for chunks. 1.96MiB in use in bin. 1.69MiB client-requested in use in bin.
+2026-10-19 20:28:46.728046: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (524288): 	Total Chunks: 2, Chunks in use: 1. 1.28MiB allocated for chunks. 512.0KiB in use in bin. 512.0KiB client-requested in use in bin.
+2026-10-19 20:28:46.729493: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (1048576): 	Total Chunks: 7, Chunks in use: 6. 7.39MiB allocated for chunks. 6.00MiB in use in bin. 6.00MiB client-requested in use in bin.
+2026-10-19 20:28:46.730932: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (2097152): 	Total Chunks: 2, Chunks in use: 1. 5.00MiB allocated for chunks. 3.00MiB in use in bin. 2.00MiB client-requested in use in bin.
+2026-10-19 20:28:46.732366: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (4194304): 	Total Chunks: 54, Chunks in use: 54. 218.00MiB allocated for chunks. 218.00MiB in use in bin. 216.00MiB client-requested in use in bin.
+2026-10-19 20:28:46.733856: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (8388608): 	Total Chunks: 1, Chunks in use: 1. 8.00MiB allocated for chunks. 8.00MiB in use in bin. 8.00MiB client-requested in use in bin.
+2026-10-19 20:28:46.735250: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (16777216): 	Total Chunks: 6, Chunks in use: 6. 96.00MiB allocated for chunks. 96.00MiB in use in bin. 96.00MiB client-requested in use in bin.
+2026-10-19 20:28:46.736204: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (33554432): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-10-19 20:28:46.737085: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (67108864): 	Total Chunks: 0, Chunks in use: 0. 0B allocated for chunks. 0B in use in bin. 0B client-requested in use in bin.
+2026-10-19 20:28:46.737981: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (134217728): 	Total Chunks: 2, Chunks in use: 1. 370.50MiB allocated for chunks. 202.50MiB in use in bin. 202.50MiB client-requested in use in bin.
+2026-10-19 20:28:46.738952: I tensorflow/core/common_runtime/bfc_allocator.cc:1040] Bin (268435456): 	Total Chunks: 25, Chunks in use: 14. 20.96GiB allocated for chunks. 13.13GiB in use in bin. 13.13GiB client-requested in use in bin.
+2026-10-19 20:28:46.739914: I tensorflow/core/common_runtime/bfc_allocator.cc:1056] Bin for 1.10GiB was 256.00MiB, Chunk State: 
+2026-10-19 20:28:46.740451: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 358.19MiB | Requested Size: 72.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 1.12GiB | Requested Size: 1.12GiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.741396: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 481.81MiB | Requested Size: 288.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 1.11GiB | Requested Size: 1.11GiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.742382: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 594.00MiB | Requested Size: 288.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 1.11GiB | Requested Size: 1.11GiB | in_use: 1 | bin_num: -1, next:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.743736: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 640.00MiB | Requested Size: 288.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.744716: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 645.00MiB | Requested Size: 288.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.745681: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 821.50MiB | Requested Size: 683.44MiB | in_use: 0 | bin_num: 20, prev:   Size: 202.50MiB | Requested Size: 202.50MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.746646: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 0 | bin_num: 20, next:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.747611: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1, next:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.748913: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 0 | bin_num: 20, prev:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1, next:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.750200: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 0 | bin_num: 20, next:   Size: 864.00MiB | Requested Size: 864.00MiB | in_use: 1 | bin_num: -1
+2026-10-19 20:28:46.751161: I tensorflow/core/common_runtime/bfc_allocator.cc:1062]   Size: 1.00GiB | Requested Size: 864.00MiB | in_use: 0 | bin_num: 20
+2026-10-19 20:28:46.751796: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 2097152
+2026-10-19 20:28:46.752259: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00000 of size 256 next 1
+2026-10-19 20:28:46.752764: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00100 of size 1280 next 2
+2026-10-19 20:28:46.753275: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00600 of size 256 next 3
+2026-10-19 20:28:46.753782: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00700 of size 512 next 5
+2026-10-19 20:28:46.754288: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00900 of size 256 next 6
+2026-10-19 20:28:46.754793: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00a00 of size 256 next 8
+2026-10-19 20:28:46.755299: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00b00 of size 256 next 430
+2026-10-19 20:28:46.755814: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00c00 of size 256 next 9
+2026-10-19 20:28:46.756320: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00d00 of size 256 next 7
+2026-10-19 20:28:46.756826: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe00e00 of size 512 next 393
+2026-10-19 20:28:46.757340: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01000 of size 512 next 13
+2026-10-19 20:28:46.757866: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01200 of size 256 next 14
+2026-10-19 20:28:46.758396: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01300 of size 256 next 15
+2026-10-19 20:28:46.758922: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01400 of size 256 next 94
+2026-10-19 20:28:46.759444: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01500 of size 256 next 95
+2026-10-19 20:28:46.759965: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01600 of size 512 next 86
+2026-10-19 20:28:46.760472: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01800 of size 512 next 90
+2026-10-19 20:28:46.760980: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01a00 of size 1024 next 365
+2026-10-19 20:28:46.761495: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe01e00 of size 1024 next 39
+2026-10-19 20:28:46.762008: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe02200 of size 512 next 85
+2026-10-19 20:28:46.762516: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe02400 of size 1024 next 75
+2026-10-19 20:28:46.763027: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe02800 of size 1536 next 100
+2026-10-19 20:28:46.763544: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe02e00 of size 256 next 103
+2026-10-19 20:28:46.764055: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe02f00 of size 256 next 104
+2026-10-19 20:28:46.764567: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe03000 of size 8192 next 33
+2026-10-19 20:28:46.765078: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe05000 of size 8192 next 380
+2026-10-19 20:28:46.765595: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe07000 of size 8192 next 76
+2026-10-19 20:28:46.766106: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe09000 of size 2048 next 87
+2026-10-19 20:28:46.766618: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe09800 of size 2048 next 137
+2026-10-19 20:28:46.767133: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe0a000 of size 2048 next 105
+2026-10-19 20:28:46.767651: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe0a800 of size 2048 next 114
+2026-10-19 20:28:46.768167: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe0b000 of size 2048 next 60
+2026-10-19 20:28:46.768693: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe0b800 of size 2048 next 46
+2026-10-19 20:28:46.769207: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe0c000 of size 2048 next 388
+2026-10-19 20:28:46.769722: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe0c800 of size 14336 next 68
+2026-10-19 20:28:46.770237: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe10000 of size 2048 next 72
+2026-10-19 20:28:46.770748: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe10800 of size 2048 next 74
+2026-10-19 20:28:46.771262: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe11000 of size 2048 next 78
+2026-10-19 20:28:46.771773: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe11800 of size 2048 next 80
+2026-10-19 20:28:46.772284: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe12000 of size 2048 next 81
+2026-10-19 20:28:46.772795: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe12800 of size 2816 next 18
+2026-10-19 20:28:46.773308: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe13300 of size 256 next 21
+2026-10-19 20:28:46.773815: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe13400 of size 256 next 22
+2026-10-19 20:28:46.774350: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe13500 of size 512 next 454
+2026-10-19 20:28:46.774876: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe13700 of size 2560 next 23
+2026-10-19 20:28:46.775403: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe14100 of size 256 next 24
+2026-10-19 20:28:46.776658: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe14200 of size 1024 next 350
+2026-10-19 20:28:46.778307: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe14600 of size 4096 next 336
+2026-10-19 20:28:46.779905: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe15600 of size 1024 next 89
+2026-10-19 20:28:46.781482: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe15a00 of size 1024 next 20
+2026-10-19 20:28:46.783061: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe15e00 of size 1024 next 32
+2026-10-19 20:28:46.784642: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16200 of size 1536 next 51
+2026-10-19 20:28:46.786219: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16800 of size 256 next 334
+2026-10-19 20:28:46.787791: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16900 of size 256 next 52
+2026-10-19 20:28:46.789361: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16a00 of size 256 next 53
+2026-10-19 20:28:46.790931: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16b00 of size 256 next 54
+2026-10-19 20:28:46.792494: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16c00 of size 512 next 414
+2026-10-19 20:28:46.794089: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe16e00 of size 512 next 57
+2026-10-19 20:28:46.795661: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17000 of size 256 next 55
+2026-10-19 20:28:46.797007: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17100 of size 256 next 56
+2026-10-19 20:28:46.798349: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17200 of size 512 next 404
+2026-10-19 20:28:46.799695: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17400 of size 512 next 417
+2026-10-19 20:28:46.801046: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17600 of size 512 next 455
+2026-10-19 20:28:46.802397: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17800 of size 512 next 11
+2026-10-19 20:28:46.803749: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17a00 of size 512 next 383
+2026-10-19 20:28:46.805082: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17c00 of size 512 next 61
+2026-10-19 20:28:46.805935: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17e00 of size 256 next 65
+2026-10-19 20:28:46.806872: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe17f00 of size 256 next 66
+2026-10-19 20:28:46.807727: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe18000 of size 1024 next 26
+2026-10-19 20:28:46.808590: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe18400 of size 1024 next 25
+2026-10-19 20:28:46.809448: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe18800 of size 1024 next 356
+2026-10-19 20:28:46.810316: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe18c00 of size 1024 next 28
+2026-10-19 20:28:46.811176: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe19000 of size 2048 next 64
+2026-10-19 20:28:46.812039: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe19800 of size 2048 next 73
+2026-10-19 20:28:46.812900: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1a000 of size 3072 next 31
+2026-10-19 20:28:46.813774: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1ac00 of size 1024 next 29
+2026-10-19 20:28:46.814633: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1b000 of size 2048 next 36
+2026-10-19 20:28:46.815331: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1b800 of size 2048 next 40
+2026-10-19 20:28:46.815845: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1c000 of size 2048 next 456
+2026-10-19 20:28:46.816373: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1c800 of size 2048 next 43
+2026-10-19 20:28:46.816888: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1d000 of size 2048 next 62
+2026-10-19 20:28:46.817402: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1d800 of size 2560 next 432
+2026-10-19 20:28:46.817923: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe1e200 of size 26624 next 91
+2026-10-19 20:28:46.818442: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe24a00 of size 256 next 92
+2026-10-19 20:28:46.818952: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe24b00 of size 256 next 93
+2026-10-19 20:28:46.819462: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe24c00 of size 262144 next 401
+2026-10-19 20:28:46.819991: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fe64c00 of size 262144 next 402
+2026-10-19 20:28:46.820518: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fea4c00 of size 262144 next 44
+2026-10-19 20:28:46.821040: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130fee4c00 of size 262144 next 49
+2026-10-19 20:28:46.821563: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ff24c00 of size 262144 next 88
+2026-10-19 20:28:46.822111: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ff64c00 of size 100352 next 121
+2026-10-19 20:28:46.822653: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ff7d400 of size 100352 next 50
+2026-10-19 20:28:46.823198: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ff95c00 of size 100352 next 136
+2026-10-19 20:28:46.823779: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffae400 of size 2048 next 186
+2026-10-19 20:28:46.824309: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffaec00 of size 2048 next 176
+2026-10-19 20:28:46.824840: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffaf400 of size 2048 next 192
+2026-10-19 20:28:46.825370: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffafc00 of size 8192 next 195
+2026-10-19 20:28:46.825889: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb1c00 of size 2048 next 200
+2026-10-19 20:28:46.826406: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb2400 of size 2048 next 194
+2026-10-19 20:28:46.826923: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb2c00 of size 2048 next 201
+2026-10-19 20:28:46.827454: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb3400 of size 2048 next 202
+2026-10-19 20:28:46.827971: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb3c00 of size 2048 next 205
+2026-10-19 20:28:46.828488: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb4400 of size 8192 next 206
+2026-10-19 20:28:46.829004: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb6400 of size 2048 next 185
+2026-10-19 20:28:46.829520: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb6c00 of size 2048 next 209
+2026-10-19 20:28:46.830040: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb7400 of size 2048 next 204
+2026-10-19 20:28:46.830556: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb7c00 of size 2048 next 210
+2026-10-19 20:28:46.831073: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb8400 of size 2048 next 212
+2026-10-19 20:28:46.831590: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffb8c00 of size 8192 next 217
+2026-10-19 20:28:46.832108: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbac00 of size 2048 next 213
+2026-10-19 20:28:46.832625: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbb400 of size 2048 next 216
+2026-10-19 20:28:46.833142: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbbc00 of size 2048 next 219
+2026-10-19 20:28:46.833665: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbc400 of size 2048 next 221
+2026-10-19 20:28:46.834182: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbcc00 of size 2048 next 224
+2026-10-19 20:28:46.834699: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbd400 of size 8192 next 211
+2026-10-19 20:28:46.835216: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbf400 of size 2048 next 222
+2026-10-19 20:28:46.835734: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffbfc00 of size 2048 next 225
+2026-10-19 20:28:46.836252: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc0400 of size 2048 next 228
+2026-10-19 20:28:46.836770: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc0c00 of size 2048 next 230
+2026-10-19 20:28:46.837302: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc1400 of size 2048 next 231
+2026-10-19 20:28:46.837902: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc1c00 of size 8192 next 220
+2026-10-19 20:28:46.838433: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc3c00 of size 2048 next 233
+2026-10-19 20:28:46.838970: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc4400 of size 2048 next 236
+2026-10-19 20:28:46.839488: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc4c00 of size 2048 next 241
+2026-10-19 20:28:46.840005: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc5400 of size 2048 next 244
+2026-10-19 20:28:46.840521: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc5c00 of size 2048 next 237
+2026-10-19 20:28:46.841037: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc6400 of size 2048 next 152
+2026-10-19 20:28:46.841554: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffc6c00 of size 100352 next 148
+2026-10-19 20:28:46.842080: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 130ffdf400 of size 134144 next 18446744073709551615
+2026-10-19 20:28:46.842677: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 4194304
+2026-10-19 20:28:46.843137: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310000000 of size 100352 next 67
+2026-10-19 20:28:46.843658: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310018800 of size 100352 next 79
+2026-10-19 20:28:46.844178: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310031000 of size 2048 next 139
+2026-10-19 20:28:46.844694: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310031800 of size 2048 next 141
+2026-10-19 20:28:46.845212: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310032000 of size 2048 next 144
+2026-10-19 20:28:46.845728: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310032800 of size 2048 next 147
+2026-10-19 20:28:46.846244: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310033000 of size 2048 next 145
+2026-10-19 20:28:46.846760: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310033800 of size 2048 next 150
+2026-10-19 20:28:46.847278: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310034000 of size 2048 next 153
+2026-10-19 20:28:46.847809: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310034800 of size 8192 next 140
+2026-10-19 20:28:46.848325: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310036800 of size 2048 next 151
+2026-10-19 20:28:46.848841: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310037000 of size 2048 next 154
+2026-10-19 20:28:46.849358: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310037800 of size 2048 next 157
+2026-10-19 20:28:46.849874: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310038000 of size 2048 next 161
+2026-10-19 20:28:46.850394: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310038800 of size 2048 next 159
+2026-10-19 20:28:46.850911: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310039000 of size 8192 next 164
+2026-10-19 20:28:46.851427: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003b000 of size 2048 next 165
+2026-10-19 20:28:46.851943: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003b800 of size 2048 next 160
+2026-10-19 20:28:46.852459: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003c000 of size 2048 next 163
+2026-10-19 20:28:46.852977: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003c800 of size 2048 next 170
+2026-10-19 20:28:46.853518: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003d000 of size 2048 next 168
+2026-10-19 20:28:46.854048: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003d800 of size 8192 next 173
+2026-10-19 20:28:46.854578: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131003f800 of size 2048 next 174
+2026-10-19 20:28:46.855109: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310040000 of size 2048 next 169
+2026-10-19 20:28:46.855624: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310040800 of size 2048 next 172
+2026-10-19 20:28:46.856140: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310041000 of size 2048 next 179
+2026-10-19 20:28:46.856658: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310041800 of size 2048 next 177
+2026-10-19 20:28:46.857173: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310042000 of size 8192 next 182
+2026-10-19 20:28:46.857703: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310044000 of size 2048 next 183
+2026-10-19 20:28:46.858219: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310044800 of size 2048 next 178
+2026-10-19 20:28:46.858736: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310045000 of size 2048 next 181
+2026-10-19 20:28:46.859251: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310045800 of size 2048 next 188
+2026-10-19 20:28:46.859767: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310046000 of size 2048 next 187
+2026-10-19 20:28:46.860282: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310046800 of size 8192 next 189
+2026-10-19 20:28:46.860798: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310048800 of size 2048 next 191
+2026-10-19 20:28:46.861314: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310049000 of size 2048 next 101
+2026-10-19 20:28:46.861829: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310049800 of size 100352 next 391
+2026-10-19 20:28:46.862354: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310062000 of size 100352 next 166
+2026-10-19 20:28:46.862878: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131007a800 of size 100352 next 175
+2026-10-19 20:28:46.863401: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310093000 of size 100352 next 184
+2026-10-19 20:28:46.863925: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13100ab800 of size 346112 next 338
+2026-10-19 20:28:46.864450: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310100000 of size 401408 next 326
+2026-10-19 20:28:46.864974: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310162000 of size 200704 next 319
+2026-10-19 20:28:46.865498: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310193000 of size 200704 next 333
+2026-10-19 20:28:46.866022: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 13101c4000 of size 200704 next 360
+2026-10-19 20:28:46.866547: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13101f5000 of size 524288 next 377
+2026-10-19 20:28:46.867113: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310275000 of size 815104 next 343
+2026-10-19 20:28:46.867652: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033c000 of size 256 next 344
+2026-10-19 20:28:46.868165: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033c100 of size 256 next 345
+2026-10-19 20:28:46.868676: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033c200 of size 512 next 10
+2026-10-19 20:28:46.869183: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033c400 of size 2048 next 45
+2026-10-19 20:28:46.869754: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033cc00 of size 512 next 337
+2026-10-19 20:28:46.870279: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033ce00 of size 512 next 59
+2026-10-19 20:28:46.870809: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033d000 of size 512 next 346
+2026-10-19 20:28:46.871320: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033d200 of size 256 next 347
+2026-10-19 20:28:46.871834: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033d300 of size 256 next 351
+2026-10-19 20:28:46.872345: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033d400 of size 1024 next 385
+2026-10-19 20:28:46.872860: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033d800 of size 1024 next 12
+2026-10-19 20:28:46.873372: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033dc00 of size 1024 next 342
+2026-10-19 20:28:46.873889: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033e000 of size 1024 next 386
+2026-10-19 20:28:46.874404: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033e400 of size 4096 next 376
+2026-10-19 20:28:46.874919: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033f400 of size 2048 next 37
+2026-10-19 20:28:46.875430: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131033fc00 of size 2048 next 353
+2026-10-19 20:28:46.875948: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310340400 of size 256 next 357
+2026-10-19 20:28:46.876459: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310340500 of size 256 next 358
+2026-10-19 20:28:46.876971: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310340600 of size 25088 next 384
+2026-10-19 20:28:46.877492: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310346800 of size 100352 next 34
+2026-10-19 20:28:46.878026: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131035f000 of size 100352 next 108
+2026-10-19 20:28:46.878550: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310377800 of size 111104 next 99
+2026-10-19 20:28:46.879071: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310392a00 of size 2048 next 392
+2026-10-19 20:28:46.879589: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310393200 of size 2048 next 102
+2026-10-19 20:28:46.880105: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310393a00 of size 2048 next 111
+2026-10-19 20:28:46.880621: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310394200 of size 12288 next 112
+2026-10-19 20:28:46.881142: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310397200 of size 2048 next 113
+2026-10-19 20:28:46.881660: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310397a00 of size 2048 next 116
+2026-10-19 20:28:46.882176: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310398200 of size 2048 next 115
+2026-10-19 20:28:46.882692: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310398a00 of size 2048 next 120
+2026-10-19 20:28:46.883208: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310399200 of size 2048 next 122
+2026-10-19 20:28:46.883727: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310399a00 of size 8192 next 128
+2026-10-19 20:28:46.884246: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131039ba00 of size 2048 next 124
+2026-10-19 20:28:46.884762: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131039c200 of size 2048 next 125
+2026-10-19 20:28:46.885299: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131039ca00 of size 2048 next 126
+2026-10-19 20:28:46.885830: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131039d200 of size 2048 next 129
+2026-10-19 20:28:46.886360: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131039da00 of size 2048 next 130
+2026-10-19 20:28:46.886886: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131039e200 of size 8192 next 134
+2026-10-19 20:28:46.887403: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103a0200 of size 2048 next 133
+2026-10-19 20:28:46.887933: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103a0a00 of size 2048 next 42
+2026-10-19 20:28:46.888444: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103a1200 of size 2048 next 138
+2026-10-19 20:28:46.888958: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103a1a00 of size 14336 next 193
+2026-10-19 20:28:46.889479: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103a5200 of size 50176 next 4
+2026-10-19 20:28:46.889991: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103b1600 of size 50176 next 27
+2026-10-19 20:28:46.890506: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103bda00 of size 8192 next 340
+2026-10-19 20:28:46.891021: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103bfa00 of size 2048 next 242
+2026-10-19 20:28:46.891537: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c0200 of size 8192 next 240
+2026-10-19 20:28:46.892053: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c2200 of size 2048 next 243
+2026-10-19 20:28:46.892567: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c2a00 of size 2048 next 248
+2026-10-19 20:28:46.893082: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c3200 of size 2048 next 251
+2026-10-19 20:28:46.893599: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c3a00 of size 8192 next 387
+2026-10-19 20:28:46.894114: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c5a00 of size 16384 next 330
+2026-10-19 20:28:46.894634: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103c9a00 of size 4096 next 331
+2026-10-19 20:28:46.895150: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103caa00 of size 21504 next 247
+2026-10-19 20:28:46.895669: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103cfe00 of size 2048 next 249
+2026-10-19 20:28:46.896184: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d0600 of size 2048 next 252
+2026-10-19 20:28:46.896700: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d0e00 of size 2048 next 255
+2026-10-19 20:28:46.897217: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d1600 of size 2048 next 257
+2026-10-19 20:28:46.897747: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d1e00 of size 2048 next 260
+2026-10-19 20:28:46.898261: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d2600 of size 8192 next 256
+2026-10-19 20:28:46.898776: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d4600 of size 2048 next 258
+2026-10-19 20:28:46.899293: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d4e00 of size 2048 next 261
+2026-10-19 20:28:46.899808: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d5600 of size 2048 next 264
+2026-10-19 20:28:46.900323: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d5e00 of size 2048 next 266
+2026-10-19 20:28:46.900843: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d6600 of size 2048 next 269
+2026-10-19 20:28:46.901387: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d6e00 of size 8192 next 265
+2026-10-19 20:28:46.901916: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d8e00 of size 2048 next 267
+2026-10-19 20:28:46.902455: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d9600 of size 2048 next 270
+2026-10-19 20:28:46.902972: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103d9e00 of size 2048 next 273
+2026-10-19 20:28:46.903487: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103da600 of size 2048 next 275
+2026-10-19 20:28:46.904002: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103dae00 of size 2048 next 278
+2026-10-19 20:28:46.904516: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103db600 of size 8192 next 274
+2026-10-19 20:28:46.905032: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103dd600 of size 2048 next 279
+2026-10-19 20:28:46.905547: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103dde00 of size 2048 next 281
+2026-10-19 20:28:46.906062: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103de600 of size 2048 next 285
+2026-10-19 20:28:46.906579: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103dee00 of size 2048 next 190
+2026-10-19 20:28:46.907094: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103df600 of size 2048 next 286
+2026-10-19 20:28:46.907610: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103dfe00 of size 10240 next 48
+2026-10-19 20:28:46.908139: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13103e2600 of size 121344 next 18446744073709551615
+2026-10-19 20:28:46.908736: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 8388608
+2026-10-19 20:28:46.909195: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310400000 of size 1048576 next 17
+2026-10-19 20:28:46.909720: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310500000 of size 1048576 next 16
+2026-10-19 20:28:46.910244: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310600000 of size 1048576 next 30
+2026-10-19 20:28:46.910769: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310700000 of size 1048576 next 19
+2026-10-19 20:28:46.911293: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310800000 of size 1048576 next 38
+2026-10-19 20:28:46.911817: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310900000 of size 1454080 next 288
+2026-10-19 20:28:46.912347: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a63000 of size 2048 next 284
+2026-10-19 20:28:46.912863: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a63800 of size 2048 next 287
+2026-10-19 20:28:46.913379: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a64000 of size 2048 next 290
+2026-10-19 20:28:46.913895: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a64800 of size 2048 next 296
+2026-10-19 20:28:46.914413: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a65000 of size 2048 next 298
+2026-10-19 20:28:46.914929: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a65800 of size 8192 next 291
+2026-10-19 20:28:46.915445: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a67800 of size 2048 next 294
+2026-10-19 20:28:46.915961: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a68000 of size 2048 next 297
+2026-10-19 20:28:46.916479: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a68800 of size 2048 next 300
+2026-10-19 20:28:46.917039: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a69000 of size 2048 next 302
+2026-10-19 20:28:46.917598: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a69800 of size 2048 next 305
+2026-10-19 20:28:46.918135: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6a000 of size 8192 next 301
+2026-10-19 20:28:46.918670: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6c000 of size 2048 next 303
+2026-10-19 20:28:46.919185: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6c800 of size 2048 next 306
+2026-10-19 20:28:46.919700: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6d000 of size 2048 next 310
+2026-10-19 20:28:46.920217: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6d800 of size 2048 next 313
+2026-10-19 20:28:46.920732: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6e000 of size 2048 next 311
+2026-10-19 20:28:46.921247: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6e800 of size 4096 next 322
+2026-10-19 20:28:46.921762: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a6f800 of size 4096 next 316
+2026-10-19 20:28:46.922279: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a70800 of size 2048 next 317
+2026-10-19 20:28:46.922795: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a71000 of size 4096 next 315
+2026-10-19 20:28:46.923310: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a72000 of size 4096 next 325
+2026-10-19 20:28:46.923825: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310a73000 of size 30720 next 199
+2026-10-19 20:28:46.924346: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a7a800 of size 100352 next 196
+2026-10-19 20:28:46.924869: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310a93000 of size 100352 next 207
+2026-10-19 20:28:46.925393: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310aab800 of size 100352 next 223
+2026-10-19 20:28:46.925916: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310ac4000 of size 100352 next 232
+2026-10-19 20:28:46.926441: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310adc800 of size 100352 next 239
+2026-10-19 20:28:46.926964: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310af5000 of size 4096 next 324
+2026-10-19 20:28:46.927479: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310af6000 of size 4096 next 327
+2026-10-19 20:28:46.927996: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310af7000 of size 4096 next 321
+2026-10-19 20:28:46.928510: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310af8000 of size 4096 next 335
+2026-10-19 20:28:46.929025: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310af9000 of size 4096 next 354
+2026-10-19 20:28:46.929540: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310afa000 of size 4096 next 339
+2026-10-19 20:28:46.930057: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310afb000 of size 4096 next 352
+2026-10-19 20:28:46.930572: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310afc000 of size 16384 next 329
+2026-10-19 20:28:46.931091: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b00000 of size 4096 next 341
+2026-10-19 20:28:46.931608: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b01000 of size 4096 next 359
+2026-10-19 20:28:46.932123: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b02000 of size 4096 next 364
+2026-10-19 20:28:46.932640: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b03000 of size 4096 next 368
+2026-10-19 20:28:46.933197: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b04000 of size 4096 next 362
+2026-10-19 20:28:46.933741: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310b05000 of size 16384 next 361
+2026-10-19 20:28:46.934276: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b09000 of size 4096 next 355
+2026-10-19 20:28:46.934810: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a000 of size 256 next 363
+2026-10-19 20:28:46.935333: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a100 of size 256 next 312
+2026-10-19 20:28:46.935848: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a200 of size 256 next 309
+2026-10-19 20:28:46.936360: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a300 of size 256 next 35
+2026-10-19 20:28:46.936869: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a400 of size 256 next 82
+2026-10-19 20:28:46.937385: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a500 of size 256 next 98
+2026-10-19 20:28:46.937895: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0a600 of size 256 next 379
+2026-10-19 20:28:46.938407: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310b0a700 of size 2304 next 366
+2026-10-19 20:28:46.938937: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0b000 of size 512 next 371
+2026-10-19 20:28:46.939451: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0b200 of size 2048 next 369
+2026-10-19 20:28:46.939969: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0ba00 of size 7680 next 250
+2026-10-19 20:28:46.940508: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b0d800 of size 100352 next 246
+2026-10-19 20:28:46.941066: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b26000 of size 100352 next 259
+2026-10-19 20:28:46.941614: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b3e800 of size 100352 next 268
+2026-10-19 20:28:46.942164: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b57000 of size 100352 next 277
+2026-10-19 20:28:46.942700: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b6f800 of size 100352 next 282
+2026-10-19 20:28:46.943231: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b88000 of size 24576 next 370
+2026-10-19 20:28:46.943763: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b8e000 of size 25088 next 367
+2026-10-19 20:28:46.944296: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310b94200 of size 50688 next 293
+2026-10-19 20:28:46.944825: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310ba0800 of size 100352 next 295
+2026-10-19 20:28:46.945348: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310bb9000 of size 100352 next 304
+2026-10-19 20:28:46.945873: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310bd1800 of size 190464 next 18446744073709551615
+2026-10-19 20:28:46.946468: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 16777216
+2026-10-19 20:28:46.946931: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1310c00000 of size 2097152 next 41
+2026-10-19 20:28:46.947457: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310e00000 of size 1048576 next 96
+2026-10-19 20:28:46.947982: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1310f00000 of size 3145728 next 118
+2026-10-19 20:28:46.948531: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1311200000 of size 4194304 next 390
+2026-10-19 20:28:46.949074: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1311600000 of size 6291456 next 18446744073709551615
+2026-10-19 20:28:46.949698: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 33554432
+2026-10-19 20:28:46.950161: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1311c00000 of size 4194304 next 389
+2026-10-19 20:28:46.950688: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1312000000 of size 4194304 next 63
+2026-10-19 20:28:46.951211: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1312400000 of size 4194304 next 71
+2026-10-19 20:28:46.951740: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1312800000 of size 4194304 next 77
+2026-10-19 20:28:46.952263: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1312c00000 of size 4194304 next 83
+2026-10-19 20:28:46.952787: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1313000000 of size 4194304 next 109
+2026-10-19 20:28:46.953314: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1313400000 of size 4194304 next 106
+2026-10-19 20:28:46.953844: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1313800000 of size 4194304 next 18446744073709551615
+2026-10-19 20:28:46.954441: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 67108864
+2026-10-19 20:28:46.954903: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1313c00000 of size 4194304 next 117
+2026-10-19 20:28:46.955431: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1314000000 of size 4194304 next 127
+2026-10-19 20:28:46.955960: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1314400000 of size 4194304 next 123
+2026-10-19 20:28:46.956487: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1314800000 of size 4194304 next 135
+2026-10-19 20:28:46.957015: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1314c00000 of size 4194304 next 132
+2026-10-19 20:28:46.957542: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1315000000 of size 4194304 next 142
+2026-10-19 20:28:46.958072: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1315400000 of size 4194304 next 146
+2026-10-19 20:28:46.958599: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1315800000 of size 4194304 next 155
+2026-10-19 20:28:46.959126: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1315c00000 of size 4194304 next 156
+2026-10-19 20:28:46.959656: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1316000000 of size 4194304 next 162
+2026-10-19 20:28:46.960183: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1316400000 of size 4194304 next 149
+2026-10-19 20:28:46.960711: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1316800000 of size 4194304 next 171
+2026-10-19 20:28:46.961238: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1316c00000 of size 4194304 next 158
+2026-10-19 20:28:46.961766: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1317000000 of size 4194304 next 180
+2026-10-19 20:28:46.962299: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1317400000 of size 4194304 next 167
+2026-10-19 20:28:46.962838: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1317800000 of size 4194304 next 18446744073709551615
+2026-10-19 20:28:46.963435: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 134217728
+2026-10-19 20:28:46.963903: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1317c00000 of size 4194304 next 84
+2026-10-19 20:28:46.964499: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1318000000 of size 4194304 next 197
+2026-10-19 20:28:46.965044: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1318400000 of size 4194304 next 198
+2026-10-19 20:28:46.965595: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1318800000 of size 4194304 next 203
+2026-10-19 20:28:46.966126: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1318c00000 of size 4194304 next 208
+2026-10-19 20:28:46.966654: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1319000000 of size 4194304 next 214
+2026-10-19 20:28:46.967181: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1319400000 of size 4194304 next 218
+2026-10-19 20:28:46.967710: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1319800000 of size 4194304 next 226
+2026-10-19 20:28:46.968238: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1319c00000 of size 4194304 next 227
+2026-10-19 20:28:46.968773: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131a000000 of size 4194304 next 234
+2026-10-19 20:28:46.969300: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131a400000 of size 4194304 next 235
+2026-10-19 20:28:46.969829: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131a800000 of size 4194304 next 238
+2026-10-19 20:28:46.970357: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131ac00000 of size 4194304 next 245
+2026-10-19 20:28:46.970884: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131b000000 of size 4194304 next 253
+2026-10-19 20:28:46.971413: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131b400000 of size 4194304 next 254
+2026-10-19 20:28:46.971940: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131b800000 of size 4194304 next 262
+2026-10-19 20:28:46.972471: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131bc00000 of size 4194304 next 263
+2026-10-19 20:28:46.972998: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131c000000 of size 4194304 next 271
+2026-10-19 20:28:46.973551: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131c400000 of size 4194304 next 272
+2026-10-19 20:28:46.974100: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131c800000 of size 4194304 next 280
+2026-10-19 20:28:46.974656: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131cc00000 of size 4194304 next 276
+2026-10-19 20:28:46.975187: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131d000000 of size 4194304 next 283
+2026-10-19 20:28:46.975717: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131d400000 of size 4194304 next 289
+2026-10-19 20:28:46.976247: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131d800000 of size 4194304 next 292
+2026-10-19 20:28:46.976778: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131dc00000 of size 4194304 next 299
+2026-10-19 20:28:46.977309: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131e000000 of size 4194304 next 307
+2026-10-19 20:28:46.977840: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131e400000 of size 4194304 next 308
+2026-10-19 20:28:46.978370: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131e800000 of size 4194304 next 314
+2026-10-19 20:28:46.978903: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131ec00000 of size 16777216 next 18446744073709551615
+2026-10-19 20:28:46.979512: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 268435456
+2026-10-19 20:28:46.980003: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 131fc00000 of size 8388608 next 320
+2026-10-19 20:28:46.980550: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1320400000 of size 16777216 next 323
+2026-10-19 20:28:46.981101: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1321400000 of size 16777216 next 318
+2026-10-19 20:28:46.981651: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1322400000 of size 16777216 next 328
+2026-10-19 20:28:46.982201: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1323400000 of size 16777216 next 332
+2026-10-19 20:28:46.982754: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1324400000 of size 16777216 next 348
+2026-10-19 20:28:46.983289: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1325400000 of size 176160768 next 18446744073709551615
+2026-10-19 20:28:46.983897: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 1073741824
+2026-10-19 20:28:46.984372: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 132fc00000 of size 212336640 next 372
+2026-10-19 20:28:46.984911: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 133c680000 of size 861405184 next 18446744073709551615
+2026-10-19 20:28:46.985520: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 1073741824
+2026-10-19 20:28:46.985997: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1383400000 of size 1073741824 next 18446744073709551615
+2026-10-19 20:28:46.986612: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 4294967296
+2026-10-19 20:28:46.987086: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 13cc800000 of size 1189085184 next 433
+2026-10-19 20:28:46.987630: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1413600000 of size 622854144 next 107
+2026-10-19 20:28:46.988170: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1438800000 of size 905969664 next 406
+2026-10-19 20:28:46.988711: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 146e800000 of size 1201471488 next 58
+2026-10-19 20:28:46.989250: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 14b61d0000 of size 375586816 next 18446744073709551615
+2026-10-19 20:28:46.989859: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 4294967296
+2026-10-19 20:28:46.990332: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 14cc800000 of size 905969664 next 449
+2026-10-19 20:28:46.990873: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1502800000 of size 905969664 next 394
+2026-10-19 20:28:46.991411: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1538800000 of size 905969664 next 423
+2026-10-19 20:28:46.991951: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 156e800000 of size 905969664 next 463
+2026-10-19 20:28:46.992513: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 15a4800000 of size 671088640 next 18446744073709551615
+2026-10-19 20:28:46.993136: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 8589934592
+2026-10-19 20:28:46.993621: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 15cc800000 of size 905969664 next 448
+2026-10-19 20:28:46.994157: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 1602800000 of size 905969664 next 446
+2026-10-19 20:28:46.994697: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1638800000 of size 905969664 next 410
+2026-10-19 20:28:46.995233: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 166e800000 of size 905969664 next 460
+2026-10-19 20:28:46.995768: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 16a4800000 of size 905969664 next 418
+2026-10-19 20:28:46.996345: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 16da800000 of size 1189085184 next 452
+2026-10-19 20:28:46.996900: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1721600000 of size 1176698880 next 420
+2026-10-19 20:28:46.997461: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1767830000 of size 1189085184 next 453
+2026-10-19 20:28:46.998034: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 17ae630000 of size 505217024 next 18446744073709551615
+2026-10-19 20:28:46.998686: I tensorflow/core/common_runtime/bfc_allocator.cc:1069] Next region of size 3394240512
+2026-10-19 20:28:46.999187: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 17cca00000 of size 905969664 next 439
+2026-10-19 20:28:46.999749: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1802a00000 of size 905969664 next 450
+2026-10-19 20:28:47.000304: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] InUse at 1838a00000 of size 905969664 next 440
+2026-10-19 20:28:47.000870: I tensorflow/core/common_runtime/bfc_allocator.cc:1089] Free  at 186ea00000 of size 676331520 next 18446744073709551615
+2026-10-19 20:28:47.001512: I tensorflow/core/common_runtime/bfc_allocator.cc:1094]      Summary of in-use Chunks by size: 
+2026-10-19 20:28:47.002042: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 39 Chunks of size 256 totalling 9.8KiB
+2026-10-19 20:28:47.002563: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 20 Chunks of size 512 totalling 10.0KiB
+2026-10-19 20:28:47.003145: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 16 Chunks of size 1024 totalling 16.0KiB
+2026-10-19 20:28:47.003680: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 1280 totalling 1.2KiB
+2026-10-19 20:28:47.004203: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 1536 totalling 3.0KiB
+2026-10-19 20:28:47.004748: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 137 Chunks of size 2048 totalling 274.0KiB
+2026-10-19 20:28:47.005305: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 2560 totalling 5.0KiB
+2026-10-19 20:28:47.005824: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 2816 totalling 2.8KiB
+2026-10-19 20:28:47.006345: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 3072 totalling 3.0KiB
+2026-10-19 20:28:47.006873: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 20 Chunks of size 4096 totalling 80.0KiB
+2026-10-19 20:28:47.007389: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 7680 totalling 7.5KiB
+2026-10-19 20:28:47.007896: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 23 Chunks of size 8192 totalling 184.0KiB
+2026-10-19 20:28:47.008415: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 10240 totalling 10.0KiB
+2026-10-19 20:28:47.008945: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 12288 totalling 12.0KiB
+2026-10-19 20:28:47.009490: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 14336 totalling 28.0KiB
+2026-10-19 20:28:47.010016: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 16384 totalling 32.0KiB
+2026-10-19 20:28:47.010547: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 21504 totalling 21.0KiB
+2026-10-19 20:28:47.011077: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 24576 totalling 24.0KiB
+2026-10-19 20:28:47.011590: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 25088 totalling 49.0KiB
+2026-10-19 20:28:47.012132: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 26624 totalling 26.0KiB
+2026-10-19 20:28:47.012663: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 50176 totalling 98.0KiB
+2026-10-19 20:28:47.013196: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 50688 totalling 49.5KiB
+2026-10-19 20:28:47.013709: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 24 Chunks of size 100352 totalling 2.30MiB
+2026-10-19 20:28:47.014229: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 111104 totalling 108.5KiB
+2026-10-19 20:28:47.014752: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 121344 totalling 118.5KiB
+2026-10-19 20:28:47.015273: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 134144 totalling 131.0KiB
+2026-10-19 20:28:47.015794: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 2 Chunks of size 200704 totalling 392.0KiB
+2026-10-19 20:28:47.016317: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 5 Chunks of size 262144 totalling 1.25MiB
+2026-10-19 20:28:47.016834: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 346112 totalling 338.0KiB
+2026-10-19 20:28:47.017354: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 401408 totalling 392.0KiB
+2026-10-19 20:28:47.017874: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 524288 totalling 512.0KiB
+2026-10-19 20:28:47.018397: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 6 Chunks of size 1048576 totalling 6.00MiB
+2026-10-19 20:28:47.018919: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 3145728 totalling 3.00MiB
+2026-10-19 20:28:47.019440: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 53 Chunks of size 4194304 totalling 212.00MiB
+2026-10-19 20:28:47.019973: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 6291456 totalling 6.00MiB
+2026-10-19 20:28:47.020500: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 8388608 totalling 8.00MiB
+2026-10-19 20:28:47.021022: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 6 Chunks of size 16777216 totalling 96.00MiB
+2026-10-19 20:28:47.021551: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 212336640 totalling 202.50MiB
+2026-10-19 20:28:47.022088: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 9 Chunks of size 905969664 totalling 7.59GiB
+2026-10-19 20:28:47.022620: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 1176698880 totalling 1.10GiB
+2026-10-19 20:28:47.023153: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 3 Chunks of size 1189085184 totalling 3.32GiB
+2026-10-19 20:28:47.023687: I tensorflow/core/common_runtime/bfc_allocator.cc:1097] 1 Chunks of size 1201471488 totalling 1.12GiB
+2026-10-19 20:28:47.024221: I tensorflow/core/common_runtime/bfc_allocator.cc:1101] Sum Total of in-use chunks: 13.66GiB
+2026-10-19 20:28:47.024721: I tensorflow/core/common_runtime/bfc_allocator.cc:1103] total_region_allocated_bytes_: 23256367104 memory_limit_: 23256367104 available bytes: 0 curr_region_allocation_bytes_: 34359738368
+2026-10-19 20:28:47.025607: I tensorflow/core/common_runtime/bfc_allocator.cc:1109] Stats: 
+Limit:                     23256367104
+InUse:                     14665295616
+MaxInUse:                  17844605184
+NumAllocs:                     3923555
+MaxAllocSize:               2405433344
+Reserved:                            0
+PeakReserved:                        0
+LargestFreeBlock:                    0
+
+2026-10-19 20:28:47.027276: W tensorflow/core/common_runtime/bfc_allocator.cc:491] ****_______******__**********____*****___*****__*****___****************************_____*********__
+Traceback (most recent call last):
+  File "C:\Users\AUC\anaconda3\Scripts\jupyter-nbconvert-script.py", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\jupyter_core\application.py", line 283, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\traitlets\config\application.py", line 1075, in launch_instance
+    app.start()
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\exporters\exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbconvert\preprocessors\execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\asyncio\base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbclient\client.py", line 1058, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\AUC\anaconda3\Lib\site-packages\nbclient\client.py", line 914, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+TIMING = []
+for cfg in pc.FEATURE_CONFIGS:
+    for n, fd in FD.items():
+        _, t = pc.extract_dataset(n, fd, cfg, FEAT); TIMING.append(t)
+
+    # rice: A's in-fold augmentation, identical random draws for every configuration
+    fd = FD["rice"]; Xr = pc.load_preprocessed(fd, np.arange(len(fd)), pc.FEATURE_CONFIGS[cfg])
+    t_aug = t_net = 0.0
+    for seed in pc.SEEDS:
+        for k in range(pc.N_SPLITS):
+            tr, te = pc.split(fd, seed, k)
+            for which, rows, rs in (("train", tr, seed * 100 + k), ("test", te, seed * 100 + k + 5000)):
+                f = AUGF / f"{cfg}_s{seed}_f{k}_{which}.npz"
+                if f.exists() or (which == "test" and cfg != "A3_224_blur"): continue
+                t0 = time.perf_counter(); Xa, par = pc.augment_copies(Xr[rows], rs); t1 = time.perf_counter()
+                Fa = pc.embed(Xa, pc.FEATURE_CONFIGS[cfg]); t2 = time.perf_counter()
+                np.savez(f, F=Fa, parent=rows[par]); t_aug += t1 - t0; t_net += t2 - t1
+        if cfg == "A3_224_blur":                       # legacy protocol: augment all 120, then split
+            f = AUGF / f"legacy_s{seed}.npz"
+            if not f.exists():
+                Xa, par = pc.augment_copies(Xr, seed)
+                np.savez(f, F=pc.embed(Xa, pc.FEATURE_CONFIGS[cfg]), parent=par)
+    TIMING.append(dict(dataset="rice_in_fold_augmentation", config=cfg, augment_s=t_aug, network_s=t_net))
+    pc._NETS.clear(); tf.keras.backend.clear_session(); gc.collect()
+    print(f"== {cfg} done")
+tm = pd.DataFrame(TIMING); tm.to_csv(OUT / "extraction_timing.csv", index=False); print(tm.round(1).to_string(index=False))
+------------------
+
+----- stdout -----
+== A3_224_blur done
+----- stdout -----
+== A3_224_none done
+----- stdout -----
+== CNX_224_blur done
+----- stdout -----
+   cassava CNX_384_blur: 512/21397
+----- stdout -----
+   cassava CNX_384_blur: 1024/21397
+----- stdout -----
+   cassava CNX_384_blur: 1536/21397
+----- stdout -----
+   cassava CNX_384_blur: 2048/21397
+----- stdout -----
+   cassava CNX_384_blur: 2560/21397
+----- stdout -----
+   cassava CNX_384_blur: 3072/21397
+----- stdout -----
+   cassava CNX_384_blur: 3584/21397
+----- stdout -----
+   cassava CNX_384_blur: 4096/21397
+----- stdout -----
+   cassava CNX_384_blur: 4608/21397
+----- stdout -----
+   cassava CNX_384_blur: 5120/21397
+----- stdout -----
+   cassava CNX_384_blur: 5632/21397
+----- stdout -----
+   cassava CNX_384_blur: 6144/21397
+----- stdout -----
+   cassava CNX_384_blur: 6656/21397
+----- stdout -----
+   cassava CNX_384_blur: 7168/21397
+----- stdout -----
+   cassava CNX_384_blur: 7680/21397
+----- stdout -----
+   cassava CNX_384_blur: 8192/21397
+----- stdout -----
+   cassava CNX_384_blur: 8704/21397
+----- stdout -----
+   cassava CNX_384_blur: 9216/21397
+----- stdout -----
+   cassava CNX_384_blur: 9728/21397
+----- stdout -----
+   cassava CNX_384_blur: 10240/21397
+----- stdout -----
+   cassava CNX_384_blur: 10752/21397
+----- stdout -----
+   cassava CNX_384_blur: 11264/21397
+----- stdout -----
+   cassava CNX_384_blur: 11776/21397
+----- stdout -----
+   cassava CNX_384_blur: 12288/21397
+----- stdout -----
+   cassava CNX_384_blur: 12800/21397
+----- stdout -----
+   cassava CNX_384_blur: 13312/21397
+----- stdout -----
+   cassava CNX_384_blur: 13824/21397
+----- stdout -----
+   cassava CNX_384_blur: 14336/21397
+----- stdout -----
+   cassava CNX_384_blur: 14848/21397
+----- stdout -----
+   cassava CNX_384_blur: 15360/21397
+----- stdout -----
+   cassava CNX_384_blur: 15872/21397
+----- stdout -----
+   cassava CNX_384_blur: 16384/21397
+----- stdout -----
+   cassava CNX_384_blur: 16896/21397
+----- stdout -----
+   cassava CNX_384_blur: 17408/21397
+----- stdout -----
+   cassava CNX_384_blur: 17920/21397
+----- stdout -----
+   cassava CNX_384_blur: 18432/21397
+----- stdout -----
+   cassava CNX_384_blur: 18944/21397
+----- stdout -----
+   cassava CNX_384_blur: 19456/21397
+----- stdout -----
+   cassava CNX_384_blur: 19968/21397
+----- stdout -----
+   cassava CNX_384_blur: 20480/21397
+----- stdout -----
+   cassava CNX_384_blur: 20992/21397
+----- stdout -----
+   cassava CNX_384_blur: 21397/21397
+----- stdout -----
+   cassava CNX_384_blur: 21397 images, load+pre 192s, network 467s
+----- stdout -----
+   plantdoc CNX_384_blur: 512/2570
+----- stdout -----
+   plantdoc CNX_384_blur: 1024/2570
+----- stdout -----
+   plantdoc CNX_384_blur: 1536/2570
+----- stdout -----
+   plantdoc CNX_384_blur: 2048/2570
+----- stdout -----
+   plantdoc CNX_384_blur: 2560/2570
+----- stdout -----
+   plantdoc CNX_384_blur: 2570/2570
+----- stdout -----
+   plantdoc CNX_384_blur: 2570 images, load+pre 82s, network 57s
+----- stdout -----
+== CNX_384_blur done
+----- stdout -----
+   rice CNX_384_clahe: 120/120
+----- stdout -----
+   rice CNX_384_clahe: 120 images, load+pre 6s, network 14s
+----- stdout -----
+   apple CNX_384_clahe: 512/3171
+----- stdout -----
+   apple CNX_384_clahe: 1024/3171
+----- stdout -----
+   apple CNX_384_clahe: 1536/3171
+----- stdout -----
+   apple CNX_384_clahe: 2048/3171
+----- stdout -----
+   apple CNX_384_clahe: 2560/3171
+----- stdout -----
+   apple CNX_384_clahe: 3072/3171
+----- stdout -----
+   apple CNX_384_clahe: 3171/3171
+----- stdout -----
+   apple CNX_384_clahe: 3171 images, load+pre 13s, network 83s
+----- stdout -----
+   tomato CNX_384_clahe: 512/18160
+----- stdout -----
+   tomato CNX_384_clahe: 1024/18160
+----- stdout -----
+   tomato CNX_384_clahe: 1536/18160
+----- stdout -----
+   tomato CNX_384_clahe: 2048/18160
+----- stdout -----
+   tomato CNX_384_clahe: 2560/18160
+----- stdout -----
+   tomato CNX_384_clahe: 3072/18160
+----- stdout -----
+   tomato CNX_384_clahe: 3584/18160
+----- stdout -----
+   tomato CNX_384_clahe: 4096/18160
+----- stdout -----
+   tomato CNX_384_clahe: 4608/18160
+----- stdout -----
+   tomato CNX_384_clahe: 5120/18160
+----- stdout -----
+   tomato CNX_384_clahe: 5632/18160
+----- stdout -----
+   tomato CNX_384_clahe: 6144/18160
+----- stdout -----
+   tomato CNX_384_clahe: 6656/18160
+----- stdout -----
+   tomato CNX_384_clahe: 7168/18160
+----- stdout -----
+   tomato CNX_384_clahe: 7680/18160
+----- stdout -----
+   tomato CNX_384_clahe: 8192/18160
+----- stdout -----
+   tomato CNX_384_clahe: 8704/18160
+----- stdout -----
+   tomato CNX_384_clahe: 9216/18160
+----- stdout -----
+   tomato CNX_384_clahe: 9728/18160
+----- stdout -----
+   tomato CNX_384_clahe: 10240/18160
+----- stdout -----
+   tomato CNX_384_clahe: 10752/18160
+----- stdout -----
+   tomato CNX_384_clahe: 11264/18160
+----- stdout -----
+   tomato CNX_384_clahe: 11776/18160
+----- stdout -----
+   tomato CNX_384_clahe: 12288/18160
+----- stdout -----
+   tomato CNX_384_clahe: 12800/18160
+----- stdout -----
+   tomato CNX_384_clahe: 13312/18160
+----- stdout -----
+   tomato CNX_384_clahe: 13824/18160
+----- stdout -----
+   tomato CNX_384_clahe: 14336/18160
+----- stdout -----
+   tomato CNX_384_clahe: 14848/18160
+----- stdout -----
+   tomato CNX_384_clahe: 15360/18160
+----- stdout -----
+   tomato CNX_384_clahe: 15872/18160
+----- stdout -----
+   tomato CNX_384_clahe: 16384/18160
+----- stdout -----
+   tomato CNX_384_clahe: 16896/18160
+----- stdout -----
+   tomato CNX_384_clahe: 17408/18160
+----- stdout -----
+   tomato CNX_384_clahe: 17920/18160
+----- stdout -----
+   tomato CNX_384_clahe: 18160/18160
+----- stdout -----
+   tomato CNX_384_clahe: 18160 images, load+pre 72s, network 455s
+----- stdout -----
+   cassava CNX_384_clahe: 512/21397
+----- stdout -----
+   cassava CNX_384_clahe: 1024/21397
+----- stdout -----
+   cassava CNX_384_clahe: 1536/21397
+----- stdout -----
+   cassava CNX_384_clahe: 2048/21397
+----- stdout -----
+   cassava CNX_384_clahe: 2560/21397
+----- stdout -----
+   cassava CNX_384_clahe: 3072/21397
+----- stdout -----
+   cassava CNX_384_clahe: 3584/21397
+----- stdout -----
+   cassava CNX_384_clahe: 4096/21397
+----- stdout -----
+   cassava CNX_384_clahe: 4608/21397
+----- stdout -----
+   cassava CNX_384_clahe: 5120/21397
+----- stdout -----
+   cassava CNX_384_clahe: 5632/21397
+----- stdout -----
+   cassava CNX_384_clahe: 6144/21397
+----- stdout -----
+   cassava CNX_384_clahe: 6656/21397
+----- stdout -----
+   cassava CNX_384_clahe: 7168/21397
+----- stdout -----
+   cassava CNX_384_clahe: 7680/21397
+----- stdout -----
+   cassava CNX_384_clahe: 8192/21397
+----- stdout -----
+   cassava CNX_384_clahe: 8704/21397
+----- stdout -----
+   cassava CNX_384_clahe: 9216/21397
+----- stdout -----
+   cassava CNX_384_clahe: 9728/21397
+----- stdout -----
+   cassava CNX_384_clahe: 10240/21397
+----- stdout -----
+   cassava CNX_384_clahe: 10752/21397
+----- stdout -----
+   cassava CNX_384_clahe: 11264/21397
+----- stdout -----
+   cassava CNX_384_clahe: 11776/21397
+----- stdout -----
+   cassava CNX_384_clahe: 12288/21397
+----- stdout -----
+   cassava CNX_384_clahe: 12800/21397
+----- stdout -----
+   cassava CNX_384_clahe: 13312/21397
+----- stdout -----
+   cassava CNX_384_clahe: 13824/21397
+----- stdout -----
+   cassava CNX_384_clahe: 14336/21397
+----- stdout -----
+   cassava CNX_384_clahe: 14848/21397
+----- stdout -----
+   cassava CNX_384_clahe: 15360/21397
+----- stdout -----
+   cassava CNX_384_clahe: 15872/21397
+----- stdout -----
+   cassava CNX_384_clahe: 16384/21397
+----- stdout -----
+   cassava CNX_384_clahe: 16896/21397
+----- stdout -----
+   cassava CNX_384_clahe: 17408/21397
+----- stdout -----
+   cassava CNX_384_clahe: 17920/21397
+----- stdout -----
+   cassava CNX_384_clahe: 18432/21397
+----- stdout -----
+   cassava CNX_384_clahe: 18944/21397
+----- stdout -----
+   cassava CNX_384_clahe: 19456/21397
+----- stdout -----
+   cassava CNX_384_clahe: 19968/21397
+----- stdout -----
+   cassava CNX_384_clahe: 20480/21397
+----- stdout -----
+   cassava CNX_384_clahe: 20992/21397
+----- stdout -----
+   cassava CNX_384_clahe: 21397/21397
+----- stdout -----
+   cassava CNX_384_clahe: 21397 images, load+pre 383s, network 546s
+----- stdout -----
+   plantdoc CNX_384_clahe: 512/2570
+----- stdout -----
+   plantdoc CNX_384_clahe: 1024/2570
+----- stdout -----
+   plantdoc CNX_384_clahe: 1536/2570
+----- stdout -----
+   plantdoc CNX_384_clahe: 2048/2570
+----- stdout -----
+   plantdoc CNX_384_clahe: 2560/2570
+----- stdout -----
+   plantdoc CNX_384_clahe: 2570/2570
+----- stdout -----
+   plantdoc CNX_384_clahe: 2570 images, load+pre 95s, network 67s
+------------------
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mInternalError[0m                             Traceback (most recent call last)
+Cell [1;32mIn[3], line 16[0m
+[0;32m     14[0m         [38;5;28;01mif[39;00m f[38;5;241m.[39mexists() [38;5;129;01mor[39;00m (which [38;5;241m==[39m [38;5;124m"[39m[38;5;124mtest[39m[38;5;124m"[39m [38;5;129;01mand[39;00m cfg [38;5;241m!=[39m [38;5;124m"[39m[38;5;124mA3_224_blur[39m[38;5;124m"[39m): [38;5;28;01mcontinue[39;00m
+[0;32m     15[0m         t0 [38;5;241m=[39m time[38;5;241m.[39mperf_counter(); Xa, par [38;5;241m=[39m pc[38;5;241m.[39maugment_copies(Xr[rows], rs); t1 [38;5;241m=[39m time[38;5;241m.[39mperf_counter()
+[1;32m---> 16[0m         Fa [38;5;241m=[39m pc[38;5;241m.[39membed(Xa, pc[38;5;241m.[39mFEATURE_CONFIGS[cfg]); t2 [38;5;241m=[39m time[38;5;241m.[39mperf_counter()
+[0;32m     17[0m         np[38;5;241m.[39msavez(f, F[38;5;241m=[39mFa, parent[38;5;241m=[39mrows[par]); t_aug [38;5;241m+[39m[38;5;241m=[39m t1 [38;5;241m-[39m t0; t_net [38;5;241m+[39m[38;5;241m=[39m t2 [38;5;241m-[39m t1
+[0;32m     18[0m [38;5;28;01mif[39;00m cfg [38;5;241m==[39m [38;5;124m"[39m[38;5;124mA3_224_blur[39m[38;5;124m"[39m:                       [38;5;66;03m# legacy protocol: augment all 120, then split[39;00m
+
+File [1;32m~\Documents\Kamal\codeAgri\revision\paper2_common.py:208[0m, in [0;36membed[1;34m(X, cfg, batch)[0m
+[0;32m    206[0m     net, prep [38;5;241m=[39m backbone(b, cfg[[38;5;124m"[39m[38;5;124msize[39m[38;5;124m"[39m])
+[0;32m    207[0m     bs [38;5;241m=[39m batch [38;5;129;01mor[39;00m ([38;5;241m64[39m [38;5;28;01mif[39;00m b [38;5;241m!=[39m [38;5;124m"[39m[38;5;124mConvNeXtBase[39m[38;5;124m"[39m [38;5;28;01melse[39;00m ([38;5;241m32[39m [38;5;28;01mif[39;00m cfg[[38;5;124m"[39m[38;5;124msize[39m[38;5;124m"[39m] [38;5;241m<[39m[38;5;241m=[39m [38;5;241m224[39m [38;5;28;01melse[39;00m [38;5;241m16[39m))   [38;5;66;03m# 64 x 384 px ran out of GPU memory[39;00m
+[1;32m--> 208[0m     feats[38;5;241m.[39mappend([43mnet[49m[38;5;241;43m.[39;49m[43mpredict[49m[43m([49m[43mprep[49m[43m([49m[43mX[49m[38;5;241;43m.[39;49m[43mastype[49m[43m([49m[43mnp[49m[38;5;241;43m.[39;49m[43mfloat32[49m[43m)[49m[43m)[49m[43m,[49m[43m [49m[43mbatch_size[49m[38;5;241;43m=[39;49m[43mbs[49m[43m,[49m[43m [49m[43mverbose[49m[38;5;241;43m=[39;49m[38;5;241;43m0[39;49m[43m)[49m)
+[0;32m    209[0m [38;5;28;01mreturn[39;00m np[38;5;241m.[39mconcatenate(feats, axis[38;5;241m=[39m[38;5;241m1[39m)[38;5;241m.[39mastype(np[38;5;241m.[39mfloat32)
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\keras\utils\traceback_utils.py:70[0m, in [0;36mfilter_traceback.<locals>.error_handler[1;34m(*args, **kwargs)[0m
+[0;32m     67[0m     filtered_tb [38;5;241m=[39m _process_traceback_frames(e[38;5;241m.[39m__traceback__)
+[0;32m     68[0m     [38;5;66;03m# To get the full stack trace, call:[39;00m
+[0;32m     69[0m     [38;5;66;03m# `tf.debugging.disable_traceback_filtering()`[39;00m
+[1;32m---> 70[0m     [38;5;28;01mraise[39;00m e[38;5;241m.[39mwith_traceback(filtered_tb) [38;5;28;01mfrom[39;00m[38;5;250m [39m[38;5;28;01mNone[39;00m
+[0;32m     71[0m [38;5;28;01mfinally[39;00m:
+[0;32m     72[0m     [38;5;28;01mdel[39;00m filtered_tb
+
+File [1;32m~\anaconda3\envs\agri\lib\site-packages\tensorflow\python\framework\constant_op.py:102[0m, in [0;36mconvert_to_eager_tensor[1;34m(value, ctx, dtype)[0m
+[0;32m    100[0m     dtype [38;5;241m=[39m dtypes[38;5;241m.[39mas_dtype(dtype)[38;5;241m.[39mas_datatype_enum
+[0;32m    101[0m ctx[38;5;241m.[39mensure_initialized()
+[1;32m--> 102[0m [38;5;28;01mreturn[39;00m [43mops[49m[38;5;241;43m.[39;49m[43mEagerTensor[49m[43m([49m[43mvalue[49m[43m,[49m[43m [49m[43mctx[49m[38;5;241;43m.[39;49m[43mdevice_name[49m[43m,[49m[43m [49m[43mdtype[49m[43m)[49m
+
+[1;31mInternalError[0m: Failed copying input tensor from /job:localhost/replica:0/task:0/device:CPU:0 to /job:localhost/replica:0/task:0/device:GPU:0 in order to run _EagerConst: Dst tensor is not initialized.
+
