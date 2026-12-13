@@ -1,0 +1,19 @@
+{
+ "value": 0.8016964841167672,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.5248732968346764,
+  "C": 95.70634457369187,
+  "epsilon": 0.09866219771365943,
+  "kernel": "rbf",
+  "gamma": 0.7647108980491298
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "SVR",
+ "crop": "Maize",
+ "seconds": 239
+}

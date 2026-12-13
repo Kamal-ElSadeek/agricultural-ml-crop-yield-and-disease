@@ -1,0 +1,22 @@
+{
+ "value": 0.8682707986359477,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "lam": 0.7386003656812832,
+  "learner": "lightgbm",
+  "n_estimators": 550,
+  "learning_rate": 0.0558497049327736,
+  "num_leaves": 17,
+  "min_child_samples": 6,
+  "feature_fraction": 0.7176504246997031,
+  "bagging_fraction": 0.9053247336397892,
+  "lambda_l2": 9.483769078817758
+ },
+ "n": 60,
+ "method": "TPE",
+ "model": "PARC",
+ "crop": "Wheat",
+ "seconds": 31
+}

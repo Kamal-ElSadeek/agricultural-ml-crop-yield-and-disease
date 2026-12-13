@@ -1,0 +1,21 @@
+{
+ "value": 0.9046888885588357,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 650,
+  "learning_rate": 0.12074035871418544,
+  "num_leaves": 21,
+  "min_child_samples": 40,
+  "feature_fraction": 0.6024963644904062,
+  "bagging_fraction": 0.8490487544942936,
+  "lambda_l2": 0.0016484298712091544
+ },
+ "n": 43,
+ "method": "Hyperband",
+ "model": "LightGBM",
+ "crop": "Rice, paddy",
+ "seconds": 52
+}

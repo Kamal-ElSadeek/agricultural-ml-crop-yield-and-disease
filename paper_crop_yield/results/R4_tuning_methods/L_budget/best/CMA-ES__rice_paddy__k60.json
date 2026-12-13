@@ -1,0 +1,21 @@
+{
+ "method": "CMA-ES",
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "k": 60,
+ "value": 0.8020058635361167,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 950,
+  "learning_rate": 0.01997408382035241,
+  "max_depth": 4,
+  "subsample": 0.9382277225290512,
+  "colsample_bytree": 0.5341012805900123,
+  "min_child_weight": 5,
+  "reg_lambda": 0.007109755823453293,
+  "reg_alpha": 0.0022578533635037815
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "value": 0.8605181325192572,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.5612968673926525,
+  "n_estimators": 850,
+  "learning_rate": 0.29774995239477564,
+  "max_depth": 4,
+  "subsample": 0.5333770821711697,
+  "min_samples_leaf": 10
+ },
+ "n": 44,
+ "method": "Hyperband",
+ "model": "GradientBoosting",
+ "crop": "Rice, paddy",
+ "seconds": 754
+}

@@ -1,0 +1,23 @@
+{
+ "value": 0.8844601404954192,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.6448454206197397,
+  "n_estimators": 150,
+  "learning_rate": 0.0313568625531426,
+  "max_depth": 2,
+  "subsample": 0.8877802248017359,
+  "colsample_bytree": 0.7397496472875495,
+  "min_child_weight": 2,
+  "reg_lambda": 0.005191488252205215,
+  "reg_alpha": 0.23075403637205152
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "XGBoost",
+ "crop": "Wheat",
+ "seconds": 42
+}

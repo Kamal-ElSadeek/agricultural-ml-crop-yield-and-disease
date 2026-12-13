@@ -1,0 +1,22 @@
+{
+ "value": 0.873403407180393,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "lam": 0.39871665076947127,
+  "learner": "lightgbm",
+  "n_estimators": 350,
+  "learning_rate": 0.08546589920879566,
+  "num_leaves": 18,
+  "min_child_samples": 28,
+  "feature_fraction": 0.6113496157974073,
+  "bagging_fraction": 0.824929962915558,
+  "lambda_l2": 0.512279085287821
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "PARC",
+ "crop": "Maize",
+ "seconds": 34
+}

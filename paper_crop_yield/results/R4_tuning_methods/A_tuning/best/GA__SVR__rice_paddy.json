@@ -1,0 +1,19 @@
+{
+ "value": 0.8782727944413775,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6940339916443199,
+  "C": 0.35050468074226654,
+  "epsilon": 0.002281178038864986,
+  "kernel": "rbf",
+  "gamma": 0.3882836466368305
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "seconds": 757
+}

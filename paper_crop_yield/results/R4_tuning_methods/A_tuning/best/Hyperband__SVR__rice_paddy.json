@@ -1,0 +1,18 @@
+{
+ "value": 0.8912131534537021,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "C": 5.934401676728617,
+  "epsilon": 0.034056659098437816,
+  "kernel": "rbf",
+  "gamma": 0.4543184502209004
+ },
+ "n": 44,
+ "method": "Hyperband",
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "seconds": 19150
+}

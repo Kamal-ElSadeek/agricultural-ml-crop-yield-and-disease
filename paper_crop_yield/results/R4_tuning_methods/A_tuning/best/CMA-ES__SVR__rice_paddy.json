@@ -1,0 +1,18 @@
+{
+ "value": 0.8771303110467942,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "C": 1.7323469175307047,
+  "epsilon": 0.08728747865068655,
+  "kernel": "rbf",
+  "gamma": 0.004834467856547923
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "seconds": 224
+}

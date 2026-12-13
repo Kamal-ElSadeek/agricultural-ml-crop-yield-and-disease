@@ -1,0 +1,19 @@
+{
+ "value": 0.8174226415324188,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 1.0,
+  "n_estimators": 500,
+  "max_depth": 0,
+  "min_samples_leaf": 5,
+  "max_features": "all"
+ },
+ "n": 48,
+ "method": "Grid",
+ "model": "ExtraTrees",
+ "crop": "Maize",
+ "seconds": 97
+}

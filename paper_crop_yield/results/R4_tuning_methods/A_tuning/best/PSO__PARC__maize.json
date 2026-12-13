@@ -1,0 +1,22 @@
+{
+ "value": 0.7671007523255953,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "lam": 0.7074641333298897,
+  "learner": "lightgbm",
+  "n_estimators": 450,
+  "learning_rate": 0.07405129075667513,
+  "num_leaves": 12,
+  "min_child_samples": 15,
+  "feature_fraction": 0.7316117945500358,
+  "bagging_fraction": 0.7407067828164693,
+  "lambda_l2": 0.2725384265041628
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "PARC",
+ "crop": "Maize",
+ "seconds": 22
+}

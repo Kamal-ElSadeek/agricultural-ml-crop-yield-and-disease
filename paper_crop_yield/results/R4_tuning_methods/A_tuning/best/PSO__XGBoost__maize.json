@@ -1,0 +1,23 @@
+{
+ "value": 0.9102955989468519,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.704982736539089,
+  "n_estimators": 100,
+  "learning_rate": 0.057754316329986656,
+  "max_depth": 5,
+  "subsample": 1.0,
+  "colsample_bytree": 0.6889513437869856,
+  "min_child_weight": 10,
+  "reg_lambda": 0.04866791098556602,
+  "reg_alpha": 0.3222447982491668
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "XGBoost",
+ "crop": "Maize",
+ "seconds": 22
+}

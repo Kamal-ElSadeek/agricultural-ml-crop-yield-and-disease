@@ -1,0 +1,23 @@
+{
+ "value": 0.8655196675688913,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.4377101946136618,
+  "n_estimators": 250,
+  "learning_rate": 0.16091129708864924,
+  "max_depth": 6,
+  "subsample": 0.9501401712633062,
+  "colsample_bytree": 0.7417948984990541,
+  "min_child_weight": 6,
+  "reg_lambda": 0.08425840523590043,
+  "reg_alpha": 0.01346376616157175
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "seconds": 21
+}

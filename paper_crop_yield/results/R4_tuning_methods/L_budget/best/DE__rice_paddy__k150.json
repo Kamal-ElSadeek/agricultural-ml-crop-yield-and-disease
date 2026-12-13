@@ -1,0 +1,21 @@
+{
+ "method": "DE",
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "k": 150,
+ "value": 0.855628578460326,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 300,
+  "learning_rate": 0.047467621667281704,
+  "max_depth": 3,
+  "subsample": 1.0,
+  "colsample_bytree": 0.5,
+  "min_child_weight": 1,
+  "reg_lambda": 1.491831009210145,
+  "reg_alpha": 0.0010000000000000002
+ }
+}

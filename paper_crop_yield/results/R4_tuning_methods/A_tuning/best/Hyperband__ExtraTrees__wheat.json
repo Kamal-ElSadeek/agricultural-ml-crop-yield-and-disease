@@ -1,0 +1,18 @@
+{
+ "value": 0.8989782146788665,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 800,
+  "max_depth": 8,
+  "min_samples_leaf": 7,
+  "max_features": "all"
+ },
+ "n": 45,
+ "method": "Hyperband",
+ "model": "ExtraTrees",
+ "crop": "Wheat",
+ "seconds": 116
+}

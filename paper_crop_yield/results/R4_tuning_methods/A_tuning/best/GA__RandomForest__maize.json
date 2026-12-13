@@ -1,0 +1,19 @@
+{
+ "value": 0.8196412317033929,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.9147802149668705,
+  "n_estimators": 800,
+  "max_depth": 8,
+  "min_samples_leaf": 1,
+  "max_features": "sqrt"
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "RandomForest",
+ "crop": "Maize",
+ "seconds": 239
+}

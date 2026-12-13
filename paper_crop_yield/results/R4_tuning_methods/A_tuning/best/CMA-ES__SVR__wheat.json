@@ -1,0 +1,18 @@
+{
+ "value": 0.8858365555571122,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "C": 2.113897314795095,
+  "epsilon": 0.061439207762394664,
+  "kernel": "rbf",
+  "gamma": 0.0008172178732449147
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "SVR",
+ "crop": "Wheat",
+ "seconds": 1038
+}

@@ -1,0 +1,21 @@
+{
+ "method": "GP-BO",
+ "model": "LightGBM",
+ "crop": "Wheat",
+ "k": 30,
+ "value": 0.8945718366775425,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 1.0,
+  "n_estimators": 700,
+  "learning_rate": 0.06650506966483867,
+  "num_leaves": 11,
+  "min_child_samples": 37,
+  "feature_fraction": 0.6123948815705031,
+  "bagging_fraction": 1.0,
+  "lambda_l2": 3.520091255445766
+ }
+}

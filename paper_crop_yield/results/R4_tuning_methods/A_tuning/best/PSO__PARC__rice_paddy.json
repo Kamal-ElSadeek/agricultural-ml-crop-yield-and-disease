@@ -1,0 +1,16 @@
+{
+ "value": 0.9269324342936937,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": false,
+  "lam": 1.0,
+  "learner": "ridge",
+  "alpha": 0.4146566942150735
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "PARC",
+ "crop": "Rice, paddy",
+ "seconds": 4
+}

@@ -1,0 +1,20 @@
+{
+ "value": 0.8991308056763236,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8379915121953251,
+  "n_estimators": 850,
+  "learning_rate": 0.005633983284687826,
+  "max_depth": 3,
+  "subsample": 0.7186259960840204,
+  "min_samples_leaf": 6
+ },
+ "n": 37,
+ "method": "Hyperband",
+ "model": "GradientBoosting",
+ "crop": "Wheat",
+ "seconds": 699
+}

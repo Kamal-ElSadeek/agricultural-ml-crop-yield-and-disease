@@ -1,0 +1,23 @@
+{
+ "value": 0.7619142178817423,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6122290860830116,
+  "n_estimators": 1000,
+  "learning_rate": 0.1090508586917079,
+  "max_depth": 2,
+  "subsample": 0.5,
+  "colsample_bytree": 1.0,
+  "min_child_weight": 10,
+  "reg_lambda": 0.03664431262526871,
+  "reg_alpha": 0.0010000000000000002
+ },
+ "n": 60,
+ "method": "GP-BO",
+ "model": "XGBoost",
+ "crop": "Maize",
+ "seconds": 76
+}

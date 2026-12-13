@@ -1,0 +1,18 @@
+{
+ "value": 0.8917369535747317,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 900,
+  "max_depth": 20,
+  "min_samples_leaf": 5,
+  "max_features": "half"
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "ExtraTrees",
+ "crop": "Wheat",
+ "seconds": 175
+}

@@ -1,0 +1,19 @@
+{
+ "value": 0.8611030444185318,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 1.0,
+  "kernel": "rbf",
+  "C": 1.0,
+  "gamma": 0.1,
+  "epsilon": 0.05
+ },
+ "n": 48,
+ "method": "Grid",
+ "model": "SVR",
+ "crop": "Maize",
+ "seconds": 142
+}

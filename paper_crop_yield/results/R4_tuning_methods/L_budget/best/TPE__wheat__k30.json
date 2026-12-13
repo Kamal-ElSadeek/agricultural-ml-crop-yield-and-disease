@@ -1,0 +1,21 @@
+{
+ "method": "TPE",
+ "model": "LightGBM",
+ "crop": "Wheat",
+ "k": 30,
+ "value": 0.8370770062055862,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.5763003908252552,
+  "n_estimators": 300,
+  "learning_rate": 0.053510264131762346,
+  "num_leaves": 6,
+  "min_child_samples": 46,
+  "feature_fraction": 0.7963102082028505,
+  "bagging_fraction": 0.6178062515161635,
+  "lambda_l2": 0.28825892668505304
+ }
+}

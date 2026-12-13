@@ -1,0 +1,18 @@
+{
+ "value": 0.8585644294649782,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 1000,
+  "max_depth": 12,
+  "min_samples_leaf": 1,
+  "max_features": "sqrt"
+ },
+ "n": 60,
+ "method": "DE",
+ "model": "ExtraTrees",
+ "crop": "Rice, paddy",
+ "seconds": 139
+}

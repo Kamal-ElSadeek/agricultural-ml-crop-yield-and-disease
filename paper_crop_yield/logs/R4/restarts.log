@@ -1,0 +1,26 @@
+[Thu 12/10/2026 13:46:10.56] attempt 1 started
+[Fri 12/11/2026  1:59:10.18] attempt 1 ended, exit code 1073807364
+[Fri 12/11/2026  1:59:10.20] restarting in 60 s
+[Fri 12/11/2026  1:59:10.39] attempt 2 started
+[Fri 12/11/2026  1:59:11.35] attempt 2 ended, exit code -1073741205
+[Fri 12/11/2026  1:59:11.35] restarting in 60 s
+[Fri 12/11/2026  1:59:11.38] attempt 3 started
+[Fri 12/11/2026  1:59:11.72] attempt 3 ended, exit code -1073741205
+[Fri 12/11/2026  1:59:11.72] restarting in 60 s
+[Fri 12/11/2026  1:59:11.74] attempt 4 started
+[Fri 12/11/2026  1:59:12.30] attempt 4 ended, exit code -1073741205
+[Fri 12/11/2026  2:06:12.50] attempt 1 started
+[Fri 12/11/2026 19:46:46.34] attempt 1 ended, exit code 1073807364
+[Fri 12/11/2026 19:46:46.36] restarting in 60 s
+[Fri 12/11/2026 19:46:46.46] attempt 2 started
+[Fri 12/11/2026 19:46:47.33] attempt 2 ended, exit code -1073741205
+[Fri 12/11/2026 19:46:47.33] restarting in 60 s
+[Fri 12/11/2026 19:46:47.36] attempt 3 started
+[Fri 12/11/2026 19:46:47.76] attempt 3 ended, exit code -1073741205
+[Fri 12/11/2026 19:46:47.76] restarting in 60 s
+[Fri 12/11/2026 19:46:47.78] attempt 4 started
+[Fri 12/11/2026 19:46:48.19] attempt 4 ended, exit code -1073741205
+[Fri 12/11/2026 19:46:48.19] restarting in 60 s
+[Fri 12/11/2026 19:46:48.23] attempt 5 started
+[Fri 12/11/2026 20:57:37.61] attempt 1 started
+[Fri 12/11/2026 23:53:05.82] attempt 1 ended, exit code 0

@@ -1,0 +1,22 @@
+{
+ "value": 0.8777886324117143,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 100,
+  "learning_rate": 0.30000000000000004,
+  "max_depth": 2,
+  "subsample": 0.9747511506175135,
+  "colsample_bytree": 0.5,
+  "min_child_weight": 6,
+  "reg_lambda": 6.999052921966014,
+  "reg_alpha": 0.0771139111943103
+ },
+ "n": 60,
+ "method": "GP-BO",
+ "model": "XGBoost",
+ "crop": "Wheat",
+ "seconds": 48
+}

@@ -1,0 +1,23 @@
+{
+ "value": 0.8738523516082276,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.7638007314854575,
+  "n_estimators": 650,
+  "learning_rate": 0.02188700422295981,
+  "max_depth": 2,
+  "subsample": 0.846448442058253,
+  "colsample_bytree": 0.9998916918248084,
+  "min_child_weight": 8,
+  "reg_lambda": 1.46837598262139,
+  "reg_alpha": 0.004551572108550193
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "seconds": 40
+}

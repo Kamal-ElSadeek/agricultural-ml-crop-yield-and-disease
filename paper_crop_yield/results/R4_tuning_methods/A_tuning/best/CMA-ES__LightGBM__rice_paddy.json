@@ -1,0 +1,21 @@
+{
+ "value": 0.8402803868708225,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 750,
+  "learning_rate": 0.08623750993552623,
+  "num_leaves": 40,
+  "min_child_samples": 17,
+  "feature_fraction": 0.7973033369069711,
+  "bagging_fraction": 0.862900555309714,
+  "lambda_l2": 5.529681930812847
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "LightGBM",
+ "crop": "Rice, paddy",
+ "seconds": 71
+}

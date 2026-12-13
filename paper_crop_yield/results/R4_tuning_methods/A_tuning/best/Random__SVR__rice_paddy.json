@@ -1,0 +1,18 @@
+{
+ "value": 0.8938604647649067,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "C": 1.4345539700328398,
+  "epsilon": 0.02621280004941113,
+  "kernel": "rbf",
+  "gamma": 0.0027251845626479515
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "seconds": 4705
+}

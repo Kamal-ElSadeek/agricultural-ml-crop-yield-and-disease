@@ -1,0 +1,22 @@
+{
+ "value": 0.9286138226638994,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 2,
+  "covs": true,
+  "lam": 0.6126150992442608,
+  "learner": "lightgbm",
+  "n_estimators": 750,
+  "learning_rate": 0.009271542490703319,
+  "num_leaves": 40,
+  "min_child_samples": 13,
+  "feature_fraction": 0.6955516933215644,
+  "bagging_fraction": 0.6801015383879658,
+  "lambda_l2": 0.039063275089328886
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "PARC",
+ "crop": "Rice, paddy",
+ "seconds": 22
+}

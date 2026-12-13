@@ -1,0 +1,21 @@
+{
+ "value": 0.9118958448200551,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 400,
+  "learning_rate": 0.019728503942529122,
+  "num_leaves": 15,
+  "min_child_samples": 37,
+  "feature_fraction": 0.7190027547428071,
+  "bagging_fraction": 0.590297152981843,
+  "lambda_l2": 0.050267063725251714
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "LightGBM",
+ "crop": "Wheat",
+ "seconds": 30
+}

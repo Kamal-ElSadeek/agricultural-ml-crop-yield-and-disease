@@ -1,0 +1,23 @@
+{
+ "value": 0.8792502704694264,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.5409912949243506,
+  "n_estimators": 350,
+  "learning_rate": 0.039069541704096954,
+  "max_depth": 6,
+  "subsample": 0.7621942198317668,
+  "colsample_bytree": 0.8943594395104553,
+  "min_child_weight": 6,
+  "reg_lambda": 9.42508046540437,
+  "reg_alpha": 0.17678155273411528
+ },
+ "n": 60,
+ "method": "TPE",
+ "model": "XGBoost",
+ "crop": "Maize",
+ "seconds": 47
+}

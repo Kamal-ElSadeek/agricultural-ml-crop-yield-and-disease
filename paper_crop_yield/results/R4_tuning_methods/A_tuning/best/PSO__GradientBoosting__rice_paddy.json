@@ -1,0 +1,19 @@
+{
+ "value": 0.8916850375109935,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 500,
+  "learning_rate": 0.043811260972162806,
+  "max_depth": 3,
+  "subsample": 0.7258079205793301,
+  "min_samples_leaf": 4
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "GradientBoosting",
+ "crop": "Rice, paddy",
+ "seconds": 291
+}

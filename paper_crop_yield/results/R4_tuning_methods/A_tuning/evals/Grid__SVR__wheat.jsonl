@@ -1,0 +1,48 @@
+{"key": "0", "value": 2.192253840063155, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 0.1, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "1", "value": 1.2238613304575892, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 0.1, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "2", "value": 0.946822793636879, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 1.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "3", "value": 1.0136220105721416, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 1.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "4", "value": 0.9700407696109065, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 10.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "5", "value": 1.1348297554299385, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 10.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "6", "value": 0.9920174496796325, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 100.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "7", "value": 1.3093012082922981, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 100.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "8", "value": 0.9591886955379604, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 0.1, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "9", "value": 0.9531904072849926, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 0.1, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "10", "value": 1.005513023115633, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 1.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "11", "value": 1.0126058093062604, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 1.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "12", "value": 1.034709912162159, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 10.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "13", "value": 1.1037314485587981, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 10.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "14", "value": 0.9786573805927506, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 100.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.0}
+{"key": "15", "value": 1.53220664540745, "params": {"pool": "med_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 100.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.0}
+{"key": "16", "value": 0.9320353575489416, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 0.1, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.1}
+{"key": "17", "value": 0.9403925589766895, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 0.1, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.1}
+{"key": "18", "value": 0.9158410659346589, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 1.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.1}
+{"key": "19", "value": 0.9024006117634299, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 1.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.1}
+{"key": "20", "value": 0.9072034863746504, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 10.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.1}
+{"key": "21", "value": 0.9612118105000171, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 10.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.1}
+{"key": "22", "value": 0.9055994897631979, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 100.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.2}
+{"key": "23", "value": 1.0332404911441027, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 100.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.6}
+{"key": "24", "value": 0.9224890119952677, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 0.1, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.1}
+{"key": "25", "value": 0.9054318003042867, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 0.1, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.1}
+{"key": "26", "value": 0.9061037290039983, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 1.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.1}
+{"key": "27", "value": 0.8866551870273808, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 1.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.1}
+{"key": "28", "value": 0.8982415172149076, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 10.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.1}
+{"key": "29", "value": 0.9928939378839681, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 10.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.2}
+{"key": "30", "value": 0.8879512152278972, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 100.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 0.2}
+{"key": "31", "value": 1.1526123960963073, "params": {"pool": "global_crop", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 100.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 0.9}
+{"key": "32", "value": 0.9166456777431393, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 0.1, "gamma": 0.01, "epsilon": 0.05}, "sec": 2.0}
+{"key": "33", "value": 0.9641956849678148, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 0.1, "gamma": 0.1, "epsilon": 0.05}, "sec": 1.8}
+{"key": "34", "value": 0.9038781684195167, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 1.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 1.7}
+{"key": "35", "value": 0.9566438958608401, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 1.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 2.1}
+{"key": "36", "value": 0.9111799988358624, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 10.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 2.4}
+{"key": "37", "value": 0.9592381665470469, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 10.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 5.1}
+{"key": "38", "value": 0.9085691733028316, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 100.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 6.1}
+{"key": "39", "value": 0.9750265667991291, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "level", "kernel": "rbf", "C": 100.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 22.6}
+{"key": "40", "value": 0.9277989473887012, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 0.1, "gamma": 0.01, "epsilon": 0.05}, "sec": 3.9}
+{"key": "41", "value": 0.9145697679462961, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 0.1, "gamma": 0.1, "epsilon": 0.05}, "sec": 3.9}
+{"key": "42", "value": 0.9128151739733359, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 1.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 4.0}
+{"key": "43", "value": 0.9136964944937586, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 1.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 4.4}
+{"key": "44", "value": 0.9047031747275118, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 10.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 4.7}
+{"key": "45", "value": 0.9550247986352821, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 10.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 9.0}
+{"key": "46", "value": 0.9116446750262758, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 100.0, "gamma": 0.01, "epsilon": 0.05}, "sec": 10.9}
+{"key": "47", "value": 1.1200020851384398, "params": {"pool": "global_all", "n_lags": 3, "covs": true, "target": "growth", "lam": 1.0, "kernel": "rbf", "C": 100.0, "gamma": 0.1, "epsilon": 0.05}, "sec": 52.8}

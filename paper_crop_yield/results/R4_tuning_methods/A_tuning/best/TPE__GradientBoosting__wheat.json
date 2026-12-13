@@ -1,0 +1,20 @@
+{
+ "value": 0.8599861331787864,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8601090736212672,
+  "n_estimators": 650,
+  "learning_rate": 0.016062752903776407,
+  "max_depth": 3,
+  "subsample": 0.9838937360759794,
+  "min_samples_leaf": 1
+ },
+ "n": 60,
+ "method": "TPE",
+ "model": "GradientBoosting",
+ "crop": "Wheat",
+ "seconds": 412
+}

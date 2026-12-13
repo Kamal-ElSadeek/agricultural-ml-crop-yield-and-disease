@@ -1,0 +1,48 @@
+{
+ "python": "3.8.0",
+ "numpy": "1.23.5",
+ "pandas": "2.0.3",
+ "sklearn": "1.3.2",
+ "xgboost": "2.1.4",
+ "lightgbm": "4.6.0",
+ "optuna": "4.5.0",
+ "cmaes": "0.12.0",
+ "statsmodels": "0.14.1",
+ "platform": "Windows-10-10.0.26100-SP0",
+ "stages": [
+  "A",
+  "L",
+  "B",
+  "C"
+ ],
+ "methods": [
+  "Grid",
+  "Random",
+  "TPE",
+  "GP-BO",
+  "Hyperband",
+  "GA",
+  "PSO",
+  "DE",
+  "CMA-ES"
+ ],
+ "quick": false,
+ "seeds": [
+  17,
+  42,
+  1337
+ ],
+ "evals": 60,
+ "long_evals": 300,
+ "checkpoints": [
+  30,
+  60,
+  100,
+  150,
+  200,
+  300
+ ],
+ "root": "C:\\Users\\Kamal\\Downloads\\Farm research\\Paper1_Yield_Project",
+ "started": "2026-12-11 20:57",
+ "finished": "2026-12-11 23:53"
+}

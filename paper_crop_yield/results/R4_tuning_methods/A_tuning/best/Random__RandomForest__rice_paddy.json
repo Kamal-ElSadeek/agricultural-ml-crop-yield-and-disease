@@ -1,0 +1,18 @@
+{
+ "value": 0.89789740899311,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 500,
+  "max_depth": 8,
+  "min_samples_leaf": 7,
+  "max_features": "all"
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "RandomForest",
+ "crop": "Rice, paddy",
+ "seconds": 207
+}

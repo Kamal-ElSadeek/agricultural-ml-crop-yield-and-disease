@@ -1,0 +1,23 @@
+{
+ "value": 0.9312054492097676,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 1.0,
+  "n_estimators": 300,
+  "learning_rate": 0.03,
+  "max_depth": 3,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "min_child_weight": 1,
+  "reg_lambda": 1.0,
+  "reg_alpha": 0.001
+ },
+ "n": 48,
+ "method": "Grid",
+ "model": "XGBoost",
+ "crop": "Wheat",
+ "seconds": 39
+}

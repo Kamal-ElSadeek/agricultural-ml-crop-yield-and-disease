@@ -1,0 +1,18 @@
+{
+ "value": 0.8942749369931063,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 500,
+  "max_depth": 20,
+  "min_samples_leaf": 1,
+  "max_features": "half"
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "ExtraTrees",
+ "crop": "Wheat",
+ "seconds": 119
+}

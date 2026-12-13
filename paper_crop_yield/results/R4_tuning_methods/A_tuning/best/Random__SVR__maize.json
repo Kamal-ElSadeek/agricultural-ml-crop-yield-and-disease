@@ -1,0 +1,19 @@
+{
+ "value": 0.8864948108745354,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.9310239524949125,
+  "C": 876.2483388681701,
+  "epsilon": 0.738411343162704,
+  "kernel": "linear",
+  "gamma": 0.010791510645920436
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "SVR",
+ "crop": "Maize",
+ "seconds": 5004
+}

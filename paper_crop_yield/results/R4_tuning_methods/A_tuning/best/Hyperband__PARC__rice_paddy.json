@@ -1,0 +1,16 @@
+{
+ "value": 0.9326398862745603,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "lam": 0.8438626421168804,
+  "learner": "ridge",
+  "alpha": 2.5757975117794167
+ },
+ "n": 44,
+ "method": "Hyperband",
+ "model": "PARC",
+ "crop": "Rice, paddy",
+ "seconds": 28
+}

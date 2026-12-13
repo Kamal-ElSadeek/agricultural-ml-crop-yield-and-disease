@@ -1,0 +1,22 @@
+{
+ "value": 0.841482821645304,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": true,
+  "lam": 0.6017091247746347,
+  "learner": "lightgbm",
+  "n_estimators": 850,
+  "learning_rate": 0.00838920237493837,
+  "num_leaves": 5,
+  "min_child_samples": 50,
+  "feature_fraction": 0.6361420306279002,
+  "bagging_fraction": 0.7068619502365382,
+  "lambda_l2": 0.06673233718578374
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "PARC",
+ "crop": "Wheat",
+ "seconds": 16
+}

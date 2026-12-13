@@ -1,0 +1,19 @@
+{
+ "value": 0.7969130327002315,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 2,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.581915341402744,
+  "C": 87.13723328789074,
+  "epsilon": 0.0652305078511566,
+  "kernel": "rbf",
+  "gamma": 0.7754436214113243
+ },
+ "n": 42,
+ "method": "Hyperband",
+ "model": "SVR",
+ "crop": "Maize",
+ "seconds": 4799
+}

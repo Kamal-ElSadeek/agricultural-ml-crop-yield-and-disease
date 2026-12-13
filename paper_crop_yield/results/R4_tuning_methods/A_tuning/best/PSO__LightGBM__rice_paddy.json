@@ -1,0 +1,21 @@
+{
+ "value": 0.8753655081756061,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 800,
+  "learning_rate": 0.08162373255169211,
+  "num_leaves": 34,
+  "min_child_samples": 15,
+  "feature_fraction": 0.5993166955916706,
+  "bagging_fraction": 0.8624723867057866,
+  "lambda_l2": 0.0038532032561720583
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "LightGBM",
+ "crop": "Rice, paddy",
+ "seconds": 81
+}

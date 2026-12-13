@@ -1,0 +1,18 @@
+{
+ "value": 0.9043440581688875,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "C": 0.20993193883142675,
+  "epsilon": 0.006067738140370661,
+  "kernel": "linear",
+  "gamma": 0.00020922103753908398
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "SVR",
+ "crop": "Wheat",
+ "seconds": 533
+}

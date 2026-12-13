@@ -1,0 +1,19 @@
+{
+ "value": 0.8461686563526736,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 1.0,
+  "kernel": "rbf",
+  "C": 100.0,
+  "gamma": 0.01,
+  "epsilon": 0.05
+ },
+ "n": 48,
+ "method": "Grid",
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "seconds": 141
+}

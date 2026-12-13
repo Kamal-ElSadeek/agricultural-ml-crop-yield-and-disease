@@ -1,0 +1,22 @@
+{
+ "value": 0.9010492965981944,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "lam": 1.0,
+  "learner": "lightgbm",
+  "n_estimators": 300,
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "min_child_samples": 20,
+  "feature_fraction": 0.8,
+  "bagging_fraction": 0.8,
+  "lambda_l2": 0.001
+ },
+ "n": 48,
+ "method": "Grid",
+ "model": "PARC",
+ "crop": "Rice, paddy",
+ "seconds": 9
+}

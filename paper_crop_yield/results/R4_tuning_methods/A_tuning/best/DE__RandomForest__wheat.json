@@ -1,0 +1,19 @@
+{
+ "value": 0.8848775264829141,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6982347015502843,
+  "n_estimators": 800,
+  "max_depth": 3,
+  "min_samples_leaf": 1,
+  "max_features": "all"
+ },
+ "n": 60,
+ "method": "DE",
+ "model": "RandomForest",
+ "crop": "Wheat",
+ "seconds": 387
+}

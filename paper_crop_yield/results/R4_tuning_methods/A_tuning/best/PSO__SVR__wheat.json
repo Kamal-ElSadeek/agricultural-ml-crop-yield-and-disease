@@ -1,0 +1,19 @@
+{
+ "value": 0.8761504397681977,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.66958609418629,
+  "C": 8.974242762586154,
+  "epsilon": 0.018187255699490687,
+  "kernel": "rbf",
+  "gamma": 0.011080935134235309
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "SVR",
+ "crop": "Wheat",
+ "seconds": 338
+}

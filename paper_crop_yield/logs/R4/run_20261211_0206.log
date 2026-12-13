@@ -1,0 +1,281 @@
+[02:06:21] ===== notebook start, attempt 1 (finished work is reused) =====
+[02:06:21] {"python": "3.8.0", "numpy": "1.23.5", "pandas": "2.0.3", "sklearn": "1.3.2", "xgboost": "2.1.4", "lightgbm": "4.6.0", "optuna": "4.5.0", "cmaes": "0.12.0", "statsmodels": "0.14.1", "platform": "Windows-10-10.0.26100-SP0", "stages": ["A", "L", "B", "C"], "methods": ["Grid", "Random", "TPE", "GP-BO", "Hyperband", "GA", "PSO", "DE", "CMA-ES"], "quick": false, "seeds": [17, 42, 1337], "evals": 60, "long_evals": 300, "checkpoints": [30, 60, 100, 150, 200, 300], "root": "C:\\Users\\Kamal\\Downloads\\Farm research\\Paper1_Yield_Project", "started": "2026-12-11 02:06"}
+[02:06:21] Wheat       : test 45 country-years 2011-2013, train 194 rows
+[02:06:21] Maize       : test 42 country-years 2011-2013, train 180 rows
+[02:06:21] Rice, paddy : test 24 country-years 2011-2013, train 113 rows
+[02:06:23] ===== stage A =====
+[02:07:13] [A] GP-BO     XGBoost          Wheat       : inner ratio 0.878 after 60 evaluations (48 s)
+[02:08:30] [A] GP-BO     XGBoost          Maize       : inner ratio 0.762 after 60 evaluations (76 s)
+[02:09:33] [A] GP-BO     XGBoost          Rice, paddy : inner ratio 0.917 after 60 evaluations (63 s)
+[02:10:47] [A] GP-BO     LightGBM         Wheat       : inner ratio 0.874 after 60 evaluations (73 s)
+[02:11:31] [A] GP-BO     LightGBM         Maize       : inner ratio 0.822 after 60 evaluations (44 s)
+[02:12:33] [A] GP-BO     LightGBM         Rice, paddy : inner ratio 0.869 after 60 evaluations (62 s)
+[02:47:45] [A] GP-BO     SVR              Wheat       : inner ratio 0.902 after 60 evaluations (2110 s)
+[03:05:20] [A] GP-BO     SVR              Maize       : inner ratio 0.876 after 60 evaluations (1055 s)
+[03:45:36] [A] GP-BO     SVR              Rice, paddy : inner ratio 0.892 after 60 evaluations (2416 s)
+[03:46:45] [A] GP-BO     PARC             Wheat       : inner ratio 0.869 after 60 evaluations (33 s)
+[03:47:49] [A] GP-BO     PARC             Maize       : inner ratio 0.774 after 60 evaluations (64 s)
+[03:48:07] [A] GP-BO     PARC             Rice, paddy : inner ratio 0.927 after 60 evaluations (17 s)
+[03:52:03] [A] Hyperband RandomForest     Wheat       : inner ratio 0.890 after 45 evaluations (236 s)
+[03:55:53] [A] Hyperband RandomForest     Maize       : inner ratio 0.849 after 42 evaluations (227 s)
+[03:59:48] [A] Hyperband RandomForest     Rice, paddy : inner ratio 0.898 after 44 evaluations (232 s)
+[04:01:50] [A] Hyperband ExtraTrees       Wheat       : inner ratio 0.899 after 45 evaluations (116 s)
+[04:03:55] [A] Hyperband ExtraTrees       Maize       : inner ratio 0.894 after 45 evaluations (122 s)
+[04:06:05] [A] Hyperband ExtraTrees       Rice, paddy : inner ratio 0.841 after 42 evaluations (127 s)
+[04:17:47] [A] Hyperband GradientBoosting Wheat       : inner ratio 0.899 after 37 evaluations (699 s)
+[04:30:43] [A] Hyperband GradientBoosting Maize       : inner ratio 0.806 after 40 evaluations (769 s)
+[04:43:55] [A] Hyperband GradientBoosting Rice, paddy : inner ratio 0.861 after 44 evaluations (754 s)
+[04:45:39] [A] Hyperband XGBoost          Wheat       : inner ratio 0.884 after 40 evaluations (57 s)
+[04:46:41] [A] Hyperband XGBoost          Maize       : inner ratio 0.892 after 42 evaluations (62 s)
+[04:47:41] [A] Hyperband XGBoost          Rice, paddy : inner ratio 0.883 after 41 evaluations (59 s)
+[04:48:38] [A] Hyperband LightGBM         Wheat       : inner ratio 0.914 after 50 evaluations (56 s)
+[04:49:38] [A] Hyperband LightGBM         Maize       : inner ratio 0.826 after 41 evaluations (59 s)
+[04:50:31] [A] Hyperband LightGBM         Rice, paddy : inner ratio 0.905 after 43 evaluations (52 s)
+[06:12:55] [A] Hyperband SVR              Wheat       : inner ratio 0.904 after 46 evaluations (4943 s)
+[07:32:54] [A] Hyperband SVR              Maize       : inner ratio 0.797 after 42 evaluations (4799 s)
+[12:52:05] [A] Hyperband SVR              Rice, paddy : inner ratio 0.891 after 44 evaluations (19150 s)
+[12:52:32] [A] Hyperband PARC             Wheat       : inner ratio 0.914 after 40 evaluations (28 s)
+[12:53:00] [A] Hyperband PARC             Maize       : inner ratio 0.888 after 43 evaluations (28 s)
+[12:53:28] [A] Hyperband PARC             Rice, paddy : inner ratio 0.933 after 44 evaluations (28 s)
+[12:56:15] [A] GA        RandomForest     Wheat       : inner ratio 0.896 after 60 evaluations (166 s)
+[13:00:15] [A] GA        RandomForest     Maize       : inner ratio 0.820 after 60 evaluations (239 s)
+[13:05:37] [A] GA        RandomForest     Rice, paddy : inner ratio 0.898 after 60 evaluations (319 s)
+[13:07:42] [A] GA        ExtraTrees       Wheat       : inner ratio 0.901 after 60 evaluations (121 s)
+[13:09:43] [A] GA        ExtraTrees       Maize       : inner ratio 0.842 after 60 evaluations (121 s)
+[13:11:40] [A] GA        ExtraTrees       Rice, paddy : inner ratio 0.898 after 60 evaluations (115 s)
+[13:19:19] [A] GA        GradientBoosting Wheat       : inner ratio 0.848 after 60 evaluations (457 s)
+[13:34:23] [A] GA        GradientBoosting Maize       : inner ratio 0.839 after 60 evaluations (894 s)
+[13:44:43] [A] GA        GradientBoosting Rice, paddy : inner ratio 0.892 after 60 evaluations (578 s)
+[13:45:22] [A] GA        XGBoost          Wheat       : inner ratio 0.892 after 60 evaluations (39 s)
+[13:46:00] [A] GA        XGBoost          Maize       : inner ratio 0.842 after 60 evaluations (37 s)
+[13:46:40] [A] GA        XGBoost          Rice, paddy : inner ratio 0.874 after 60 evaluations (40 s)
+[13:47:13] [A] GA        LightGBM         Wheat       : inner ratio 0.872 after 60 evaluations (33 s)
+[13:47:53] [A] GA        LightGBM         Maize       : inner ratio 0.789 after 60 evaluations (39 s)
+[13:48:39] [A] GA        LightGBM         Rice, paddy : inner ratio 0.902 after 60 evaluations (46 s)
+[13:57:32] [A] GA        SVR              Wheat       : inner ratio 0.904 after 60 evaluations (533 s)
+[14:21:50] [A] GA        SVR              Maize       : inner ratio 0.885 after 60 evaluations (1458 s)
+[14:34:42] [A] GA        SVR              Rice, paddy : inner ratio 0.878 after 60 evaluations (757 s)
+[14:35:14] [A] GA        PARC             Wheat       : inner ratio 0.852 after 60 evaluations (26 s)
+[14:35:48] [A] GA        PARC             Maize       : inner ratio 0.873 after 60 evaluations (34 s)
+[14:36:19] [A] GA        PARC             Rice, paddy : inner ratio 0.902 after 60 evaluations (31 s)
+[14:43:56] [A] PSO       RandomForest     Wheat       : inner ratio 0.891 after 60 evaluations (456 s)
+[14:49:40] [A] PSO       RandomForest     Maize       : inner ratio 0.802 after 60 evaluations (338 s)
+[15:01:30] [A] PSO       RandomForest     Rice, paddy : inner ratio 0.891 after 60 evaluations (703 s)
+[15:04:38] [A] PSO       ExtraTrees       Wheat       : inner ratio 0.892 after 60 evaluations (175 s)
+[15:08:17] [A] PSO       ExtraTrees       Maize       : inner ratio 0.836 after 60 evaluations (215 s)
+[15:11:09] [A] PSO       ExtraTrees       Rice, paddy : inner ratio 0.830 after 60 evaluations (170 s)
+[15:18:23] [A] PSO       GradientBoosting Wheat       : inner ratio 0.868 after 60 evaluations (431 s)
+[15:27:41] [A] PSO       GradientBoosting Maize       : inner ratio 0.794 after 60 evaluations (556 s)
+[15:32:42] [A] PSO       GradientBoosting Rice, paddy : inner ratio 0.892 after 60 evaluations (291 s)
+[15:33:16] [A] PSO       XGBoost          Wheat       : inner ratio 0.863 after 60 evaluations (31 s)
+[15:33:39] [A] PSO       XGBoost          Maize       : inner ratio 0.910 after 60 evaluations (22 s)
+[15:34:00] [A] PSO       XGBoost          Rice, paddy : inner ratio 0.866 after 60 evaluations (21 s)
+[15:34:30] [A] PSO       LightGBM         Wheat       : inner ratio 0.912 after 60 evaluations (30 s)
+[15:34:52] [A] PSO       LightGBM         Maize       : inner ratio 0.832 after 60 evaluations (21 s)
+[15:36:13] [A] PSO       LightGBM         Rice, paddy : inner ratio 0.875 after 60 evaluations (81 s)
+[15:41:53] [A] PSO       SVR              Wheat       : inner ratio 0.876 after 60 evaluations (338 s)
+[15:48:18] [A] PSO       SVR              Maize       : inner ratio 0.844 after 60 evaluations (384 s)
+[15:50:39] [A] PSO       SVR              Rice, paddy : inner ratio 0.889 after 60 evaluations (141 s)
+[15:50:55] [A] PSO       PARC             Wheat       : inner ratio 0.841 after 60 evaluations (16 s)
+[15:51:17] [A] PSO       PARC             Maize       : inner ratio 0.767 after 60 evaluations (22 s)
+[15:51:22] [A] PSO       PARC             Rice, paddy : inner ratio 0.927 after 60 evaluations (4 s)
+[15:57:49] [A] DE        RandomForest     Wheat       : inner ratio 0.885 after 60 evaluations (387 s)
+[16:05:55] [A] DE        RandomForest     Maize       : inner ratio 0.918 after 60 evaluations (483 s)
+[16:13:30] [A] DE        RandomForest     Rice, paddy : inner ratio 0.915 after 60 evaluations (448 s)
+[16:16:20] [A] DE        ExtraTrees       Wheat       : inner ratio 0.890 after 60 evaluations (123 s)
+[16:18:21] [A] DE        ExtraTrees       Maize       : inner ratio 0.878 after 60 evaluations (118 s)
+[16:20:46] [A] DE        ExtraTrees       Rice, paddy : inner ratio 0.859 after 60 evaluations (139 s)
+[16:24:19] [A] DE        GradientBoosting Wheat       : inner ratio 0.866 after 60 evaluations (211 s)
+[16:31:27] [A] DE        GradientBoosting Maize       : inner ratio 0.819 after 60 evaluations (428 s)
+[16:44:49] [A] DE        GradientBoosting Rice, paddy : inner ratio 0.908 after 60 evaluations (786 s)
+[16:46:42] [A] DE        XGBoost          Wheat       : inner ratio 0.870 after 60 evaluations (31 s)
+[16:47:11] [A] DE        XGBoost          Maize       : inner ratio 0.932 after 60 evaluations (29 s)
+[16:47:39] [A] DE        XGBoost          Rice, paddy : inner ratio 0.859 after 60 evaluations (27 s)
+[16:48:16] [A] DE        LightGBM         Wheat       : inner ratio 0.945 after 60 evaluations (37 s)
+[16:48:47] [A] DE        LightGBM         Maize       : inner ratio 0.824 after 60 evaluations (30 s)
+[16:49:31] [A] DE        LightGBM         Rice, paddy : inner ratio 0.905 after 60 evaluations (44 s)
+[16:55:31] [A] DE        SVR              Wheat       : inner ratio 0.903 after 60 evaluations (360 s)
+[16:57:52] [A] DE        SVR              Maize       : inner ratio 0.847 after 60 evaluations (137 s)
+[17:00:34] [A] DE        SVR              Rice, paddy : inner ratio 0.918 after 60 evaluations (161 s)
+[17:00:56] [A] DE        PARC             Wheat       : inner ratio 0.883 after 60 evaluations (22 s)
+[17:01:22] [A] DE        PARC             Maize       : inner ratio 0.881 after 60 evaluations (26 s)
+[17:01:38] [A] DE        PARC             Rice, paddy : inner ratio 0.928 after 60 evaluations (16 s)
+[17:05:13] [A] CMA-ES    RandomForest     Wheat       : inner ratio 0.889 after 60 evaluations (214 s)
+[17:09:38] [A] CMA-ES    RandomForest     Maize       : inner ratio 0.852 after 60 evaluations (263 s)
+[17:17:04] [A] CMA-ES    RandomForest     Rice, paddy : inner ratio 0.907 after 60 evaluations (443 s)
+[17:19:29] [A] CMA-ES    ExtraTrees       Wheat       : inner ratio 0.894 after 60 evaluations (119 s)
+[17:21:14] [A] CMA-ES    ExtraTrees       Maize       : inner ratio 0.857 after 60 evaluations (102 s)
+[17:23:02] [A] CMA-ES    ExtraTrees       Rice, paddy : inner ratio 0.933 after 60 evaluations (106 s)
+[17:26:41] [A] CMA-ES    GradientBoosting Wheat       : inner ratio 0.880 after 60 evaluations (216 s)
+[17:43:20] [A] CMA-ES    GradientBoosting Maize       : inner ratio 0.714 after 60 evaluations (998 s)
+[18:03:32] [A] CMA-ES    GradientBoosting Rice, paddy : inner ratio 0.867 after 60 evaluations (1190 s)
+[18:04:12] [A] CMA-ES    XGBoost          Wheat       : inner ratio 0.901 after 60 evaluations (39 s)
+[18:04:40] [A] CMA-ES    XGBoost          Maize       : inner ratio 0.852 after 60 evaluations (27 s)
+[18:05:27] [A] CMA-ES    XGBoost          Rice, paddy : inner ratio 0.802 after 60 evaluations (46 s)
+[18:06:13] [A] CMA-ES    LightGBM         Wheat       : inner ratio 0.896 after 60 evaluations (46 s)
+[18:07:06] [A] CMA-ES    LightGBM         Maize       : inner ratio 0.789 after 60 evaluations (52 s)
+[18:08:19] [A] CMA-ES    LightGBM         Rice, paddy : inner ratio 0.840 after 60 evaluations (71 s)
+[18:25:39] [A] CMA-ES    SVR              Wheat       : inner ratio 0.886 after 60 evaluations (1038 s)
+[18:29:41] [A] CMA-ES    SVR              Maize       : inner ratio 0.802 after 60 evaluations (239 s)
+[18:33:24] [A] CMA-ES    SVR              Rice, paddy : inner ratio 0.877 after 60 evaluations (224 s)
+[18:33:41] [A] CMA-ES    PARC             Wheat       : inner ratio 0.886 after 60 evaluations (17 s)
+[18:33:59] [A] CMA-ES    PARC             Maize       : inner ratio 0.880 after 60 evaluations (17 s)
+[18:34:10] [A] CMA-ES    PARC             Rice, paddy : inner ratio 0.908 after 60 evaluations (10 s)
+[18:34:11] ===== stage A finished in 987.8 min =====
+[18:35:25] # Paper 1 R4 - do other tuning methods beat persistence?
+
+generated 2026-12-11 18:35
+
+Ratio = RMSE / RMSE of the reference on the test keys 2011-2013; below 1 is better. 'both' = the country-year and the country
+bootstrap intervals both lie below 1. DT = damped trend (uses only the yield series).
+
+## Wheat
+
+damped trend vs persistence: 0.796 [0.66, 1.00]
+
+Test ratio to persistence (* = both intervals below 1):
+
+| model            | Grid   | Random   | TPE    | GP-BO   | Hyperband   | GA     | PSO    | DE     | CMA-ES   |
+|:-----------------|:-------|:---------|:-------|:--------|:------------|:-------|:-------|:-------|:---------|
+| ExtraTrees       | 0.786  | 0.781*   | 0.792* | 0.891   | 0.781*      | 0.855* | 0.787  | 0.791  | 0.773*   |
+| GradientBoosting | 0.836* | 0.838*   | 0.82*  | 0.847*  | 0.838*      | 0.816* | 0.838* | 1.055  | 1.131    |
+| LightGBM         | 0.847* | 0.821*   | 0.956  | 0.801   | 0.821*      | 0.94   | 0.786  | 0.878* | 0.897    |
+| PARC             | 0.879* | 1.01     | 0.819* | 0.794*  | 1.01        | 0.932  | 0.954  | 0.918  | 0.803*   |
+| RandomForest     | 0.852* | 0.854*   | 0.853  | 0.871   | 0.854*      | 0.816* | 0.901  | 1.074  | 0.835*   |
+| SVR              | 0.777  | 0.788    | 0.755* | 0.779   | 0.788       | 0.785* | 0.812* | 0.775* | 0.803*   |
+| XGBoost          | 0.846* | 0.984    | 0.827* | 0.844   | 0.984       | 0.824  | 0.828* | 0.889  | 0.82*    |
+
+- combinations that beat persistence (both intervals): 34 of 63
+- combinations that beat damped trend (both intervals): 0 of 63
+
+Selected best per method (lowest inner ratio across models):
+
+| method    | model            |   inner |   ratio |   lo_key |   hi_key |   lo_country |   hi_country | beats_persistence   |   ratio_vs_DT | beats_DT   |
+|:----------|:-----------------|--------:|--------:|---------:|---------:|-------------:|-------------:|:--------------------|--------------:|:-----------|
+| Grid      | SVR              |   0.887 |   0.777 |    0.616 |    1.016 |        0.61  |        1.003 | False               |         0.976 | False      |
+| Random    | XGBoost          |   0.884 |   0.984 |    0.883 |    1.173 |        0.899 |        1.163 | False               |         1.236 | False      |
+| TPE       | LightGBM         |   0.829 |   0.956 |    0.828 |    1.192 |        0.843 |        1.16  | False               |         1.201 | False      |
+| GP-BO     | PARC             |   0.869 |   0.794 |    0.681 |    0.96  |        0.723 |        0.919 | True                |         0.998 | False      |
+| Hyperband | XGBoost          |   0.884 |   0.984 |    0.883 |    1.173 |        0.899 |        1.163 | False               |         1.236 | False      |
+| GA        | GradientBoosting |   0.848 |   0.816 |    0.719 |    0.971 |        0.72  |        0.936 | True                |         1.025 | False      |
+| PSO       | PARC             |   0.841 |   0.954 |    0.869 |    1.117 |        0.903 |        1.037 | False               |         1.199 | False      |
+| DE        | GradientBoosting |   0.866 |   1.055 |    0.934 |    1.301 |        0.944 |        1.313 | False               |         1.325 | False      |
+| CMA-ES    | GradientBoosting |   0.88  |   1.131 |    0.917 |    1.537 |        0.949 |        1.536 | False               |         1.42  | False      |
+
+- **overall selected best** (lowest inner ratio of all): TPE LightGBM, test ratio 0.956 [0.83, 1.19] / [0.84, 1.16] -> beats persistence: False; vs damped trend 1.201, beats DT: False
+- oracle best (chosen on the test set, optimistic): TPE SVR, test ratio 0.755 [0.61, 0.95] / [0.61, 0.94]
+
+R3 reference (same models):
+
+source            R3 TPE + median pruning  R3 untuned (defaults)
+model                                                           
+ExtraTrees                          0.821                  0.945
+GradientBoosting                    0.820                  0.928
+LightGBM                            0.956                    NaN
+PARC                                0.819                    NaN
+RandomForest                        0.853                  0.789
+SVR                                 0.755                  0.856
+XGBoost                             0.827                  0.847
+
+## Maize
+
+damped trend vs persistence: 0.973 [0.85, 1.07]
+
+Test ratio to persistence (* = both intervals below 1):
+
+| model            |   Grid |   Random |   TPE |   GP-BO |   Hyperband |    GA |   PSO |    DE |   CMA-ES |
+|:-----------------|-------:|---------:|------:|--------:|------------:|------:|------:|------:|---------:|
+| ExtraTrees       |  1.139 |    0.995 | 1.08  |   1.104 |       0.995 | 1.017 | 1.117 | 0.994 |    1.035 |
+| GradientBoosting |  1.123 |    1.02  | 1.052 |   1.02  |       1.02  | 0.985 | 1.067 | 1.083 |    1.276 |
+| LightGBM         |  1.162 |    1.038 | 1.053 |   0.971 |       1.038 | 1.124 | 1.336 | 1.077 |    1.153 |
+| PARC             |  1.052 |    1.044 | 1.016 |   1.282 |       1.044 | 1.01  | 1.183 | 1.093 |    1.092 |
+| RandomForest     |  1.197 |    1.005 | 1.194 |   1.159 |       1.005 | 1.027 | 1.163 | 1.024 |    1.016 |
+| SVR              |  1.08  |    1.038 | 0.985 |   1.067 |       1.029 | 1.033 | 1.092 | 1.064 |    1.017 |
+| XGBoost          |  1.105 |    1.319 | 0.987 |   1.067 |       1.319 | 0.991 | 0.988 | 0.965 |    1.227 |
+
+- combinations that beat persistence (both intervals): 0 of 63
+- combinations that beat damped trend (both intervals): 0 of 63
+
+Selected best per method (lowest inner ratio across models):
+
+| method    | model            |   inner |   ratio |   lo_key |   hi_key |   lo_country |   hi_country | beats_persistence   |   ratio_vs_DT | beats_DT   |
+|:----------|:-----------------|--------:|--------:|---------:|---------:|-------------:|-------------:|:--------------------|--------------:|:-----------|
+| Grid      | GradientBoosting |   0.777 |   1.123 |    0.937 |    1.322 |        0.997 |        1.267 | False               |         1.154 | False      |
+| Random    | GradientBoosting |   0.806 |   1.02  |    0.861 |    1.164 |        0.925 |        1.141 | False               |         1.049 | False      |
+| TPE       | GradientBoosting |   0.688 |   1.052 |    0.823 |    1.276 |        0.882 |        1.237 | False               |         1.082 | False      |
+| GP-BO     | GradientBoosting |   0.755 |   1.02  |    0.825 |    1.221 |        0.873 |        1.164 | False               |         1.049 | False      |
+| Hyperband | SVR              |   0.797 |   1.029 |    0.87  |    1.19  |        0.92  |        1.141 | False               |         1.057 | False      |
+| GA        | LightGBM         |   0.789 |   1.124 |    0.832 |    1.415 |        0.864 |        1.34  | False               |         1.156 | False      |
+| PSO       | PARC             |   0.767 |   1.183 |    0.945 |    1.443 |        1.042 |        1.343 | False               |         1.216 | False      |
+| DE        | GradientBoosting |   0.819 |   1.083 |    0.943 |    1.24  |        0.999 |        1.199 | False               |         1.114 | False      |
+| CMA-ES    | GradientBoosting |   0.714 |   1.276 |    0.994 |    1.57  |        1.109 |        1.451 | False               |         1.311 | False      |
+
+- **overall selected best** (lowest inner ratio of all): TPE GradientBoosting, test ratio 1.052 [0.82, 1.28] / [0.88, 1.24] -> beats persistence: False; vs damped trend 1.082, beats DT: False
+- oracle best (chosen on the test set, optimistic): DE XGBoost, test ratio 0.965 [0.93, 1.00] / [0.95, 0.99]
+
+R3 reference (same models):
+
+source            R3 TPE + median pruning  R3 untuned (defaults)
+model                                                           
+ExtraTrees                          1.080                  0.934
+GradientBoosting                    1.052                  1.146
+LightGBM                            1.053                    NaN
+PARC                                1.016                    NaN
+RandomForest                        1.194                  1.113
+SVR                                 0.985                  1.035
+XGBoost                             0.987                  1.130
+
+## Rice, paddy
+
+damped trend vs persistence: 0.949 [0.77, 1.07]
+
+Test ratio to persistence (* = both intervals below 1):
+
+| model            | Grid   |   Random | TPE    | GP-BO   | Hyperband   | GA     | PSO    | DE     | CMA-ES   |
+|:-----------------|:-------|---------:|:-------|:--------|:------------|:-------|:-------|:-------|:---------|
+| ExtraTrees       | 0.835* |    0.85  | 0.859  | 0.842   | 0.85        | 0.839  | 0.873  | 0.835  | 0.856*   |
+| GradientBoosting | 0.752* |    0.927 | 1.031  | 1.037   | 0.927       | 0.989  | 0.916  | 0.856* | 0.992    |
+| LightGBM         | 0.839* |    1.028 | 0.872  | 0.941   | 0.797       | 0.833  | 0.945  | 1.011  | 0.952    |
+| PARC             | 0.794* |    0.968 | 1.003  | 0.896*  | 0.885*      | 0.799* | 0.897* | 0.898* | 0.827*   |
+| RandomForest     | 0.883* |    0.904 | 0.861  | 0.854   | 0.904       | 0.861  | 0.855  | 0.867* | 0.866*   |
+| SVR              | 0.977  |    0.893 | 0.867* | 0.871*  | 0.926       | 0.902* | 0.857* | 0.92   | 0.827    |
+| XGBoost          | 0.827* |    0.947 | 1.024  | 0.979   | 0.947       | 0.998  | 1.013  | 0.959  | 0.93     |
+
+- combinations that beat persistence (both intervals): 20 of 63
+- combinations that beat damped trend (both intervals): 0 of 63
+
+Selected best per method (lowest inner ratio across models):
+
+| method    | model      |   inner |   ratio |   lo_key |   hi_key |   lo_country |   hi_country | beats_persistence   |   ratio_vs_DT | beats_DT   |
+|:----------|:-----------|--------:|--------:|---------:|---------:|-------------:|-------------:|:--------------------|--------------:|:-----------|
+| Grid      | SVR        |   0.846 |   0.977 |    0.649 |    1.177 |        0.667 |        1.285 | False               |         1.029 | False      |
+| Random    | ExtraTrees |   0.841 |   0.85  |    0.676 |    1     |        0.715 |        1.044 | False               |         0.896 | False      |
+| TPE       | XGBoost    |   0.806 |   1.024 |    0.751 |    1.151 |        0.814 |        1.137 | False               |         1.08  | False      |
+| GP-BO     | ExtraTrees |   0.818 |   0.842 |    0.71  |    1.004 |        0.721 |        1.069 | False               |         0.888 | False      |
+| Hyperband | ExtraTrees |   0.841 |   0.85  |    0.676 |    1     |        0.715 |        1.044 | False               |         0.896 | False      |
+| GA        | XGBoost    |   0.874 |   0.998 |    0.735 |    1.126 |        0.828 |        1.102 | False               |         1.052 | False      |
+| PSO       | ExtraTrees |   0.83  |   0.873 |    0.718 |    1.089 |        0.736 |        1.16  | False               |         0.92  | False      |
+| DE        | ExtraTrees |   0.859 |   0.835 |    0.621 |    1.165 |        0.715 |        1.091 | False               |         0.88  | False      |
+| CMA-ES    | XGBoost    |   0.802 |   0.93  |    0.653 |    1.314 |        0.737 |        1.348 | False               |         0.98  | False      |
+
+- **overall selected best** (lowest inner ratio of all): CMA-ES XGBoost, test ratio 0.930 [0.65, 1.31] / [0.74, 1.35] -> beats persistence: False; vs damped trend 0.980, beats DT: False
+- oracle best (chosen on the test set, optimistic): Grid GradientBoosting, test ratio 0.752 [0.56, 0.91] / [0.60, 0.96]
+
+R3 reference (same models):
+
+source            R3 TPE + median pruning  R3 untuned (defaults)
+model                                                           
+ExtraTrees                          0.859                  0.841
+GradientBoosting                    1.031                  0.885
+LightGBM                            0.872                    NaN
+PARC                                1.003                    NaN
+RandomForest                        0.861                  0.890
+SVR                                 0.867                  0.833
+XGBoost                             1.024                  0.909
+
+[18:35:25] ===== stage L =====
+[18:37:39] [L] TPE     LightGBM         Wheat       : best inner 0.784 after 300 evaluations (134 s)
+[18:50:11] [L] GP-BO   LightGBM         Wheat       : best inner 0.812 after 300 evaluations (752 s)
+[18:53:49] [L] DE      LightGBM         Wheat       : best inner 0.871 after 300 evaluations (218 s)
+[18:56:55] [L] CMA-ES  LightGBM         Wheat       : best inner 0.857 after 300 evaluations (186 s)
+[19:22:53] [L] TPE     GradientBoosting Maize       : best inner 0.604 after 300 evaluations (1557 s)

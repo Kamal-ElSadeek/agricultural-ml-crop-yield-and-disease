@@ -1,0 +1,23 @@
+{
+ "value": 0.8519567789112618,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9880218085242529,
+  "n_estimators": 400,
+  "learning_rate": 0.03932672174625291,
+  "max_depth": 6,
+  "subsample": 0.8155673138870061,
+  "colsample_bytree": 0.7329252196477721,
+  "min_child_weight": 7,
+  "reg_lambda": 7.009868391190539,
+  "reg_alpha": 1.6676197613222978
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "XGBoost",
+ "crop": "Maize",
+ "seconds": 27
+}

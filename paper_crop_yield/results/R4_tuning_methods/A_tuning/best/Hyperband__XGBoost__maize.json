@@ -1,0 +1,23 @@
+{
+ "value": 0.8922951631042448,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9606445493063155,
+  "n_estimators": 900,
+  "learning_rate": 0.1419328471509189,
+  "max_depth": 3,
+  "subsample": 0.7945131633613899,
+  "colsample_bytree": 0.867575448531728,
+  "min_child_weight": 10,
+  "reg_lambda": 0.686244825306621,
+  "reg_alpha": 0.9290659404436018
+ },
+ "n": 42,
+ "method": "Hyperband",
+ "model": "XGBoost",
+ "crop": "Maize",
+ "seconds": 62
+}

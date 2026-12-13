@@ -1,0 +1,21 @@
+{
+ "value": 0.9074181678031361,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 100,
+  "learning_rate": 0.045951133388305206,
+  "num_leaves": 50,
+  "min_child_samples": 7,
+  "feature_fraction": 0.8648550851336096,
+  "bagging_fraction": 0.8331361250095128,
+  "lambda_l2": 0.0025362947752690167
+ },
+ "n": 60,
+ "method": "TPE",
+ "model": "LightGBM",
+ "crop": "Rice, paddy",
+ "seconds": 38
+}

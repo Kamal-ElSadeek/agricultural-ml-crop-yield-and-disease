@@ -1,0 +1,18 @@
+{
+ "value": 0.8407218652047285,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 2,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 600,
+  "max_depth": 0,
+  "min_samples_leaf": 7,
+  "max_features": "half"
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "ExtraTrees",
+ "crop": "Rice, paddy",
+ "seconds": 99
+}

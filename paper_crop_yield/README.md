@@ -13,18 +13,20 @@ Each run is one notebook plus a Windows runner (`.bat`) that executes it with `n
 | R1 | Unified benchmark: raw vs de-duplicated data, same test keys, 16 configurations, bootstrap intervals | `Paper1_R1_unified_benchmark.ipynb`, `run_paper1.bat` | `results/R1_benchmark/` | `Paper1_R1_unified_benchmark_all_20261114_1154.ipynb` |
 | R2 | Nested temporal tuning (Optuna TPE) of all models, PARC | `Paper1_R2_hpo.ipynb`, `run_hpo.bat` | `results/R2_tuning/` | `Paper1_R2_hpo_all_20261114_1308.ipynb` |
 | R3 | Checks: audit, calendar-year lags, re-implemented GNN-TST and TCN-TFT, tuning with calendar-year lags, rolling origin 2007–2013, country-level bootstrap | `Paper2_R3_revision.ipynb`, `run_paper2_r3.bat` | `results/R3_revision/` | `Paper2_R3_revision_all_20261203_0949_try1.ipynb` |
-| R4 | Tuning-method comparison: nine search methods at 60 evaluations, four extended to 300 | `Paper1_R4_tuning_methods.ipynb`, `run_paper1_r4.bat` | not run yet (`13_r4_outputs/`) | — |
+| R4 | Tuning-method comparison: nine search methods at 60 evaluations, four extended to 300, rolling origin of each method's selected model | `Paper1_R4_tuning_methods.ipynb`, `run_paper1_r4.bat` | `results/R4_tuning_methods/` | `Paper1_R4_tuning_methods_all_20261211_2057_try1.ipynb` |
 
 The R3 files carry the older project name ("Paper2"); the content is the same project.
 
 - `results/*/run_manifest.json`: run settings and package versions.
-- `results/R3_revision/ANSWERS.md` and `STATUS.md`: summary written by the R3 notebook at the end of the run.
+- `results/R3_revision/ANSWERS.md` and `STATUS.md`, `results/R4_tuning_methods/SUMMARY.md`: summaries written by the notebooks at the end of each run.
 - `results/*/studies/*.db`: Optuna studies (SQLite), with every trial.
 - `logs/`: runner logs.
 
 ## Analysis scripts
 
 `analysis/code/` holds the scripts that turn the saved predictions into the point gains, ratios and bootstrap intervals used in the tables (`boot.py`, `final_numbers.py`) and Fig. 3 (`fig3.py`). Their outputs are in `analysis/` (`T8_tuned_original.csv`, `T9_calendar_tuned.csv`, `T9_rolling.csv`, `R1_clean_boot.csv`, `R2_tuned_boot.csv`, `numbers.json`, `fig3_v4.png`). The input and output paths inside these scripts point to the authors' working folders; change them to the `results/` folders here.
+
+`analysis/R4/` holds the tests for the tuning-method comparison: `r4_stats.py` (model selected by each search method, ratios to persistence and damped trend, Diebold–Mariano and country-cluster tests with Holm adjustment over the nine methods), `r4_grid_tests.py` (all 63 method–model combinations per crop) and `fig5_budget.py` (ratio against search budget). Run them as `python r4_stats.py <R4 results folder> <output folder>`; their outputs are in `analysis/R4/out/`.
 
 ## Data
 

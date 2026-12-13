@@ -1,0 +1,22 @@
+{
+ "value": 0.8857939109096573,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "lam": 0.6499703749977228,
+  "learner": "lightgbm",
+  "n_estimators": 900,
+  "learning_rate": 0.0056943183128884125,
+  "num_leaves": 25,
+  "min_child_samples": 36,
+  "feature_fraction": 0.7206505762884108,
+  "bagging_fraction": 0.7786211403559222,
+  "lambda_l2": 0.05392512451572771
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "PARC",
+ "crop": "Wheat",
+ "seconds": 17
+}

@@ -1,0 +1,19 @@
+{
+ "value": 0.9150454716221017,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6774033554024296,
+  "n_estimators": 700,
+  "max_depth": 20,
+  "min_samples_leaf": 1,
+  "max_features": "all"
+ },
+ "n": 60,
+ "method": "DE",
+ "model": "RandomForest",
+ "crop": "Rice, paddy",
+ "seconds": 448
+}

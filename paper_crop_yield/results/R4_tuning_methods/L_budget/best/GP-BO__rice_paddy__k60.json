@@ -1,0 +1,22 @@
+{
+ "method": "GP-BO",
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "k": 60,
+ "value": 0.9165815094329068,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.4668992823412931,
+  "n_estimators": 900,
+  "learning_rate": 0.0056427720735431645,
+  "max_depth": 3,
+  "subsample": 0.8483594391218334,
+  "colsample_bytree": 0.8626463136535725,
+  "min_child_weight": 5,
+  "reg_lambda": 0.013692950722017871,
+  "reg_alpha": 0.16492394084071738
+ }
+}

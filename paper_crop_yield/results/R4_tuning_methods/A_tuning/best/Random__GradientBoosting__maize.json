@@ -1,0 +1,20 @@
+{
+ "value": 0.8061323600098339,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6091705003056093,
+  "n_estimators": 900,
+  "learning_rate": 0.18386629586638542,
+  "max_depth": 2,
+  "subsample": 0.6084238362237206,
+  "min_samples_leaf": 1
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "GradientBoosting",
+ "crop": "Maize",
+ "seconds": 675
+}

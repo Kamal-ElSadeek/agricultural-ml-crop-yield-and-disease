@@ -1,0 +1,19 @@
+{
+ "value": 0.9065176736840186,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.9329825715721087,
+  "n_estimators": 1000,
+  "max_depth": 8,
+  "min_samples_leaf": 3,
+  "max_features": "all"
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "RandomForest",
+ "crop": "Rice, paddy",
+ "seconds": 443
+}

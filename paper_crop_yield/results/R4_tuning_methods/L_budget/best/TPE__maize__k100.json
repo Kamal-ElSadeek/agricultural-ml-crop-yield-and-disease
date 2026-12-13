@@ -1,0 +1,19 @@
+{
+ "method": "TPE",
+ "model": "GradientBoosting",
+ "crop": "Maize",
+ "k": 100,
+ "value": 0.6883589327927541,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8428662376149989,
+  "n_estimators": 950,
+  "learning_rate": 0.05640345957207751,
+  "max_depth": 2,
+  "subsample": 0.520529778455899,
+  "min_samples_leaf": 10
+ }
+}

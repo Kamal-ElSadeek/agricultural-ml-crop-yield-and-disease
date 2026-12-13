@@ -1,0 +1,20 @@
+{
+ "value": 0.8803073927864199,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.8019615809497413,
+  "n_estimators": 600,
+  "learning_rate": 0.024039855885926862,
+  "max_depth": 2,
+  "subsample": 0.7455740607983466,
+  "min_samples_leaf": 1
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "GradientBoosting",
+ "crop": "Wheat",
+ "seconds": 216
+}

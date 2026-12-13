@@ -1,0 +1,19 @@
+{
+ "value": 0.8955147856368376,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.7712186912395066,
+  "n_estimators": 200,
+  "max_depth": 0,
+  "min_samples_leaf": 5,
+  "max_features": "half"
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "RandomForest",
+ "crop": "Wheat",
+ "seconds": 166
+}

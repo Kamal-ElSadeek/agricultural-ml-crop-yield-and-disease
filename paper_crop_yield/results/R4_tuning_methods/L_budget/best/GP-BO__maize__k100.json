@@ -1,0 +1,19 @@
+{
+ "method": "GP-BO",
+ "model": "GradientBoosting",
+ "crop": "Maize",
+ "k": 100,
+ "value": 0.5897216541693248,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 1.0,
+  "n_estimators": 250,
+  "learning_rate": 0.17944972608645376,
+  "max_depth": 2,
+  "subsample": 0.5112026595045673,
+  "min_samples_leaf": 10
+ }
+}

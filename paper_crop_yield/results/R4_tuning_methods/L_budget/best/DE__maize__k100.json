@@ -1,0 +1,19 @@
+{
+ "method": "DE",
+ "model": "GradientBoosting",
+ "crop": "Maize",
+ "k": 100,
+ "value": 0.8071271561909149,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 1.0,
+  "n_estimators": 900,
+  "learning_rate": 0.005000000000000002,
+  "max_depth": 3,
+  "subsample": 0.7958381113779613,
+  "min_samples_leaf": 2
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "value": 0.8872351619282924,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "n_estimators": 500,
+  "max_depth": 0,
+  "min_samples_leaf": 5,
+  "max_features": "half"
+ },
+ "n": 48,
+ "method": "Grid",
+ "model": "ExtraTrees",
+ "crop": "Wheat",
+ "seconds": 95
+}

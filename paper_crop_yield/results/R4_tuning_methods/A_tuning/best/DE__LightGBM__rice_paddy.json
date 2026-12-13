@@ -1,0 +1,21 @@
+{
+ "value": 0.9052411781373864,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": false,
+  "target": "level",
+  "n_estimators": 750,
+  "learning_rate": 0.006067129137000394,
+  "num_leaves": 26,
+  "min_child_samples": 5,
+  "feature_fraction": 0.5623619426348575,
+  "bagging_fraction": 1.0,
+  "lambda_l2": 0.0010000000000000002
+ },
+ "n": 60,
+ "method": "DE",
+ "model": "LightGBM",
+ "crop": "Rice, paddy",
+ "seconds": 44
+}

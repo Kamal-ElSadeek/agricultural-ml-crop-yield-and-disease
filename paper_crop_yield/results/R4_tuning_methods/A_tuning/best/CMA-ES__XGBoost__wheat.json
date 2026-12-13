@@ -1,0 +1,23 @@
+{
+ "value": 0.9014350283927414,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8076638778878136,
+  "n_estimators": 250,
+  "learning_rate": 0.07157043911667298,
+  "max_depth": 4,
+  "subsample": 0.7567355114306715,
+  "colsample_bytree": 0.6011823681469747,
+  "min_child_weight": 5,
+  "reg_lambda": 0.013885297887942648,
+  "reg_alpha": 0.343597228527083
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "XGBoost",
+ "crop": "Wheat",
+ "seconds": 39
+}

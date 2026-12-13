@@ -1,0 +1,23 @@
+{
+ "value": 0.8632768936983217,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.766340175665944,
+  "n_estimators": 750,
+  "learning_rate": 0.21007502777887574,
+  "max_depth": 4,
+  "subsample": 0.8533917825026369,
+  "colsample_bytree": 0.5,
+  "min_child_weight": 8,
+  "reg_lambda": 0.02216773115185182,
+  "reg_alpha": 3.4547260129019772
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "XGBoost",
+ "crop": "Wheat",
+ "seconds": 31
+}

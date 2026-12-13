@@ -1,0 +1,22 @@
+{
+ "method": "TPE",
+ "model": "XGBoost",
+ "crop": "Rice, paddy",
+ "k": 200,
+ "value": 0.7849166349203417,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6147977175817587,
+  "n_estimators": 250,
+  "learning_rate": 0.20966288876759095,
+  "max_depth": 6,
+  "subsample": 0.5539790757265991,
+  "colsample_bytree": 0.8534656838463096,
+  "min_child_weight": 9,
+  "reg_lambda": 0.0027672664683767467,
+  "reg_alpha": 0.0678084974184611
+ }
+}

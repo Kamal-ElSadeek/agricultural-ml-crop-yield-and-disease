@@ -1,0 +1,16 @@
+{
+ "value": 0.8805307684353317,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "lam": 0.9099514438303623,
+  "learner": "ridge",
+  "alpha": 10.207154552601475
+ },
+ "n": 60,
+ "method": "DE",
+ "model": "PARC",
+ "crop": "Maize",
+ "seconds": 26
+}

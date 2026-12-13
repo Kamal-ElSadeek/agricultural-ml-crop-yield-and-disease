@@ -1,0 +1,19 @@
+{
+ "value": 0.8438242323530356,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.8733204336754576,
+  "C": 17.492300075118273,
+  "epsilon": 1.0,
+  "kernel": "linear",
+  "gamma": 0.00030194401131488345
+ },
+ "n": 60,
+ "method": "PSO",
+ "model": "SVR",
+ "crop": "Maize",
+ "seconds": 384
+}

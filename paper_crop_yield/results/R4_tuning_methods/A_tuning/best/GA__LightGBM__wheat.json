@@ -1,0 +1,22 @@
+{
+ "value": 0.8721317323720035,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.9218051432493948,
+  "n_estimators": 350,
+  "learning_rate": 0.007722435362750111,
+  "num_leaves": 19,
+  "min_child_samples": 49,
+  "feature_fraction": 0.75784029009877,
+  "bagging_fraction": 0.8002591377789114,
+  "lambda_l2": 8.954197026447565
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "LightGBM",
+ "crop": "Wheat",
+ "seconds": 33
+}

@@ -1,0 +1,22 @@
+{
+ "value": 0.8515411146732624,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 1,
+  "covs": false,
+  "lam": 0.7917093180964536,
+  "learner": "lightgbm",
+  "n_estimators": 450,
+  "learning_rate": 0.021850710127487075,
+  "num_leaves": 11,
+  "min_child_samples": 50,
+  "feature_fraction": 0.5993712918681775,
+  "bagging_fraction": 0.6846266550852569,
+  "lambda_l2": 1.1955752021522188
+ },
+ "n": 60,
+ "method": "GA",
+ "model": "PARC",
+ "crop": "Wheat",
+ "seconds": 26
+}

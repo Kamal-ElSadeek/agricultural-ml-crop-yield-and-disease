@@ -1,0 +1,19 @@
+{
+ "value": 0.8932483391534137,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6803637505972422,
+  "n_estimators": 600,
+  "max_depth": 0,
+  "min_samples_leaf": 2,
+  "max_features": "all"
+ },
+ "n": 60,
+ "method": "GP-BO",
+ "model": "ExtraTrees",
+ "crop": "Wheat",
+ "seconds": 126
+}

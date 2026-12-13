@@ -1,0 +1,18 @@
+{
+ "value": 0.8917131699829278,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "target": "level",
+  "C": 712.1368566184973,
+  "epsilon": 0.0012640604796275423,
+  "kernel": "rbf",
+  "gamma": 0.0017324058621629493
+ },
+ "n": 60,
+ "method": "GP-BO",
+ "model": "SVR",
+ "crop": "Rice, paddy",
+ "seconds": 2416
+}

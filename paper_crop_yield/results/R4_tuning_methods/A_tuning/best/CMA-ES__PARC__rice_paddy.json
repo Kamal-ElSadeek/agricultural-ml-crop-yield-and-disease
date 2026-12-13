@@ -1,0 +1,22 @@
+{
+ "value": 0.9076397011922027,
+ "params": {
+  "pool": "global_all",
+  "n_lags": 3,
+  "covs": true,
+  "lam": 0.7124937129307797,
+  "learner": "lightgbm",
+  "n_estimators": 750,
+  "learning_rate": 0.054879788070020426,
+  "num_leaves": 14,
+  "min_child_samples": 26,
+  "feature_fraction": 0.6215607954950195,
+  "bagging_fraction": 0.6751592952870658,
+  "lambda_l2": 0.02051274599217941
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "PARC",
+ "crop": "Rice, paddy",
+ "seconds": 10
+}

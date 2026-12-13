@@ -1,0 +1,19 @@
+{
+ "value": 0.8569558490956195,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.5529684273190942,
+  "n_estimators": 700,
+  "max_depth": 12,
+  "min_samples_leaf": 5,
+  "max_features": "all"
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "ExtraTrees",
+ "crop": "Maize",
+ "seconds": 102
+}

@@ -1,0 +1,21 @@
+{
+ "method": "CMA-ES",
+ "model": "LightGBM",
+ "crop": "Wheat",
+ "k": 30,
+ "value": 0.8990841167032384,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.7396617742676541,
+  "n_estimators": 500,
+  "learning_rate": 0.01407848993887809,
+  "num_leaves": 43,
+  "min_child_samples": 30,
+  "feature_fraction": 0.7761580227922855,
+  "bagging_fraction": 0.6507228687409385,
+  "lambda_l2": 0.4414443562172399
+ }
+}

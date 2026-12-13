@@ -1,0 +1,19 @@
+{
+ "method": "CMA-ES",
+ "model": "GradientBoosting",
+ "crop": "Maize",
+ "k": 300,
+ "value": 0.6428467414428248,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.8908066489281702,
+  "n_estimators": 300,
+  "learning_rate": 0.07346609826457351,
+  "max_depth": 5,
+  "subsample": 0.5659822640645066,
+  "min_samples_leaf": 8
+ }
+}

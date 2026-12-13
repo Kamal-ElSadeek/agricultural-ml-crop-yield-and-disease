@@ -1,0 +1,22 @@
+{
+ "value": 0.8259901440528707,
+ "params": {
+  "pool": "global_crop",
+  "n_lags": 3,
+  "covs": false,
+  "target": "growth",
+  "lam": 0.8225240363733183,
+  "n_estimators": 500,
+  "learning_rate": 0.017172749459468593,
+  "num_leaves": 14,
+  "min_child_samples": 20,
+  "feature_fraction": 0.7289164420511863,
+  "bagging_fraction": 0.9564240522702714,
+  "lambda_l2": 0.45992849939667674
+ },
+ "n": 60,
+ "method": "Random",
+ "model": "LightGBM",
+ "crop": "Maize",
+ "seconds": 41
+}

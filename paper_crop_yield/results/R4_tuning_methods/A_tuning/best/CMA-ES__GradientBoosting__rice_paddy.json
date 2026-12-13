@@ -1,0 +1,20 @@
+{
+ "value": 0.8666536862498272,
+ "params": {
+  "pool": "med_crop",
+  "n_lags": 3,
+  "covs": true,
+  "target": "growth",
+  "lam": 0.6940253661488185,
+  "n_estimators": 800,
+  "learning_rate": 0.01616886631449728,
+  "max_depth": 3,
+  "subsample": 0.8005994218358164,
+  "min_samples_leaf": 9
+ },
+ "n": 60,
+ "method": "CMA-ES",
+ "model": "GradientBoosting",
+ "crop": "Rice, paddy",
+ "seconds": 1190
+}
